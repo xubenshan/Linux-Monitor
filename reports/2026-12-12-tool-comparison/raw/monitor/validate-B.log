@@ -1,0 +1,29 @@
+2026-12-12T13:54:07.881+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T13:54:07.984+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/monitor/validate-B/worker.jsonl'}
+2026-12-12T13:54:07.986+08:00 ip route get 192.0.2.20
+2026-12-12T13:54:07.988+08:00 baseline
+2026-12-12T13:54:13.030+08:00 timeout 18 mpstat -P ALL 1 14 {}
+2026-12-12T13:54:13.031+08:00 cpu3
+2026-12-12T13:54:13.031+08:00 timeout 16 taskset -c 3 stress -c 1 -t 12 {}
+2026-12-12T13:54:26.055+08:00 exit 1330020 0
+2026-12-12T13:54:26.056+08:00 SIGTERM 1330019
+2026-12-12T13:54:26.060+08:00 exit 1330019 -15
+2026-12-12T13:54:26.062+08:00 timeout -k1 5 python3 scripts/rpc.py latest
+2026-12-12T13:54:26.192+08:00 memory
+2026-12-12T13:54:26.192+08:00 timeout 15 python3 -c 'import time; b=bytearray(1024**3); time.sleep(10)' {}
+2026-12-12T13:54:38.201+08:00 exit 1330121 0
+2026-12-12T13:54:38.201+08:00 tx
+2026-12-12T13:54:38.201+08:00 timeout 15 iperf3 -c 192.0.2.20 -p 45221 -J -t 10 -b 50M --connect-timeout 2000 {}
+2026-12-12T13:54:50.235+08:00 exit 1330316 0
+2026-12-12T13:54:50.236+08:00 rx
+2026-12-12T13:54:50.236+08:00 timeout 15 iperf3 -c 192.0.2.20 -p 45221 -J -t 10 -b 50M -R --connect-timeout 2000 {}
+2026-12-12T13:55:02.276+08:00 exit 1330601 0
+2026-12-12T13:55:02.276+08:00 disk
+2026-12-12T13:55:02.276+08:00 timeout 16 fio --name=read --filename=disk.lab --rw=randread --bs=4k --direct=1 --iodepth=1 --ioengine=psync --time_based --runtime=10 --rate_iops=2000 --size=64M --output-format=json {}
+2026-12-12T13:55:14.285+08:00 exit 1330690 0
+2026-12-12T13:55:14.285+08:00 settle
+2026-12-12T13:55:17.319+08:00 timeout -k1 5 python3 scripts/rpc.py get
+2026-12-12T13:55:17.434+08:00 SIGTERM 1329893
+2026-12-12T13:55:18.227+08:00 exit 1329893 0
+2026-12-12T13:55:18.227+08:00 SIGTERM 1329879
+2026-12-12T13:55:18.230+08:00 exit 1329879 -15

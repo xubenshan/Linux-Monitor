@@ -1,0 +1,6 @@
+[ 61%] Built target monitor_proto
+[ 66%] Built target query_client
+[ 68%] Building CXX object manager/CMakeFiles/manager.dir/src/host_manager.cpp.o
+[ 90%] Built target worker
+[ 92%] Linking CXX executable manager
+[100%] Built target manager

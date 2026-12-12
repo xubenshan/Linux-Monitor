@@ -1,0 +1,58 @@
+● monitor-worker.service - Monitor Worker with kernel modules and eBPF
+     Loaded: loaded (/etc/systemd/system/monitor-worker.service; static)
+     Active: active (running) since Sat 2026-11-21 21:16:51 CST; 9ms ago
+   Main PID: 1016973 (worker)
+      Tasks: 1 (limit: 13002)
+     Memory: 1.5M (peak: 1.5M)
+        CPU: 5ms
+     CGroup: /system.slice/monitor-worker.service
+             └─1016973 $HOME/jianli/monitor_system/build-ebpf/worker/worker 127.0.0.1:50051 10
+
+Nov 21 21:16:51 monitor-vm systemd[1]: Started monitor-worker.service - Monitor Worker with kernel modules and eBPF.
+Nov 21 21:16:51 monitor-vm worker[1016973]: Starting Monitor Server (Push Mode)...
+Nov 21 21:16:51 monitor-vm worker[1016973]: Manager address: 127.0.0.1:50051
+Nov 21 21:16:51 monitor-vm worker[1016973]: Push interval: 10 seconds
+
+● monitor-manager.service - Monitor Manager with MySQL persistence
+     Loaded: loaded (/etc/systemd/system/monitor-manager.service; static)
+     Active: active (running) since Sat 2026-11-21 21:11:00 CST; 5min ago
+   Main PID: 1013490 (manager)
+      Tasks: 15 (limit: 13002)
+     Memory: 10.3M (peak: 11.5M)
+        CPU: 1.219s
+     CGroup: /system.slice/monitor-manager.service
+             └─1013490 $HOME/jianli/monitor_system/build/manager/manager 127.0.0.1:50051
+
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 214.706 KB/s, Util: 0.652423%
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   CPU: 27.3695%, Mem: -0.00184607%, Load: 78.125%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   NetIn: -91.8584%, NetOut: -56.1139%
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:42 monitor-vm manager[1013490]: ====================================================
+
+● monitor-kmods.service - Monitor CPU and softirq collectors
+     Loaded: loaded (/etc/systemd/system/monitor-kmods.service; static)
+     Active: active (exited) since Sat 2026-11-21 21:11:00 CST; 5min ago
+   Main PID: 1013492 (code=exited, status=0/SUCCESS)
+        CPU: 22ms
+
+Nov 21 21:11:00 monitor-vm systemd[1]: Starting monitor-kmods.service - Monitor CPU and softirq collectors...
+Nov 21 21:11:00 monitor-vm systemd[1]: Finished monitor-kmods.service - Monitor CPU and softirq collectors.
+
+● mysql.service - MySQL Community Server
+     Loaded: loaded (/usr/lib/systemd/system/mysql.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-15 22:09:30 CST; 5 days ago
+   Main PID: 989 (mysqld)
+     Status: "Server is operational"
+      Tasks: 39 (limit: 13002)
+     Memory: 449.4M (peak: 486.3M)
+        CPU: 1h 36min 13.953s
+     CGroup: /system.slice/mysql.service
+             └─989 /usr/sbin/mysqld
+
+Nov 15 22:09:29 monitor-vm systemd[1]: Starting mysql.service - MySQL Community Server...
+Nov 15 22:09:30 monitor-vm systemd[1]: Started mysql.service - MySQL Community Server.

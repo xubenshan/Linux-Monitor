@@ -1,0 +1,1286 @@
+[
+  {
+    "phase": "baseline",
+    "windows": 1,
+    "cpu": {
+      "cpu": {
+        "worker": 2.54793406,
+        "reference": 2.5627883136852896,
+        "mean_abs_error_pp": 0.014854253685289809
+      },
+      "cpu0": {
+        "worker": 2.1272223,
+        "reference": 2.05761316872428,
+        "mean_abs_error_pp": 0.06960913127572033
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7573.48025390625,
+      "reference_available_mib": 7573.48046875,
+      "worker_used_pct": 36.4621315,
+      "reference_used_pct": 36.46213278644149,
+      "rss_mib": 0.0,
+      "available_abs_error_mib": 0.00021484374974534148
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 554600.7188640444,
+          "reference": 568169.6964477733,
+          "error_pct": 2.3881910050048085
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 62.69095809045831,
+          "reference": 63.406081644689,
+          "error_pct": 1.127846944143399
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.3670886075949367,
+          "reference": 0.37697160883280756,
+          "error_pct": 2.621683173560716
+        },
+        "util_percent": {
+          "worker": 0.9125898962535071,
+          "reference": 0.9900949657451438,
+          "error_pct": 7.828043993063487
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 554600.7188640444,
+          "reference": 568169.6964477733,
+          "error_pct": 2.3881910050048085
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 62.69095809045831,
+          "reference": 63.406081644689,
+          "error_pct": 1.127846944143399
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.3670886075949367,
+          "reference": 0.37697160883280756,
+          "error_pct": 2.621683173560716
+        },
+        "util_percent": {
+          "worker": 0.9324288070416268,
+          "reference": 1.0100968842450455,
+          "error_pct": 7.689171050306573
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.004416,
+        "reference_mbps": 0.004498031432257938,
+        "error_pct": 1.823718519831674
+      },
+      "tx": {
+        "worker_mbps": 0.003872,
+        "reference_mbps": 0.003909975028360822,
+        "error_pct": 0.9712345497189164
+      }
+    },
+    "manager": {
+      "history_records": 3,
+      "steady_records": 2,
+      "score_mean": 87.658,
+      "score_min": 87.613,
+      "cpu_pct": 2.559445,
+      "mem_pct": 36.45225,
+      "disk_util": 0.9030355,
+      "anomalies_default": [],
+      "anomalies_configured": []
+    },
+    "iostat": {
+      "r/s": 0.0,
+      "w/s": 63.734036609646694,
+      "rkB/s": 0.0,
+      "wkB/s": 547.1353840286863,
+      "util": 0.9942849787532224,
+      "r_await": 0,
+      "w_await": 0.37278462272683993
+    },
+    "mpstat": {
+      "cpu": 2.5150158506880373,
+      "cpu0": 2.0388804204267523
+    }
+  },
+  {
+    "phase": "cpu-four",
+    "windows": 4,
+    "cpu": {
+      "cpu": {
+        "worker": 68.67848035,
+        "reference": 68.6992790828091,
+        "mean_abs_error_pp": 0.0223496932859355
+      },
+      "cpu0": {
+        "worker": 100,
+        "reference": 100.0,
+        "mean_abs_error_pp": 0.0
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7567.173818359375,
+      "reference_available_mib": 7567.1728515625,
+      "worker_used_pct": 36.5150423,
+      "reference_used_pct": 36.51505066811386,
+      "rss_mib": 4.078125,
+      "available_abs_error_mib": 0.0010058593750272848
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 337571.6617208195,
+          "reference": 339769.9662307168,
+          "error_pct": 0.6469978892732903
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 35.22145676276647,
+          "reference": 35.45105841598905,
+          "error_pct": 0.6476581052345287
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.4321877897730484,
+          "reference": 0.43180286880002994,
+          "error_pct": 0.08914275490761346
+        },
+        "util_percent": {
+          "worker": 0.638323981683847,
+          "reference": 0.642511566555237,
+          "error_pct": 0.6517524491957966
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 337571.6617208195,
+          "reference": 339769.9662307168,
+          "error_pct": 0.6469978892732903
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 35.22145676276647,
+          "reference": 35.45105841598905,
+          "error_pct": 0.6476581052345287
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.4321877897730484,
+          "reference": 0.43180286880002994,
+          "error_pct": 0.08914275490761346
+        },
+        "util_percent": {
+          "worker": 0.6482616103391358,
+          "reference": 0.652511857256892,
+          "error_pct": 0.6513670013023086
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.004596,
+        "reference_mbps": 0.004674364811101532,
+        "error_pct": 1.6764804260766468
+      },
+      "tx": {
+        "worker_mbps": 0.003836,
+        "reference_mbps": 0.003866983304039957,
+        "error_pct": 0.801226734224259
+      }
+    },
+    "manager": {
+      "history_records": 6,
+      "steady_records": 5,
+      "score_mean": 61.44494,
+      "score_min": 59.4964,
+      "cpu_pct": 68.62088,
+      "mem_pct": 36.50986,
+      "disk_util": 0.6318846,
+      "anomalies_default": [
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "CPU_HIGH",
+        "RATE_SPIKE"
+      ]
+    },
+    "iostat": {
+      "r/s": 0.0,
+      "w/s": 36.197640574790896,
+      "rkB/s": 0.0,
+      "wkB/s": 341.2271466675138,
+      "util": 0.6785936432279912,
+      "r_await": 0,
+      "w_await": 0.44714312235811343
+    },
+    "mpstat": {
+      "cpu": 68.69536452153686,
+      "cpu0": 100.0
+    }
+  },
+  {
+    "phase": "memory-2GiB",
+    "windows": 3,
+    "cpu": {
+      "cpu": {
+        "worker": 19.305228533333334,
+        "reference": 19.299977845750185,
+        "mean_abs_error_pp": 0.028772695489706734
+      },
+      "cpu0": {
+        "worker": 2.6526006066666667,
+        "reference": 2.7062239627569027,
+        "mean_abs_error_pp": 0.1022601205663296
+      }
+    },
+    "memory": {
+      "worker_available_mib": 5531.944023437501,
+      "reference_available_mib": 5531.877604166667,
+      "worker_used_pct": 53.58964413333334,
+      "reference_used_pct": 53.590201215213256,
+      "rss_mib": 2050.21484375,
+      "available_abs_error_mib": 0.07163411458319995
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 7688272.97528055,
+          "reference": 7752352.850130255,
+          "error_pct": 0.8265861485991103
+        },
+        "write_bytes_per_sec": {
+          "worker": 331884.7057360677,
+          "reference": 288498.61521335994,
+          "error_pct": 15.038578431519156
+        },
+        "read_iops": {
+          "worker": 45.05851996192097,
+          "reference": 45.434075825556256,
+          "error_pct": 0.8265951421070564
+        },
+        "write_iops": {
+          "worker": 33.32281782838435,
+          "reference": 30.667122417102956,
+          "error_pct": 8.659747644925183
+        },
+        "avg_read_latency_ms": {
+          "worker": 1.4286587851610273,
+          "reference": 1.4286587851610273,
+          "error_pct": 0.0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.5283798922930063,
+          "reference": 0.5493868698396509,
+          "error_pct": 3.823713069949395
+        },
+        "util_percent": {
+          "worker": 2.228142065934256,
+          "reference": 2.1666986620429816,
+          "error_pct": 2.835807533722263
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 7688272.97528055,
+          "reference": 7752352.850130255,
+          "error_pct": 0.8265861485991103
+        },
+        "write_bytes_per_sec": {
+          "worker": 331884.7057360677,
+          "reference": 288498.61521335994,
+          "error_pct": 15.038578431519156
+        },
+        "read_iops": {
+          "worker": 45.05851996192097,
+          "reference": 45.434075825556256,
+          "error_pct": 0.8265951421070564
+        },
+        "write_iops": {
+          "worker": 33.32281782838435,
+          "reference": 30.667122417102956,
+          "error_pct": 8.659747644925183
+        },
+        "avg_read_latency_ms": {
+          "worker": 1.4438103003125424,
+          "reference": 1.4438103003125424,
+          "error_pct": 0.0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.5283798922930063,
+          "reference": 0.5493868698396509,
+          "error_pct": 3.823713069949395
+        },
+        "util_percent": {
+          "worker": 2.3702924732379325,
+          "reference": 2.3033672860048777,
+          "error_pct": 2.905536934543101
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.007216,
+        "reference_mbps": 0.0073544930237325655,
+        "error_pct": 1.8831076905730344
+      },
+      "tx": {
+        "worker_mbps": 0.007941333333333333,
+        "reference_mbps": 0.008040646925117693,
+        "error_pct": 1.2351442950954654
+      }
+    },
+    "manager": {
+      "history_records": 6,
+      "steady_records": 4,
+      "score_mean": 73.35795,
+      "score_min": 72.3164,
+      "cpu_pct": 20.074925,
+      "mem_pct": 53.630700000000004,
+      "disk_util": 1.98283675,
+      "anomalies_default": [
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "MEM_HIGH",
+        "RATE_SPIKE"
+      ]
+    },
+    "iostat": {
+      "r/s": 45.05964932563511,
+      "w/s": 32.22067340968639,
+      "rkB/s": 7508.266556302966,
+      "wkB/s": 299.54572371174794,
+      "util": 2.203648087763734,
+      "r_await": 3.3123844460748346,
+      "w_await": 0.5906911236588
+    },
+    "mpstat": {
+      "cpu": 19.32664019623523,
+      "cpu0": 2.7089838419290957
+    }
+  },
+  {
+    "phase": "sync-io",
+    "windows": 1,
+    "cpu": {
+      "cpu": {
+        "worker": 27.2398567,
+        "reference": 27.27846769101242,
+        "mean_abs_error_pp": 0.03861099101241905
+      },
+      "cpu0": {
+        "worker": 26.3945236,
+        "reference": 26.649746192893403,
+        "mean_abs_error_pp": 0.25522259289340354
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7579.339667968749,
+      "reference_available_mib": 7579.33203125,
+      "worker_used_pct": 36.4129753,
+      "reference_used_pct": 36.413040984772366,
+      "rss_mib": 3.078125,
+      "available_abs_error_mib": 0.007636718749381544
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 813276.1842939372,
+          "reference": 821638.9117141301,
+          "error_pct": 1.017810537082076
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 7121.4943891650155,
+          "reference": 7141.737560233296,
+          "error_pct": 0.28344882316872916
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.38076564737947244,
+          "reference": 0.3800809308447332,
+          "error_pct": 0.18015019412245661
+        },
+        "util_percent": {
+          "worker": 57.199326396920064,
+          "reference": 57.34869559632303,
+          "error_pct": 0.2604578846123674
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 813276.1842939372,
+          "reference": 821638.9117141301,
+          "error_pct": 1.017810537082076
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 7121.4943891650155,
+          "reference": 7141.737560233296,
+          "error_pct": 0.28344882316872916
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.38076564737947244,
+          "reference": 0.3800809308447332,
+          "error_pct": 0.18015019412245661
+        },
+        "util_percent": {
+          "worker": 89.89880281011779,
+          "reference": 89.90795503165484,
+          "error_pct": 0.01017954588537576
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.004232,
+        "reference_mbps": 0.004321501706871311,
+        "error_pct": 2.07107882727433
+      },
+      "tx": {
+        "worker_mbps": 0.003696,
+        "reference_mbps": 0.003738314971530846,
+        "error_pct": 1.1319263318659938
+      }
+    },
+    "manager": {
+      "history_records": 3,
+      "steady_records": 2,
+      "score_mean": 61.7701,
+      "score_min": 61.4073,
+      "cpu_pct": 26.9412,
+      "mem_pct": 36.4517,
+      "disk_util": 89.7662,
+      "anomalies_default": [
+        "DISK_HIGH",
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "DISK_HIGH",
+        "RATE_SPIKE"
+      ]
+    },
+    "iostat": {
+      "r/s": 0.0,
+      "w/s": 7119.603061194953,
+      "rkB/s": 0.0,
+      "wkB/s": 825.2203646998031,
+      "util": 57.31294847589534,
+      "r_await": 0,
+      "w_await": 0.380497684395169
+    },
+    "mpstat": {
+      "cpu": 27.27759741289392,
+      "cpu0": 26.581567356965518
+    }
+  },
+  {
+    "phase": "disk-seqwrite",
+    "windows": 2,
+    "cpu": {
+      "cpu": {
+        "worker": 18.762449030000003,
+        "reference": 18.812081429806813,
+        "mean_abs_error_pp": 0.2502480175283297
+      },
+      "cpu0": {
+        "worker": 27.677788375,
+        "reference": 26.962661235573663,
+        "mean_abs_error_pp": 0.715127139426339
+      }
+    },
+    "memory": {
+      "worker_available_mib": 6972.521391601562,
+      "reference_available_mib": 6964.826171875,
+      "worker_used_pct": 41.503889099999995,
+      "reference_used_pct": 41.56845029176523,
+      "rss_mib": 40.3359375,
+      "available_abs_error_mib": 7.6993115234377
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 304038.26545755117,
+          "reference": 103833.29055268003,
+          "error_pct": 192.81385944645254
+        },
+        "write_bytes_per_sec": {
+          "worker": 67696913.40909994,
+          "reference": 67653271.33353922,
+          "error_pct": 0.06450844829891196
+        },
+        "read_iops": {
+          "worker": 8.659944084484286,
+          "reference": 4.749985843939054,
+          "error_pct": 82.31515564481752
+        },
+        "write_iops": {
+          "worker": 552.3738372535211,
+          "reference": 549.3423608336705,
+          "error_pct": 0.5518373670019003
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.25142857142857145,
+          "reference": 0.22105263157894736,
+          "error_pct": 13.741496598639467
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.33760891731405246,
+          "reference": 0.32861042208679564,
+          "error_pct": 2.738347484572493
+        },
+        "util_percent": {
+          "worker": 13.072125420647282,
+          "reference": 12.88983529396342,
+          "error_pct": 1.4142161053774827
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 304038.26545755117,
+          "reference": 103833.29055268003,
+          "error_pct": 192.81385944645254
+        },
+        "write_bytes_per_sec": {
+          "worker": 67696913.40909994,
+          "reference": 67653271.33353922,
+          "error_pct": 0.06450844829891196
+        },
+        "read_iops": {
+          "worker": 8.659944084484286,
+          "reference": 4.749985843939054,
+          "error_pct": 82.31515564481752
+        },
+        "write_iops": {
+          "worker": 552.3738372535211,
+          "reference": 549.3423608336705,
+          "error_pct": 0.5518373670019003
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.25142857142857145,
+          "reference": 0.21578947368421053,
+          "error_pct": 16.515679442508716
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.33760891731405246,
+          "reference": 0.32861042208679564,
+          "error_pct": 2.738347484572493
+        },
+        "util_percent": {
+          "worker": 14.376086310008418,
+          "reference": 13.84982852585841,
+          "error_pct": 3.799742236284408
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.022256,
+        "reference_mbps": 0.006311085803045098,
+        "error_pct": 252.64930147616568
+      },
+      "tx": {
+        "worker_mbps": 0.006804,
+        "reference_mbps": 0.005878690327683999,
+        "error_pct": 15.740064890959168
+      }
+    },
+    "manager": {
+      "history_records": 5,
+      "steady_records": 4,
+      "score_mean": 76.713875,
+      "score_min": 68.3369,
+      "cpu_pct": 10.06913,
+      "mem_pct": 40.22585,
+      "disk_util": 10.0718,
+      "anomalies_default": [
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "RATE_SPIKE"
+      ]
+    },
+    "fio": {
+      "direction": "write",
+      "iops": 511.989107,
+      "bytes_per_sec": 67107436,
+      "latency_ms": 0.234052868434,
+      "error": 0
+    },
+    "iostat": {
+      "r/s": 7.120316446638983,
+      "w/s": 550.7576148073407,
+      "rkB/s": 228.21925706937915,
+      "wkB/s": 66094.93968606045,
+      "util": 13.016633103167054,
+      "r_await": 0.4915303818292607,
+      "w_await": 0.33894503555417266
+    },
+    "mpstat": {
+      "cpu": 18.76227135984563,
+      "cpu0": 27.02383218263533
+    }
+  },
+  {
+    "phase": "disk-randread",
+    "windows": 2,
+    "cpu": {
+      "cpu": {
+        "worker": 14.35914185,
+        "reference": 14.311683897703631,
+        "mean_abs_error_pp": 0.04745795229636762
+      },
+      "cpu0": {
+        "worker": 16.37370535,
+        "reference": 16.19166780931487,
+        "mean_abs_error_pp": 0.20573327811828612
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7566.5274609375,
+      "reference_available_mib": 7566.52734375,
+      "worker_used_pct": 36.520467800000006,
+      "reference_used_pct": 36.52046616893216,
+      "rss_mib": 36.3046875,
+      "available_abs_error_mib": 0.00011718750010913936
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 273518424.32512456,
+          "reference": 273157683.73907006,
+          "error_pct": 0.13206312966070402
+        },
+        "write_bytes_per_sec": {
+          "worker": 418110.71780477156,
+          "reference": 424684.1376016395,
+          "error_pct": 1.5478373724977477
+        },
+        "read_iops": {
+          "worker": 66774.79037284013,
+          "reference": 66686.68796190256,
+          "error_pct": 0.13211394002338842
+        },
+        "write_iops": {
+          "worker": 45.22830239826325,
+          "reference": 45.94227723044073,
+          "error_pct": 1.554069313099716
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.3067718788505507,
+          "reference": 0.30714185261472304,
+          "error_pct": 0.12045696834304534
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.7077405857740586,
+          "reference": 0.7077405857740586,
+          "error_pct": 0.0
+        },
+        "util_percent": {
+          "worker": 80.01234105536605,
+          "reference": 79.95701952705583,
+          "error_pct": 0.06918908263144616
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 273518424.32512456,
+          "reference": 273157683.73907006,
+          "error_pct": 0.13206312966070402
+        },
+        "write_bytes_per_sec": {
+          "worker": 418110.71780477156,
+          "reference": 424684.1376016395,
+          "error_pct": 1.5478373724977477
+        },
+        "read_iops": {
+          "worker": 66774.79037284013,
+          "reference": 66686.68796190256,
+          "error_pct": 0.13211394002338842
+        },
+        "write_iops": {
+          "worker": 45.22830239826325,
+          "reference": 45.94227723044073,
+          "error_pct": 1.554069313099716
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.3067718788505507,
+          "reference": 0.30714185261472304,
+          "error_pct": 0.12045696834304534
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.7077405857740586,
+          "reference": 0.7077405857740586,
+          "error_pct": 0.0
+        },
+        "util_percent": {
+          "worker": 90.76646050831881,
+          "reference": 90.72527739350765,
+          "error_pct": 0.04539320903096929
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.008376,
+        "reference_mbps": 0.008587458157303699,
+        "error_pct": 2.462406842982433
+      },
+      "tx": {
+        "worker_mbps": 0.007712,
+        "reference_mbps": 0.007831578726393217,
+        "error_pct": 1.5268789419204032
+      }
+    },
+    "manager": {
+      "history_records": 5,
+      "steady_records": 3,
+      "score_mean": 68.70613333333334,
+      "score_min": 68.281,
+      "cpu_pct": 14.0434,
+      "mem_pct": 36.53436666666666,
+      "disk_util": 90.97353333333334,
+      "anomalies_default": [
+        "DISK_HIGH",
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "DISK_HIGH",
+        "RATE_SPIKE"
+      ]
+    },
+    "fio": {
+      "direction": "read",
+      "iops": 68053.615881,
+      "bytes_per_sec": 278747610,
+      "latency_ms": 0.46263861175099996,
+      "error": 0
+    },
+    "iostat": {
+      "r/s": 66729.12308399168,
+      "w/s": 46.925263017074236,
+      "rkB/s": 266925.1586476299,
+      "wkB/s": 427.2169854820858,
+      "util": 79.94681434625012,
+      "r_await": 0.30645676005639266,
+      "w_await": 0.7030485385522193
+    },
+    "mpstat": {
+      "cpu": 14.341818516587034,
+      "cpu0": 16.340212565682368
+    }
+  },
+  {
+    "phase": "network-tx-100M",
+    "windows": 3,
+    "cpu": {
+      "cpu": {
+        "worker": 19.0065384,
+        "reference": 19.055106727137716,
+        "mean_abs_error_pp": 0.07891117883769756
+      },
+      "cpu0": {
+        "worker": 2.735132693333333,
+        "reference": 2.844228626251189,
+        "mean_abs_error_pp": 0.21227446981235257
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7568.292942708334,
+      "reference_available_mib": 7568.0390625,
+      "worker_used_pct": 36.5056534,
+      "reference_used_pct": 36.50778357397492,
+      "rss_mib": 3.3138020833333335,
+      "available_abs_error_mib": 0.29570312500012125
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 283710.2162798549,
+          "reference": 296894.4576830853,
+          "error_pct": 4.440716578584196
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 26.681097010096273,
+          "reference": 29.16112301536849,
+          "error_pct": 8.504562749401634
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.5260907424198245,
+          "reference": 0.519814491942543,
+          "error_pct": 1.2074019817775985
+        },
+        "util_percent": {
+          "worker": 0.7702436409478595,
+          "reference": 0.8658323234288057,
+          "error_pct": 11.040091700712086
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 283710.2162798549,
+          "reference": 296894.4576830853,
+          "error_pct": 4.440716578584196
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 26.681097010096273,
+          "reference": 29.16112301536849,
+          "error_pct": 8.504562749401634
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.5260907424198245,
+          "reference": 0.519814491942543,
+          "error_pct": 1.2074019817775985
+        },
+        "util_percent": {
+          "worker": 0.793382420062827,
+          "reference": 0.8882589248861706,
+          "error_pct": 10.681176644017617
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 4.1238133333333336,
+        "reference_mbps": 4.124315189838457,
+        "error_pct": 0.01216823841107923
+      },
+      "tx": {
+        "worker_mbps": 100.23425066666667,
+        "reference_mbps": 103.70852834586742,
+        "error_pct": 3.350040478459066
+      }
+    },
+    "manager": {
+      "history_records": 5,
+      "steady_records": 4,
+      "score_mean": 80.4804,
+      "score_min": 80.2767,
+      "cpu_pct": 18.987375,
+      "mem_pct": 36.50215,
+      "disk_util": 0.83306675,
+      "anomalies_default": [
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "RATE_SPIKE"
+      ]
+    },
+    "iperf": {
+      "sender_mbps": 100.0153510880439,
+      "receiver_mbps": 100.0145658747712,
+      "aligned_mbps": 99.99633019068466,
+      "worker_vs_payload_pct": 0.23792920753023025
+    },
+    "iostat": {
+      "r/s": 0.0,
+      "w/s": 27.52591701015141,
+      "rkB/s": 0.0,
+      "wkB/s": 281.52406515178376,
+      "util": 0.802860659768155,
+      "r_await": 0,
+      "w_await": 0.5452456032540028
+    },
+    "mpstat": {
+      "cpu": 19.06104410549662,
+      "cpu0": 2.8291860086300447
+    }
+  },
+  {
+    "phase": "network-rx-100M",
+    "windows": 3,
+    "cpu": {
+      "cpu": {
+        "worker": 2.667666673333333,
+        "reference": 2.649833276024874,
+        "mean_abs_error_pp": 0.053005352286828934
+      },
+      "cpu0": {
+        "worker": 3.5245868333333332,
+        "reference": 3.5460701201638845,
+        "mean_abs_error_pp": 0.30495646351427635
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7572.233056640624,
+      "reference_available_mib": 7572.16015625,
+      "worker_used_pct": 36.47259773333333,
+      "reference_used_pct": 36.47320957480208,
+      "rss_mib": 3.28515625,
+      "available_abs_error_mib": 0.07814778645843035
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 4049.4831368847663,
+          "reference": 4095.351958013884,
+          "error_pct": 1.1200214682247416
+        },
+        "write_bytes_per_sec": {
+          "worker": 306402.28744818084,
+          "reference": 282067.8506570089,
+          "error_pct": 8.627157166082831
+        },
+        "read_iops": {
+          "worker": 0.2965930031898022,
+          "reference": 0.299952535987345,
+          "error_pct": 1.1200214682247416
+        },
+        "write_iops": {
+          "worker": 30.858112720090542,
+          "reference": 27.765536173194036,
+          "error_pct": 11.138184141684984
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.40740740740740744,
+          "reference": 0.40740740740740744,
+          "error_pct": 0.0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.6504323086428987,
+          "reference": 0.7500517386355957,
+          "error_pct": 13.281674431408257
+        },
+        "util_percent": {
+          "worker": 0.8672672215387037,
+          "reference": 0.713304851588656,
+          "error_pct": 21.584371619952723
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 4049.4831368847663,
+          "reference": 4095.351958013884,
+          "error_pct": 1.1200214682247416
+        },
+        "write_bytes_per_sec": {
+          "worker": 306402.28744818084,
+          "reference": 282067.8506570089,
+          "error_pct": 8.627157166082831
+        },
+        "read_iops": {
+          "worker": 0.2965930031898022,
+          "reference": 0.299952535987345,
+          "error_pct": 1.1200214682247416
+        },
+        "write_iops": {
+          "worker": 30.858112720090542,
+          "reference": 27.765536173194036,
+          "error_pct": 11.138184141684984
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.40740740740740744,
+          "reference": 0.40740740740740744,
+          "error_pct": 0.0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.6504323086428987,
+          "reference": 0.7500517386355957,
+          "error_pct": 13.281674431408257
+        },
+        "util_percent": {
+          "worker": 0.9002255559143822,
+          "reference": 0.7433036656053155,
+          "error_pct": 21.111410796188682
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 100.17213333333333,
+        "reference_mbps": 103.79032420444166,
+        "error_pct": 3.486057972014215
+      },
+      "tx": {
+        "worker_mbps": 0.127272,
+        "reference_mbps": 0.12727392793358813,
+        "error_pct": 0.001514790671923975
+      }
+    },
+    "manager": {
+      "history_records": 5,
+      "steady_records": 4,
+      "score_mean": 86.750725,
+      "score_min": 86.67,
+      "cpu_pct": 2.7279325,
+      "mem_pct": 36.48365,
+      "disk_util": 0.93529425,
+      "anomalies_default": [
+        "RATE_SPIKE"
+      ],
+      "anomalies_configured": [
+        "RATE_SPIKE"
+      ]
+    },
+    "iperf": {
+      "sender_mbps": 100.01081872596049,
+      "receiver_mbps": 100.01406581312406,
+      "aligned_mbps": 99.99668897000923,
+      "worker_vs_payload_pct": 0.17545017253193523
+    },
+    "iostat": {
+      "r/s": 0.2967868768980844,
+      "w/s": 31.16834309824992,
+      "rkB/s": 3.957158358641126,
+      "wkB/s": 298.3039497830168,
+      "util": 0.8812670215921531,
+      "r_await": 1.2222222222222223,
+      "w_await": 0.568535487869863
+    },
+    "mpstat": {
+      "cpu": 2.6746658052142402,
+      "cpu0": 3.6249420181673924
+    }
+  },
+  {
+    "phase": "recovery",
+    "windows": 1,
+    "cpu": {
+      "cpu": {
+        "worker": 2.11948156,
+        "reference": 1.7957927142124166,
+        "mean_abs_error_pp": 0.3236888457875835
+      },
+      "cpu0": {
+        "worker": 1.56060183,
+        "reference": 1.435897435897436,
+        "mean_abs_error_pp": 0.12470439410256406
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7565.7148828125,
+      "reference_available_mib": 7560.83203125,
+      "worker_used_pct": 36.5272827,
+      "reference_used_pct": 36.56824710807341,
+      "rss_mib": 0.0,
+      "available_abs_error_mib": 4.882851562500036
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 211853.7320668005,
+          "reference": 214259.13806112166,
+          "error_pct": 1.122662032568698
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 17.50442094130154,
+          "reference": 17.703167683445557,
+          "error_pct": 1.1226620325687118
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.632768361581921,
+          "reference": 0.632768361581921,
+          "error_pct": 0.0
+        },
+        "util_percent": {
+          "worker": 0.8504972886734081,
+          "reference": 0.8601539100431174,
+          "error_pct": 1.1226620325687036
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_bytes_per_sec": {
+          "worker": 211853.7320668005,
+          "reference": 214259.13806112166,
+          "error_pct": 1.122662032568698
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0,
+          "error_pct": null
+        },
+        "write_iops": {
+          "worker": 17.50442094130154,
+          "reference": 17.703167683445557,
+          "error_pct": 1.1226620325687118
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0,
+          "error_pct": null
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.632768361581921,
+          "reference": 0.632768361581921,
+          "error_pct": 0.0
+        },
+        "util_percent": {
+          "worker": 0.8504972886734081,
+          "reference": 0.8601539100431174,
+          "error_pct": 1.1226620325687036
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_mbps": 0.00756,
+        "reference_mbps": 0.003951106983993408,
+        "error_pct": 91.33878253934449
+      },
+      "tx": {
+        "worker_mbps": 0.007096,
+        "reference_mbps": 0.0033389974573115612,
+        "error_pct": 112.51888001476466
+      }
+    },
+    "manager": {
+      "history_records": 3,
+      "steady_records": 2,
+      "score_mean": 87.47345,
+      "score_min": 87.4078,
+      "cpu_pct": 2.1315299999999997,
+      "mem_pct": 36.54245,
+      "disk_util": 0.8407119999999999,
+      "anomalies_default": [],
+      "anomalies_configured": []
+    },
+    "iostat": {
+      "r/s": 0.0,
+      "w/s": 19.617949592300757,
+      "rkB/s": 0.0,
+      "wkB/s": 230.37613652171865,
+      "util": 0.884861154152928,
+      "r_await": 0,
+      "w_await": 0.5884863268740645
+    },
+    "mpstat": {
+      "cpu": 2.0655656300719527,
+      "cpu0": 1.582441045522262
+    }
+  }
+]

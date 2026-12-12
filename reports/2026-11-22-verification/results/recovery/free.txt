@@ -1,0 +1,139 @@
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4558299136  2279747584   143114240  6024986624  7940341760
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4558204928  2279833600   143114240  6025003008  7940435968
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4558204928  2279833600   143114240  6025007104  7940435968
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4558192640  2279833600   143114240  6025015296  7940448256
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4560424960  2277601280   143114240  6025023488  7938215936
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4567875584  2270126080   143114240  6025031680  7930765312
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4566331392  2271670272   143114240  6025035776  7932309504
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4565299200  2272673792   143114240  6025064448  7933341696
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4564037632  2273931264   143114240  6025080832  7934603264
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562194432  2275774464   143208448  6025175040  7936446464
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562251776  2275696640   143114240  6025093120  7936389120
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4561534976  2276413440   143114240  6025093120  7937105920
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4561534976  2276413440   143114240  6025113600  7937105920
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4561534976  2276413440   143114240  6025113600  7937105920
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4561276928  2276671488   143114240  6025125888  7937363968
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4570775552  2267168768   143118336  6025129984  7927865344
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4569198592  2268708864   143114240  6025142272  7929442304
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4566892544  2270965760   143114240  6025179136  7931748352
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4565475328  2272374784   143114240  6025195520  7933165568
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4564103168  2273746944   143114240  6025203712  7934537728
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4564062208  2273787904   143114240  6025207808  7934578688
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4563853312  2273988608   143208448  6025314304  7934787584
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4563595264  2274246656   143114240  6025228288  7935045632
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4563537920  2274304000   143114240  6025232384  7935102976
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4563324928  2274504704   143114240  6025248768  7935315968
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4563546112  2274263040   143020032  6025154560  7935094784
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4570734592  2267045888   143122432  6025261056  7927906304
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4565389312  2272354304   143114240  6025289728  7933251584
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562337792  2275405824   143114240  6025310208  7936303104
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562214912  2275528704   143114240  6025318400  7936425984
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562243584  2275500032   143114240  6025318400  7936397312
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562243584  2275500032   143114240  6025334784  7936397312
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4562243584  2275500032   143114240  6025334784  7936397312
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4559331328  2278379520   143114240  6025347072  7939309568
+Swap:     4294963200     7081984  4287881216
+
+               total        used        free      shared  buff/cache   available
+Mem:     12498640896  4559536128  2278174720   143114240  6025355264  7939104768
+Swap:     4294963200     7081984  4287881216

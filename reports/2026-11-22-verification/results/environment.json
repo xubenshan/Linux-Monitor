@@ -1,0 +1,13 @@
+{
+  "memory_anomaly_threshold": 46.668429776766665,
+  "cpu_anomaly_threshold": 60,
+  "uname": "Linux monitor-vm 7.0.0-43-generic #43~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 31 07:32:05 UTC 2 aarch64 aarch64 aarch64 GNU/Linux\n",
+  "cpu_count": 6,
+  "start_epoch": 1795325007.7138338,
+  "sample_interval": 1,
+  "push_interval": 10,
+  "server": "monitor-vm_192.0.2.10",
+  "network_peer": "Mac host 192.0.2.20:15203",
+  "filesystem": "SOURCE    FSTYPE TARGET\n/dev/vda2 ext4   /\n",
+  "test_file_bytes": 536870912
+}

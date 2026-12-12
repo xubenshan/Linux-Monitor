@@ -1,0 +1,13 @@
+{
+  "uname": "Linux monitor-vm 7.0.0-43-generic #43~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 31 07:32:05 UTC 2 aarch64 aarch64 aarch64 GNU/Linux",
+  "nproc": 6,
+  "vm_memory": "MemTotal:       12205704 kB",
+  "hz": 100,
+  "nominal_duration_s": 40,
+  "warmup_s": 8,
+  "http": "Nginx/1KiB file, wrk 1 thread, 32 connections, fixed concurrency, via veth",
+  "affinity": "nginx CPU 0, wrk CPU 1",
+  "mysql": "mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on aarch64 ((Ubuntu))",
+  "start_time": "2026-11-22T15:43:15+08:00",
+  "on_configuration": "# /etc/systemd/system/monitor-worker.service\n[Unit]\nDescription=Monitor Worker with kernel modules and eBPF\nAfter=monitor-manager.service monitor-kmods.service\nRequires=monitor-manager.service monitor-kmods.service\n[Service]\nWorkingDirectory=$HOME/jianli/monitor_system\nExecStart=$HOME/jianli/monitor_system/build-ebpf/worker/worker 127.0.0.1:50051 10\nRestart=on-failure\nRestartSec=3\nTimeoutStopSec=10\n\n# /etc/systemd/system/monitor-manager.service\n[Unit]\nDescription=Monitor Manager with MySQL persistence\nAfter=mysql.service\nRequires=mysql.service\n[Service]\nUser=user\nWorkingDirectory=$HOME/jianli/monitor_system\nExecStart=$HOME/jianli/monitor_system/build/manager/manager 127.0.0.1:50051\nRestart=on-failure\nRestartSec=3\n\n# /etc/systemd/system/monitor-kmods.service\n[Unit]\nDescription=Monitor CPU and softirq collectors\nBefore=monitor-worker.service\n[Service]\nType=oneshot\nRemainAfterExit=yes\nExecStart=/usr/sbin/insmod $HOME/jianli/monitor_system/worker/src/kmod/cpu_stat_collector.ko\nExecStart=/usr/sbin/insmod $HOME/jianli/monitor_system/worker/src/kmod/softirq_collector.ko\nExecStop=/usr/sbin/rmmod softirq_collector\nExecStop=/usr/sbin/rmmod cpu_stat_collector"
+}

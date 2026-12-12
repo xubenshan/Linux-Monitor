@@ -1,0 +1,1 @@
+PASS: 9 phases; aligned CPU, memory, disk and network checks; five persisted-data gRPC endpoints; score query; CPU_HIGH, DISK_HIGH and configured MEM_HIGH; post-load recovery.

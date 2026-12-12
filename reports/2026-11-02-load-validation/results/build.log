@@ -1,0 +1,8 @@
+[  1%] Built target ebpf_skeleton
+[ 61%] Built target monitor_proto
+[ 67%] Built target query_client
+[ 78%] Built target manager
+[ 80%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/disk_monitor.cpp.o
+[ 81%] Building CXX object worker/CMakeFiles/worker.dir/src/rpc/monitor_pusher.cpp.o
+[ 83%] Linking CXX executable worker
+[100%] Built target worker

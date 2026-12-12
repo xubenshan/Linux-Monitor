@@ -1,0 +1,93 @@
+Starting Monitor Server (Push Mode)...
+Manager address: 127.0.0.1:55051
+Push interval: 2 seconds
+libbpf: Failed to bump RLIMIT_MEMLOCK (err = -1), you might need to do it explicitly!
+libbpf: Error in bpf_object__probe_loading():Operation not permitted(1). Couldn't load trivial BPF program. Make sure your kernel supports BPF (CONFIG_BPF_SYSCALL=y) and/or that RLIMIT_MEMLOCK is set to big enough value.
+libbpf: failed to load object 'net_stats_bpf'
+libbpf: failed to load BPF skeleton 'net_stats_bpf': -1
+Failed to load BPF program: Operation not permitted
+NetEbpfMonitor: Failed to load eBPF program, falling back to /proc/net/dev
+MonitorPusher started, pushing to 127.0.0.1:55051 every 2 seconds
+Press Ctrl+C to exit.
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+
+--- CPU Load ---
+[Load] 1min: 1.65, 5min: 0.83, 15min: 0.61
+
+--- Memory Info ---
+[Memory] Used: 33.8691%
+  Total: 12.2057 MB, Free: 1.53944 MB, Avail: 8.07174 MB
+  Buffers: 0.589116 MB, Cached: 5.70725 MB, SwapCached: 0.000464 MB
+  Active: 3.69812 MB, Inactive: 5.93346 MB
+  ActiveAnon: 1.47566 MB, InactiveAnon: 1.93906 MB
+  ActiveFile: 2.22246 MB, InactiveFile: 3.9944 MB
+  Dirty: 0.066852 MB, Writeback: 0 MB
+  AnonPages: 3.36342 MB, Mapped: 1.14404 MB
+  KReclaimable: 0.531544 MB, SReclaimable: 0.531544 MB, SUnreclaim: 0.205688 MB
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 184622, Writes: 650653, SectorsRead: 21200834, SectorsWritten: 48074650
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 184354, Writes: 650651, SectorsRead: 21160184, SectorsWritten: 48074648
+========================================================
+
+BENCH,326.991,1515.07,266,603.06,0
+>>> Push failed: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused <<<
+Failed to push monitor data to 127.0.0.1:55051
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+
+--- CPU Load ---
+[Load] 1min: 1.52, 5min: 0.81, 15min: 0.6
+
+--- Memory Info ---
+[Memory] Used: 33.6177%
+  Total: 12.2057 MB, Free: 1.56993 MB, Avail: 8.10243 MB
+  Buffers: 0.589116 MB, Cached: 5.70745 MB, SwapCached: 0.000464 MB
+  Active: 3.70082 MB, Inactive: 5.93347 MB
+  ActiveAnon: 1.47818 MB, InactiveAnon: 1.93906 MB
+  ActiveFile: 2.22264 MB, InactiveFile: 3.99441 MB
+  Dirty: 0.067036 MB, Writeback: 0 MB
+  AnonPages: 3.366 MB, Mapped: 1.14489 MB
+  KReclaimable: 0.531544 MB, SReclaimable: 0.531544 MB, SUnreclaim: 0.205688 MB
+
+--- Disk Info ---
+[vda]
+  Read: 3.99389 KB/s, IOPS: 0.998471, Latency: 1 ms
+  Write: 1.99694 KB/s, IOPS: 0.499236, Latency: 3 ms
+  Util: 0.249618%, IO_InProgress: 0
+  Reads: 184624, Writes: 650654, SectorsRead: 21200850, SectorsWritten: 48074658
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 3.99389 KB/s, IOPS: 0.998471, Latency: 1 ms
+  Write: 1.99694 KB/s, IOPS: 0.499236, Latency: 3 ms
+  Util: 0.249618%, IO_InProgress: 0
+  Reads: 184356, Writes: 650652, SectorsRead: 21160200, SectorsWritten: 48074656
+========================================================
+
+BENCH,325.324,180.309,406,186.06,0
+>>> Push failed: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused <<<
+Failed to push monitor data to 127.0.0.1:55051

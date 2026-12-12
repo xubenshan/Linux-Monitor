@@ -1,0 +1,25 @@
+make: Entering directory '$HOME/jianli/monitor_system/worker/src/kmod'
+make -C /lib/modules/7.0.0-43-generic/build M=$HOME/jianli/monitor_system/worker/src/kmod modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-43-generic'
+make[2]: Entering directory '$HOME/jianli/monitor_system/worker/src/kmod'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+warning: pahole version differs from the one used to build the kernel
+  The kernel was built with: 125
+  You are using:             0
+  CC [M]  softirq_collector.o
+  CC [M]  cpu_stat_collector.o
+  MODPOST Module.symvers
+  CC [M]  softirq_collector.mod.o
+  CC [M]  .module-common.o
+  CC [M]  cpu_stat_collector.mod.o
+  LD [M]  cpu_stat_collector.ko
+  BTF [M] cpu_stat_collector.ko
+Skipping BTF generation for cpu_stat_collector.ko due to unavailability of vmlinux
+  LD [M]  softirq_collector.ko
+  BTF [M] softirq_collector.ko
+Skipping BTF generation for softirq_collector.ko due to unavailability of vmlinux
+make[2]: Leaving directory '$HOME/jianli/monitor_system/worker/src/kmod'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-43-generic'
+make: Leaving directory '$HOME/jianli/monitor_system/worker/src/kmod'

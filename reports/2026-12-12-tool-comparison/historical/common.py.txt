@@ -1,0 +1,35 @@
+# Separate metric-only pair. 1s delta, 2s fixed period. Include spawned children.
+import subprocess as sp,os,time,sys,re,csv,resource
+from pathlib import Path
+g=sys.argv[1]
+def cpu():
+ return list(map(int,Path('/proc/stat').read_text().splitlines()[0].split()[1:9]))
+def costs():
+ r=resource.getrusage(resource.RUSAGE_CHILDREN)
+ return r.ru_utime+r.ru_stime,r.ru_maxrss
+def call(cmd):
+ out=sp.check_output(cmd.split(),text=True,timeout=3)
+ print(time.time_ns(),cmd,out,flush=True)
+ return out
+f=csv.writer(open(sys.argv[2],'w',buffering=1))
+f.writerow('ns mono elapsed_us child_cpu_us child_maxrss_KiB cpu_pct total_KiB available_KiB'.split())
+first=time.monotonic()
+for i in range(85):
+ time.sleep(max(0,first+i*2-time.monotonic()))
+ start=time.monotonic();c0,_=costs()
+ if g=='T':
+  top=call('top -b -p %s -d 1 -n 2'%os.getpid())
+  row=[a for a in top.splitlines() if a.startswith('%Cpu')][-1]
+  v=[float(n) for n in re.findall(r'[0-9.]+',row)]
+  assert len(v)==8,row
+  load=100-v[3]-v[4]
+  vals=call('free -k').splitlines()[1].split()
+  total,avail=int(vals[1]),int(vals[-1])
+ else:
+  a=cpu();time.sleep(1);b=cpu()
+  v=[y-x for x,y in zip(a,b)];load=100*(1-(v[3]+v[4])/sum(v))
+  mem={s.split()[0]:int(s.split()[1]) for s in Path('/proc/meminfo').read_text().splitlines()}
+  total,avail=mem['MemTotal:'],mem['MemAvailable:']
+  print(time.time_ns(),a,b,total,avail,flush=True)
+ c1,rss=costs()
+ f.writerow([time.time_ns(),time.monotonic_ns(),round((time.monotonic()-start)*1e6,2),round((c1-c0)*1e6,2),rss,load,total,avail])

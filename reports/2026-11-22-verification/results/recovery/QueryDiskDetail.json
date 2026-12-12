@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:31:39Z",
+      "write_bytes_per_sec": 211854.0,
+      "write_iops": 17.5044,
+      "avg_write_latency_ms": 0.632768,
+      "util_percent": 0.850497
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:31:39Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:31:39Z",
+      "write_bytes_per_sec": 211854.0,
+      "write_iops": 17.5044,
+      "avg_write_latency_ms": 0.632768,
+      "util_percent": 0.850497
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:31:29Z",
+      "write_bytes_per_sec": 214338.0,
+      "write_iops": 21.2678,
+      "avg_write_latency_ms": 0.888372,
+      "util_percent": 0.801251
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:31:29Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:31:29Z",
+      "write_bytes_per_sec": 214338.0,
+      "write_iops": 21.2678,
+      "avg_write_latency_ms": 0.888372,
+      "util_percent": 0.830927
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:31:19Z",
+      "write_bytes_per_sec": 471015.0,
+      "write_iops": 52.1979,
+      "avg_write_latency_ms": 1.04744,
+      "util_percent": 1.45599
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:31:19Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:31:19Z",
+      "write_bytes_per_sec": 471015.0,
+      "write_iops": 52.1979,
+      "avg_write_latency_ms": 1.04744,
+      "util_percent": 1.49561
+    }
+  ],
+  "total_count": 9,
+  "page": 1,
+  "page_size": 1000
+}

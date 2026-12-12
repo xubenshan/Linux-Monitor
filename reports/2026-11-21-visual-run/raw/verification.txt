@@ -1,0 +1,1 @@
+PASS: MySQL five-table increments; 9 nonempty query responses; CPU_HIGH present; no MYSQL_ERROR in Manager journal.

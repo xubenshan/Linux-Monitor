@@ -1,0 +1,152 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "read_bytes_per_sec": 277020000.0,
+      "write_bytes_per_sec": 244281.0,
+      "read_iops": 67627.6,
+      "write_iops": 23.5599,
+      "avg_read_latency_ms": 0.304523,
+      "avg_write_latency_ms": 0.715481,
+      "util_percent": 79.7093
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:28:57Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "read_bytes_per_sec": 277020000.0,
+      "write_bytes_per_sec": 244281.0,
+      "read_iops": 67627.6,
+      "write_iops": 23.5599,
+      "avg_read_latency_ms": 0.304523,
+      "avg_write_latency_ms": 0.715481,
+      "util_percent": 90.878
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "read_bytes_per_sec": 270017000.0,
+      "write_bytes_per_sec": 591940.0,
+      "read_iops": 65922.0,
+      "write_iops": 66.8967,
+      "avg_read_latency_ms": 0.30902,
+      "avg_write_latency_ms": 0.7,
+      "util_percent": 80.3154
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:28:47Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "read_bytes_per_sec": 270017000.0,
+      "write_bytes_per_sec": 591940.0,
+      "read_iops": 65922.0,
+      "write_iops": 66.8967,
+      "avg_read_latency_ms": 0.30902,
+      "avg_write_latency_ms": 0.7,
+      "util_percent": 90.6549
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "read_bytes_per_sec": 273640000.0,
+      "write_bytes_per_sec": 224062.0,
+      "read_iops": 66804.8,
+      "write_iops": 18.5299,
+      "avg_read_latency_ms": 0.31199,
+      "avg_write_latency_ms": 0.776596,
+      "util_percent": 80.5261
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:28:37Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "read_bytes_per_sec": 273640000.0,
+      "write_bytes_per_sec": 224062.0,
+      "read_iops": 66804.8,
+      "write_iops": 18.5299,
+      "avg_read_latency_ms": 0.31199,
+      "avg_write_latency_ms": 0.781915,
+      "util_percent": 91.3877
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "read_bytes_per_sec": 285831000.0,
+      "write_bytes_per_sec": 316197.0,
+      "read_iops": 69783.1,
+      "write_iops": 20.0869,
+      "avg_read_latency_ms": 0.306806,
+      "avg_write_latency_ms": 0.823529,
+      "util_percent": 78.7327
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:28:27Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "read_bytes_per_sec": 285831000.0,
+      "write_bytes_per_sec": 316197.0,
+      "read_iops": 69783.1,
+      "write_iops": 20.0869,
+      "avg_read_latency_ms": 0.306804,
+      "avg_write_latency_ms": 0.823529,
+      "util_percent": 90.8931
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "read_bytes_per_sec": 53476200.0,
+      "write_bytes_per_sec": 367637.0,
+      "read_iops": 13037.3,
+      "write_iops": 28.2342,
+      "avg_read_latency_ms": 0.297074,
+      "avg_write_latency_ms": 1.56491,
+      "util_percent": 15.2267
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:28:17Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "read_bytes_per_sec": 53476200.0,
+      "write_bytes_per_sec": 367637.0,
+      "read_iops": 13037.3,
+      "write_iops": 28.2342,
+      "avg_read_latency_ms": 0.297082,
+      "avg_write_latency_ms": 1.5614,
+      "util_percent": 17.208
+    }
+  ],
+  "total_count": 15,
+  "page": 1,
+  "page_size": 1000
+}

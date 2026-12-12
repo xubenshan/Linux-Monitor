@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:23:57Z",
+      "total": 12.2057,
+      "free": 0.460896,
+      "avail": 7.75524,
+      "buffers": 0.7502,
+      "cached": 6.32661,
+      "active": 4.05147,
+      "inactive": 6.71832,
+      "dirty": 0.001276
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:23:47Z",
+      "total": 12.2057,
+      "free": 0.463404,
+      "avail": 7.75765,
+      "buffers": 0.7502,
+      "cached": 6.32651,
+      "active": 4.05108,
+      "inactive": 6.71822,
+      "dirty": 0.003496
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:23:37Z",
+      "total": 12.2057,
+      "free": 0.45802,
+      "avail": 7.75216,
+      "buffers": 0.7502,
+      "cached": 6.32627,
+      "active": 4.0544,
+      "inactive": 6.71812,
+      "dirty": 0.003012
+    }
+  ],
+  "total_count": 3,
+  "page": 1,
+  "page_size": 1000
+}

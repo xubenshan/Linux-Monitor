@@ -1,0 +1,2 @@
+stress: info: [1478380] dispatching hogs: 4 cpu, 0 io, 0 vm, 0 hdd
+stress: info: [1478380] successful run completed in 62s

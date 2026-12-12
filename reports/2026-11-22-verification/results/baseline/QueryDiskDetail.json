@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:23:57Z",
+      "write_bytes_per_sec": 554601.0,
+      "write_iops": 62.691,
+      "avg_write_latency_ms": 0.367089,
+      "util_percent": 0.91259
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:23:57Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:23:57Z",
+      "write_bytes_per_sec": 554601.0,
+      "write_iops": 62.691,
+      "avg_write_latency_ms": 0.367089,
+      "util_percent": 0.932429
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:23:47Z",
+      "write_bytes_per_sec": 239511.0,
+      "write_iops": 20.2526,
+      "avg_write_latency_ms": 0.504902,
+      "util_percent": 0.853787
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:23:47Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:23:47Z",
+      "write_bytes_per_sec": 239511.0,
+      "write_iops": 20.2526,
+      "avg_write_latency_ms": 0.504902,
+      "util_percent": 0.873642
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda",
+      "timestamp": "2026-11-22T05:23:37Z",
+      "read_bytes_per_sec": 1176040.0,
+      "write_bytes_per_sec": 53521800.0,
+      "read_iops": 10.0169,
+      "write_iops": 126.253,
+      "avg_read_latency_ms": 0.693069,
+      "avg_write_latency_ms": 3.2553,
+      "util_percent": 3.86793
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda1",
+      "timestamp": "2026-11-22T05:23:37Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "disk_name": "vda2",
+      "timestamp": "2026-11-22T05:23:37Z",
+      "read_bytes_per_sec": 1176040.0,
+      "write_bytes_per_sec": 53521800.0,
+      "read_iops": 10.0169,
+      "write_iops": 126.253,
+      "avg_read_latency_ms": 0.693069,
+      "avg_write_latency_ms": 3.2553,
+      "util_percent": 4.49275
+    }
+  ],
+  "total_count": 9,
+  "page": 1,
+  "page_size": 1000
+}

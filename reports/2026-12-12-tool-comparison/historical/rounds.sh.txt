@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/.."
+# Alternate A/B and P/T order, and idle vs HTTP order by block.
+bash scripts/host-bench.sh r1-idle-A r1-idle-B r1-http-B r1-http-A r1-idle-P r1-idle-T r1-http-T r1-http-P \
+ r2-http-A r2-http-B r2-idle-B r2-idle-A r2-http-P r2-http-T r2-idle-T r2-idle-P \
+ r3-idle-B r3-idle-A r3-http-A r3-http-B r3-idle-T r3-idle-P r3-http-P r3-http-T

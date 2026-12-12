@@ -1,0 +1,22 @@
+{
+  "phase": "disk-randread",
+  "start": 1795325295.6107035,
+  "end": 1795325340.6129131,
+  "command": [
+    "fio",
+    "--name=monitor-interview",
+    "--filename=$HOME/jianli/monitor_system/verification-2026-11-22/fio-test.bin",
+    "--size=512M",
+    "--ioengine=libaio",
+    "--direct=1",
+    "--iodepth=32",
+    "--numjobs=1",
+    "--group_reporting",
+    "--time_based",
+    "--runtime=47",
+    "--output-format=json",
+    "--rw=randread",
+    "--bs=4k"
+  ],
+  "duration": 45
+}

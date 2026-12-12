@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "user": {
+      "worker": 1.71058476,
+      "reference": 1.7085255424568597
+    },
+    "system": {
+      "worker": 0.810007155,
+      "reference": 0.8200922603792926
+    },
+    "iowait": {
+      "worker": 0.133292317,
+      "reference": 0.13668204339654877
+    }
+  },
+  "cpu-four": {
+    "user": {
+      "worker": 68.235384,
+      "reference": 68.25443503596466
+    },
+    "system": {
+      "worker": 0.435006991,
+      "reference": 0.43635327929808926
+    },
+    "iowait": {
+      "worker": 0.08041963065,
+      "reference": 0.08048411782613243
+    }
+  }
+}

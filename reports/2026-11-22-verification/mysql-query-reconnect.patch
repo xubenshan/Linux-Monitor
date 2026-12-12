@@ -1,0 +1,133 @@
+--- a/manager/src/query_manager.cpp
++++ b/manager/src/query_manager.cpp
+@@ -35,6 +35,9 @@
+     return false;
+   }
+ 
++  mysql_host_ = host; mysql_user_ = user;
++  mysql_password_ = password; mysql_database_ = database;
++
+   // 设置字符集
+   mysql_set_character_set(conn_, "utf8mb4");
+   initialized_ = true;
+@@ -58,6 +61,28 @@
+     conn_ = nullptr;
+   }
+   initialized_ = false;
++#endif
++}
++
++// Called while mtx_ is held. Queries use a single read connection.
++bool QueryManager::EnsureConnection() {
++#ifdef ENABLE_MYSQL
++  if (!initialized_) return false;
++  if (conn_ && mysql_ping(conn_) == 0) return true;
++  if (conn_) mysql_close(conn_);
++  conn_ = mysql_init(nullptr);
++  if (!conn_) return false;
++  if (!mysql_real_connect(conn_, mysql_host_.c_str(), mysql_user_.c_str(),
++                          mysql_password_.c_str(), mysql_database_.c_str(),
++                          0, nullptr, 0)) {
++    std::cerr << "QueryManager: reconnect failed: " << mysql_error(conn_) << std::endl;
++    mysql_close(conn_); conn_ = nullptr; return false;
++  }
++  mysql_set_character_set(conn_, "utf8mb4");
++  std::cout << "QueryManager: MySQL read connection reconnected" << std::endl;
++  return true;
++#else
++  return false;
+ #endif
+ }
+ 
+@@ -116,7 +141,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -219,7 +244,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -325,7 +350,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -456,7 +481,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -534,7 +559,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -631,7 +656,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -712,7 +737,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -792,7 +817,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+@@ -871,7 +896,7 @@
+ 
+ #ifdef ENABLE_MYSQL
+   std::lock_guard<std::mutex> lock(mtx_);
+-  if (!initialized_ || !conn_) {
++  if (!EnsureConnection()) {
+     return records;
+   }
+ 
+--- a/manager/include/query_manager.h
++++ b/manager/include/query_manager.h
+@@ -224,6 +224,8 @@
+       int page_size, int* total_count);
+ 
+  private:
++  bool EnsureConnection();
++  std::string mysql_host_, mysql_user_, mysql_password_, mysql_database_;
+   // 格式化时间为MySQL格式
+   std::string FormatTime(const std::chrono::system_clock::time_point& tp) const;
+ 

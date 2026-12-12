@@ -1,0 +1,97 @@
+{
+  "start": 1795266709.8578022,
+  "server": "monitor-vm_192.0.2.10",
+  "counts_before": {
+    "server_performance": 3295,
+    "server_net_detail": 3350,
+    "server_mem_detail": 3295,
+    "server_disk_detail": 9879,
+    "server_softirq_detail": 19770
+  },
+  "phases": [
+    {
+      "name": "基线",
+      "start": 1795266709.9110715,
+      "end": 1795266746.0657666,
+      "command": null
+    },
+    {
+      "name": "CPU满载",
+      "start": 1795266746.0661964,
+      "end": 1795266792.2079449,
+      "command": [
+        "stress",
+        "--cpu",
+        "6",
+        "--timeout",
+        "45s"
+      ]
+    },
+    {
+      "name": "内存1GiB",
+      "start": 1795266792.208312,
+      "end": 1795266832.2797089,
+      "command": [
+        "stress",
+        "--vm",
+        "1",
+        "--vm-bytes",
+        "1G",
+        "--vm-keep",
+        "--timeout",
+        "40s"
+      ]
+    },
+    {
+      "name": "磁盘顺序写",
+      "start": 1795266832.2800107,
+      "end": 1795266868.3719225,
+      "command": [
+        "fio",
+        "--name=visual",
+        "--filename=$HOME/jianli/monitor_system/visual-run-2026-11-21/raw/fio-demo.bin",
+        "--size=256M",
+        "--rw=write",
+        "--bs=128k",
+        "--direct=1",
+        "--ioengine=libaio",
+        "--iodepth=8",
+        "--rate=32M",
+        "--time_based",
+        "--runtime=35",
+        "--output-format=json"
+      ]
+    },
+    {
+      "name": "网络50M",
+      "start": 1795266868.3729239,
+      "end": 1795266904.4449108,
+      "command": [
+        "iperf3",
+        "-c",
+        "192.0.2.20",
+        "-p",
+        "15202",
+        "-t",
+        "35",
+        "-b",
+        "50M",
+        "-J"
+      ]
+    },
+    {
+      "name": "恢复",
+      "start": 1795266904.446326,
+      "end": 1795266940.6787791,
+      "command": null
+    }
+  ],
+  "end": 1795266940.6797602,
+  "counts_after": {
+    "server_performance": 3317,
+    "server_net_detail": 3372,
+    "server_mem_detail": 3317,
+    "server_disk_detail": 9945,
+    "server_softirq_detail": 19902
+  }
+}

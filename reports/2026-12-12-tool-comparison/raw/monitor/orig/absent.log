@@ -1,0 +1,122 @@
+Starting Monitor Server (Push Mode)...
+Manager address: 127.0.0.1:55051
+Push interval: 2 seconds
+MonitorPusher started, pushing to 127.0.0.1:55051 every 2 seconds
+Press Ctrl+C to exit.
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+
+--- CPU Load ---
+[Load] 1min: 1, 5min: 0.79, 15min: 0.61
+
+--- Memory Info ---
+[Memory] Used: 37.2167%
+  Total: 12.2057 MB, Free: 1.04644 MB, Avail: 7.66314 MB
+  Buffers: 0.59094 MB, Cached: 5.78932 MB, SwapCached: 0.000464 MB
+  Active: 4.05022 MB, Inactive: 5.99926 MB
+  ActiveAnon: 1.80969 MB, InactiveAnon: 1.93905 MB
+  ActiveFile: 2.24052 MB, InactiveFile: 4.06021 MB
+  Dirty: 0.066148 MB, Writeback: 0 MB
+  AnonPages: 3.69745 MB, Mapped: 1.15311 MB
+  KReclaimable: 0.532064 MB, SReclaimable: 0.532064 MB, SUnreclaim: 0.205712 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 0 B/s (0 pkt/s)
+  Send: 0 B/s (0 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 184706, Writes: 652919, SectorsRead: 21236074, SectorsWritten: 48338850
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 184438, Writes: 652917, SectorsRead: 21195424, SectorsWritten: 48338848
+
+--- SoftIRQ Info ---
+[CPU0] HI: 896, TIMER: 8.52539e+06, NET_TX: 2926, NET_RX: 4.50973e+06, BLOCK: 2360, IRQ_POLL: 0, TASKLET: 188122, SCHED: 4.44298e+07, HRTIMER: 1, RCU: 6.95863e+06
+[CPU1] HI: 10, TIMER: 4.49331e+06, NET_TX: 80, NET_RX: 2.16571e+06, BLOCK: 1849, IRQ_POLL: 0, TASKLET: 143, SCHED: 3.10012e+07, HRTIMER: 0, RCU: 6.81384e+06
+[CPU2] HI: 19, TIMER: 4.23599e+06, NET_TX: 75, NET_RX: 2.18628e+06, BLOCK: 1096, IRQ_POLL: 0, TASKLET: 80, SCHED: 2.55501e+07, HRTIMER: 0, RCU: 6.81211e+06
+[CPU3] HI: 12, TIMER: 4.24429e+06, NET_TX: 81, NET_RX: 2.15133e+06, BLOCK: 1635, IRQ_POLL: 0, TASKLET: 132, SCHED: 2.41676e+07, HRTIMER: 0, RCU: 6.8046e+06
+[CPU4] HI: 15, TIMER: 4.25604e+06, NET_TX: 72, NET_RX: 2.17847e+06, BLOCK: 2782, IRQ_POLL: 0, TASKLET: 107, SCHED: 2.33026e+07, HRTIMER: 0, RCU: 6.77051e+06
+[CPU5] HI: 17, TIMER: 4.17705e+06, NET_TX: 67, NET_RX: 2.22674e+06, BLOCK: 2336, IRQ_POLL: 0, TASKLET: 78, SCHED: 2.37484e+07, HRTIMER: 0, RCU: 6.83871e+06
+========================================================
+
+BENCH,506.884,8.918,569,996.14,0
+>>> Push failed: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused <<<
+Failed to push monitor data to 127.0.0.1:55051
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 17.9881%, User: 15.26%, System: 2.72805%, Nice: 0%, Idle: 82.0119%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu0] Total: 5.64103%, User: 2.5641%, System: 3.07692%, Nice: 0%, Idle: 94.359%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu1] Total: 7.14286%, User: 4.59184%, System: 2.55102%, Nice: 0%, Idle: 92.8571%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 3.57143%, User: 1.53061%, System: 2.04082%, Nice: 0%, Idle: 96.4286%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 4.10256%, User: 2.05128%, System: 2.05128%, Nice: 0%, Idle: 95.8974%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 83.1633%, User: 78.0612%, System: 5.10204%, Nice: 0%, Idle: 16.8367%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 4.10256%, User: 2.5641%, System: 1.53846%, Nice: 0%, Idle: 95.8974%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 1, 5min: 0.8, 15min: 0.61
+
+--- Memory Info ---
+[Memory] Used: 39.027%
+  Total: 12.2057 MB, Free: 0.824208 MB, Avail: 7.44219 MB
+  Buffers: 0.59094 MB, Cached: 5.79052 MB, SwapCached: 0.000464 MB
+  Active: 4.28316 MB, Inactive: 6.00046 MB
+  ActiveAnon: 2.04263 MB, InactiveAnon: 1.93905 MB
+  ActiveFile: 2.24052 MB, InactiveFile: 4.06141 MB
+  Dirty: 0.0675 MB, Writeback: 0 MB
+  AnonPages: 3.93057 MB, Mapped: 1.17268 MB
+  KReclaimable: 0.532148 MB, SReclaimable: 0.532148 MB, SUnreclaim: 0.20568 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 1604.25 B/s (19.4788 pkt/s)
+  Send: 25816.9 B/s (19.4788 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 39.9566 KB/s, IOPS: 3.4962, Latency: 0.571429 ms
+  Write: 23.9739 KB/s, IOPS: 4.99457, Latency: 0.5 ms
+  Util: 0.34962%, IO_InProgress: 0
+  Reads: 184713, Writes: 652929, SectorsRead: 21236234, SectorsWritten: 48338946
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 39.9566 KB/s, IOPS: 3.4962, Latency: 0.571429 ms
+  Write: 23.9739 KB/s, IOPS: 4.99457, Latency: 0.4 ms
+  Util: 0.34962%, IO_InProgress: 0
+  Reads: 184445, Writes: 652927, SectorsRead: 21195584, SectorsWritten: 48338944
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 52, NET_TX: 0, NET_RX: 7, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 113, HRTIMER: 0, RCU: 72
+[CPU1] HI: 0, TIMER: 8, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 78, HRTIMER: 0, RCU: 114
+[CPU2] HI: 0, TIMER: 5, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 63, HRTIMER: 0, RCU: 81
+[CPU3] HI: 0, TIMER: 9, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 67, HRTIMER: 0, RCU: 100
+[CPU4] HI: 0, TIMER: 34, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 26, HRTIMER: 0, RCU: 124
+[CPU5] HI: 0, TIMER: 21, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 55, HRTIMER: 0, RCU: 78
+========================================================
+
+BENCH,301.905,7.709,789,106.552,0
+>>> Push failed: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused <<<
+Failed to push monitor data to 127.0.0.1:55051

@@ -1,0 +1,28 @@
+{
+  "mode": "kmod",
+  "rep": 1,
+  "counts_before": {
+    "server_performance": 12,
+    "server_net_detail": 20,
+    "server_disk_detail": 30,
+    "server_mem_detail": 12,
+    "server_softirq_detail": 72
+  },
+  "worker_offset": 5831,
+  "manager_offset": 2151,
+  "start_epoch": 1793589237.8413172,
+  "pids": {
+    "nginx": 8964,
+    "mysqld": 6096,
+    "worker": 9296,
+    "manager": 9283
+  },
+  "end_epoch": 1793589297.9935305,
+  "counts_after": {
+    "server_performance": 18,
+    "server_net_detail": 32,
+    "server_disk_detail": 48,
+    "server_mem_detail": 18,
+    "server_softirq_detail": 108
+  }
+}

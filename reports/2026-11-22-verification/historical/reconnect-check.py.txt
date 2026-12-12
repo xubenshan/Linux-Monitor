@@ -1,0 +1,14 @@
+from pathlib import Path
+import sys,json,subprocess,time
+p=Path('$HOME/jianli/monitor_system');sys.path.insert(0,str(p/'load-validation/generated'))
+import grpc,query_api_pb2 as q,query_api_pb2_grpc as g
+stub=g.QueryServiceStub(grpc.insecure_channel('127.0.0.1:50051'))
+a=stub.QueryLatestScore(q.QueryLatestScoreRequest(),timeout=10)
+time.sleep(3)
+ids=subprocess.check_output(['mysql','-N','-e',"SELECT ID FROM information_schema.PROCESSLIST WHERE USER='monitor' AND DB='monitor_db' AND COMMAND='Sleep' AND TIME>=2"],text=True).split()
+assert ids,'No idle query connection found'
+for x in ids:subprocess.run(['mysql','-e','KILL CONNECTION '+str(int(x))],check=True)
+b=stub.QueryLatestScore(q.QueryLatestScoreRequest(),timeout=10)
+assert len(a.servers)>0 and len(b.servers)>0
+out={'servers_before_disconnect':len(a.servers),'connections_killed':list(map(int,ids)),'servers_after_reconnect':len(b.servers),'pass':True}
+(p/'verification-2026-11-22/results/reconnect-check.json').write_text(json.dumps(out,indent=2));print(out)

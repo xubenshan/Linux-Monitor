@@ -1,0 +1,289 @@
+Starting Monitor Client (Manager Mode)...
+Listening on: 127.0.0.1:55051
+QueryManager: MySQL connection initialized
+QueryManager initialized successfully
+Monitor Client listening on 127.0.0.1:55051
+Waiting for workers to push data...
+Query service available for performance data queries
+Received monitor data from: reordered-orig
+BENCH_DB_US,17901.2
+
+================== Received Data ==================
+Server: reordered-orig, Score: 99.2371
+
+--- CPU ---
+  Usage: 2%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 0/0/0
+
+--- Memory ---
+  Used: 0%, Total: 0 MB
+  Free: 0 MB, Avail: 0 MB
+
+--- Network ---
+  In: 1.04858e+06 B/s, Out: 2.09715e+06 B/s
+  [enp0s1] Recv: 1.04858e+06 B/s, Send: 2.09715e+06 B/s, Drops: 0/0
+
+--- Disk ---
+  No disk data
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 0
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: ordered-orig
+BENCH_DB_US,7122.91
+
+================== Received Data ==================
+Server: ordered-orig, Score: 85.2371
+
+--- CPU ---
+  Usage: 42%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 0/0/0
+
+--- Memory ---
+  Used: 0%, Total: 0 MB
+  Free: 0 MB, Avail: 0 MB
+
+--- Network ---
+  In: 1.04858e+06 B/s, Out: 2.09715e+06 B/s
+  [enp0s1] Recv: 1.04858e+06 B/s, Send: 2.09715e+06 B/s, Drops: 0/0
+
+--- Disk ---
+  No disk data
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 0
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,30907.3
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 77.1647
+
+--- CPU ---
+  Usage: 0%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 1/0.8/0.61
+
+--- Memory ---
+  Used: 42.7843%, Total: 12.2057 MB
+  Free: 0.352316 MB, Avail: 6.98358 MB
+
+--- Network ---
+  In: 0 B/s, Out: 0 B/s
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,26580.9
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 74.2091
+
+--- CPU ---
+  Usage: 31.6972%, User: 30.0333%, System: 1.66389%
+  Nice: 0%, Idle: 67.97%, IOWait: 0.332779%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 1.08/0.82/0.62
+
+--- Memory ---
+  Used: 41.7337%, Total: 12.2057 MB
+  Free: 0.473272 MB, Avail: 7.11182 MB
+
+--- Network ---
+  In: 2323.94 B/s, Out: 25944 B/s
+  [enp0s1] Recv: 2323.94 B/s, Send: 25944 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 7090.87 KB/s, Util: 2.45869%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 7090.87 KB/s, Util: 2.50787%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: -2.4557%, Load: 8%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: failed-orig
+mysql_real_connect failed: Can't connect to local MySQL server through socket '/tmp/monitor-db/s' (2)
+
+================== Received Data ==================
+Server: failed-orig, Score: 84.1871
+
+--- CPU ---
+  Usage: 45%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 0/0/0
+
+--- Memory ---
+  Used: 0%, Total: 0 MB
+  Free: 0 MB, Avail: 0 MB
+
+--- Network ---
+  In: 1.04858e+06 B/s, Out: 2.09715e+06 B/s
+  [enp0s1] Recv: 1.04858e+06 B/s, Send: 2.09715e+06 B/s, Drops: 0/0
+
+--- Disk ---
+  No disk data
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 0
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+QueryManager: reconnect failed: Can't connect to local MySQL server through socket '/tmp/monitor-db/s' (2)
+Received monitor data from: monitor-vm
+mysql_real_connect failed: Can't connect to local MySQL server through socket '/tmp/monitor-db/s' (2)
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 75.3351
+
+--- CPU ---
+  Usage: 0%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 1.24/0.85/0.63
+
+--- Memory ---
+  Used: 40.883%, Total: 12.2057 MB
+  Free: 0.553948 MB, Avail: 7.21565 MB
+
+--- Network ---
+  In: 0 B/s, Out: 0 B/s
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: -100%, Mem: -2.03837%, Load: 14.8148%
+  NetIn: -100%, NetOut: -100%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+mysql_real_connect failed: Can't connect to local MySQL server through socket '/tmp/monitor-db/s' (2)
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 66.8052
+
+--- CPU ---
+  Usage: 54.3199%, User: 49.7006%, System: 4.61933%
+  Nice: 0%, Idle: 45.6801%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 1.24/0.85/0.63
+
+--- Memory ---
+  Used: 40.1345%, Total: 12.2057 MB
+  Free: 0.63274 MB, Avail: 7.30701 MB
+
+--- Network ---
+  In: 13126.2 B/s, Out: 33712 B/s
+  [enp0s1] Recv: 13126.2 B/s, Send: 33712 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 7429.75 KB/s, Util: 0.449501%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 7429.75 KB/s, Util: 0.499446%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: -1.83075%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: recovered-orig
+BENCH_DB_US,6476.93
+
+================== Received Data ==================
+Server: recovered-orig, Score: 88.3871
+
+--- CPU ---
+  Usage: 33%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 0/0/0
+
+--- Memory ---
+  Used: 0%, Total: 0 MB
+  Free: 0 MB, Avail: 0 MB
+
+--- Network ---
+  In: 1.04858e+06 B/s, Out: 2.09715e+06 B/s
+  [enp0s1] Recv: 1.04858e+06 B/s, Send: 2.09715e+06 B/s, Drops: 0/0
+
+--- Disk ---
+  No disk data
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 0
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+QueryManager: MySQL read connection reconnected

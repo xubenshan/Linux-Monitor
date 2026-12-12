@@ -1,0 +1,70 @@
+{
+  "anomalies": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:26:08Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 53.5793,
+      "threshold": 46.66843,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:58Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 53.6316,
+      "threshold": 46.66843,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:48Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 53.558,
+      "threshold": 46.66843,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:38Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 53.7539,
+      "threshold": 46.66843,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:28Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 53.6395,
+      "threshold": 46.66843,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:28Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "CRITICAL",
+      "value": 7.97978,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:25:18Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "WARNING",
+      "value": -0.960254,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    }
+  ],
+  "total_count": 6,
+  "page": 1,
+  "page_size": 1000
+}

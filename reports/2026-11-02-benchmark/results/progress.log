@@ -1,0 +1,24 @@
+START r1-baseline
+DONE r1-baseline Requests/sec: 116699.01
+START r1-procfs
+DONE r1-procfs Requests/sec: 114364.62
+START r1-kmod
+DONE r1-kmod Requests/sec: 115737.37
+START r1-hybrid
+DONE r1-hybrid Requests/sec: 109484.55
+START r2-kmod
+DONE r2-kmod Requests/sec: 107865.86
+START r2-baseline
+DONE r2-baseline Requests/sec: 118653.20
+START r2-hybrid
+DONE r2-hybrid Requests/sec: 114578.40
+START r2-procfs
+DONE r2-procfs Requests/sec: 114134.73
+START r3-hybrid
+DONE r3-hybrid Requests/sec: 115319.48
+START r3-kmod
+DONE r3-kmod Requests/sec: 119627.37
+START r3-procfs
+DONE r3-procfs Requests/sec: 113960.20
+START r3-baseline
+DONE r3-baseline Requests/sec: 115313.93

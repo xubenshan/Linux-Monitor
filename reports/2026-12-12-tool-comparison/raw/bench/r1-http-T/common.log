@@ -1,0 +1,1430 @@
+1797055900972984525 top -b -p 1345902 -d 1 -n 2 top - 14:11:39 up 5 days, 15:43, 10 users,  load average: 0.31, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.1 us,  6.2 sy,  0.0 ni, 91.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.6 free,   4289.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7630.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11524   5820 S   0.0   0.1   0:00.01 python3
+
+top - 14:11:40 up 5 days, 15:43, 10 users,  load average: 0.31, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  2.5 sy,  0.0 ni, 95.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.6 free,   4289.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7630.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11524   5820 S   0.0   0.1   0:00.01 python3
+
+1797055900974703454 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4390992     1148680       79536     6961660     7814716
+Swap:        4194300         464     4193836
+
+1797055902982702258 top -b -p 1345902 -d 1 -n 2 top - 14:11:41 up 5 days, 15:43, 10 users,  load average: 0.31, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  0.0 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.4 free,   4287.5 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:42 up 5 days, 15:43, 10 users,  load average: 0.29, 0.36, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.8 sy,  0.0 ni, 96.8 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.4 free,   4287.5 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+1797055902984073316 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4390632     1149036       79536     6961664     7815076
+Swap:        4194300         464     4193836
+
+1797055904977539161 top -b -p 1345902 -d 1 -n 2 top - 14:11:43 up 5 days, 15:43, 10 users,  load average: 0.29, 0.36, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.8 free,   4289.0 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7630.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:44 up 5 days, 15:43, 10 users,  load average: 0.29, 0.36, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.3 sy,  0.0 ni, 96.1 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.8 free,   4289.0 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7630.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+1797055904980428185 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4389372     1150292       79536     6961668     7816336
+Swap:        4194300         464     4193836
+
+1797055906982120750 top -b -p 1345902 -d 1 -n 2 top - 14:11:45 up 5 days, 15:43, 10 users,  load average: 0.29, 0.36, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1121.7 free,   4288.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7631.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:46 up 5 days, 15:43, 10 users,  load average: 0.29, 0.36, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.7 sy,  0.0 ni, 95.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1121.7 free,   4288.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7631.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11536   5820 S   0.0   0.1   0:00.02 python3
+
+1797055906984204417 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4391888     1147772       79536     6961672     7813820
+Swap:        4194300         464     4193836
+
+1797055908987263320 top -b -p 1345902 -d 1 -n 2 top - 14:11:47 up 5 days, 15:43, 10 users,  load average: 0.34, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 95.0 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1117.7 free,   4292.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11540   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:48 up 5 days, 15:43, 10 users,  load average: 0.34, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.5 us,  1.9 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1117.7 free,   4292.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16264  11540   5820 S   0.0   0.1   0:00.02 python3
+
+1797055908989730442 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4390704     1148948       79536     6961680     7815004
+Swap:        4194300         464     4193836
+
+1797055910974589551 top -b -p 1345902 -d 1 -n 2 top - 14:11:49 up 5 days, 15:43, 10 users,  load average: 0.34, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 94.7 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.2 free,   4287.7 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11548   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:50 up 5 days, 15:43, 10 users,  load average: 0.34, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  2.6 sy,  0.0 ni, 96.3 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.2 free,   4287.7 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11548   5820 S   0.0   0.1   0:00.02 python3
+
+1797055910976245517 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4391904     1147748       79536     6961680     7813804
+Swap:        4194300         464     4193836
+
+1797055912985033871 top -b -p 1345902 -d 1 -n 2 top - 14:11:51 up 5 days, 15:43, 10 users,  load average: 0.34, 0.37, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.0 free,   4289.9 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7629.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11552   5820 S   0.0   0.1   0:00.02 python3
+
+top - 14:11:52 up 5 days, 15:43, 10 users,  load average: 0.40, 0.38, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  1.9 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.0 free,   4289.9 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7629.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11552   5820 S   0.0   0.1   0:00.02 python3
+
+1797055912987582892 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4388060     1151588       79536     6961684     7817648
+Swap:        4194300         464     4193836
+
+1797055914973454243 top -b -p 1345902 -d 1 -n 2 top - 14:11:53 up 5 days, 15:43, 10 users,  load average: 0.40, 0.38, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  3.6 sy,  0.0 ni, 94.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1124.2 free,   4285.6 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7634.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:11:54 up 5 days, 15:43, 10 users,  load average: 0.40, 0.38, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  4.3 sy,  0.0 ni, 93.2 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1124.2 free,   4285.6 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7634.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055914975166153 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4391724     1147924       79536     6961684     7813984
+Swap:        4194300         464     4193836
+
+1797055916978107335 top -b -p 1345902 -d 1 -n 2 top - 14:11:55 up 5 days, 15:43, 10 users,  load average: 0.40, 0.38, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.4 sy,  0.0 ni, 94.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1119.1 free,   4290.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7628.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:11:56 up 5 days, 15:43, 10 users,  load average: 0.40, 0.38, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.5 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  11919.6 total,   1119.1 free,   4290.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7628.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055916980866688 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4392524     1147124       79536     6961684     7813184
+Swap:        4194300         464     4193836
+
+1797055918982299571 top -b -p 1345902 -d 1 -n 2 top - 14:11:57 up 5 days, 15:43, 10 users,  load average: 0.44, 0.39, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.7 sy,  0.0 ni, 98.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1117.5 free,   4292.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:11:58 up 5 days, 15:43, 10 users,  load average: 0.44, 0.39, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.8 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1117.5 free,   4292.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055918983740327 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4394788     1144856       79536     6961688     7810920
+Swap:        4194300         464     4193836
+
+1797055920973409502 top -b -p 1345902 -d 1 -n 2 top - 14:11:59 up 5 days, 15:43, 10 users,  load average: 0.44, 0.39, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1118.0 free,   4291.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:12:00 up 5 days, 15:43, 10 users,  load average: 0.44, 0.39, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  2.0 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1118.0 free,   4291.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7627.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055920975448099 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4392580     1147064       79536     6961688     7813128
+Swap:        4194300         464     4193836
+
+1797055922974089013 top -b -p 1345902 -d 1 -n 2 top - 14:12:01 up 5 days, 15:43, 10 users,  load average: 0.44, 0.39, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.4 sy,  0.0 ni, 93.1 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1121.7 free,   4288.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7631.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:12:02 up 5 days, 15:43, 10 users,  load average: 0.57, 0.42, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  6.1 sy,  0.0 ni, 91.1 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1121.7 free,   4288.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7631.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055922975774961 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4392928     1146716       79536     6961688     7812780
+Swap:        4194300         464     4193836
+
+1797055924982612168 top -b -p 1345902 -d 1 -n 2 top - 14:12:03 up 5 days, 15:43, 10 users,  load average: 0.57, 0.42, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  1.6 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1119.0 free,   4290.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7628.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:12:04 up 5 days, 15:44, 10 users,  load average: 0.57, 0.42, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.0 sy,  0.0 ni, 96.6 id,  0.2 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1119.0 free,   4290.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7628.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11556   5820 S   0.0   0.1   0:00.03 python3
+
+1797055924984087652 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4392840     1146804       79536     6961692     7812868
+Swap:        4194300         464     4193836
+
+1797055926977405666 top -b -p 1345902 -d 1 -n 2 top - 14:12:05 up 5 days, 15:44, 10 users,  load average: 0.57, 0.42, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.1 free,   4289.7 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7629.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11560   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:12:06 up 5 days, 15:44, 10 users,  load average: 0.57, 0.42, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.1 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1120.1 free,   4289.7 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7629.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11560   5820 S   0.0   0.1   0:00.03 python3
+
+1797055926979428715 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4387544     1152100       79536     6961692     7818164
+Swap:        4194300         464     4193836
+
+1797055928976303057 top -b -p 1345902 -d 1 -n 2 top - 14:12:07 up 5 days, 15:44, 10 users,  load average: 0.52, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1124.7 free,   4285.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7634.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11560   5820 S   0.0   0.1   0:00.03 python3
+
+top - 14:12:08 up 5 days, 15:44, 10 users,  load average: 0.52, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  2.1 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1124.7 free,   4285.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7634.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11560   5820 S   0.0   0.1   0:00.03 python3
+
+1797055928979260141 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4390216     1149424       79536     6961692     7815492
+Swap:        4194300         464     4193836
+
+1797055930976657209 top -b -p 1345902 -d 1 -n 2 top - 14:12:09 up 5 days, 15:44, 10 users,  load average: 0.52, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 94.5 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.5 free,   4287.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:10 up 5 days, 15:44, 10 users,  load average: 0.52, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  6.3 sy,  0.0 ni, 90.1 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1122.5 free,   4287.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7632.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055930980911192 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4385844     1153788       79536     6961700     7819864
+Swap:        4194300         464     4193836
+
+1797055932978054849 top -b -p 1345902 -d 1 -n 2 top - 14:12:11 up 5 days, 15:44, 10 users,  load average: 0.52, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.5 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1125.7 free,   4284.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7635.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:12 up 5 days, 15:44, 10 users,  load average: 0.48, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  1.8 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1125.7 free,   4284.1 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7635.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055932979307677 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4385300     1154332       79536     6961700     7820408
+Swap:        4194300         464     4193836
+
+1797055934986100731 top -b -p 1345902 -d 1 -n 2 top - 14:12:13 up 5 days, 15:44, 10 users,  load average: 0.48, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1126.6 free,   4283.2 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7636.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:14 up 5 days, 15:44, 10 users,  load average: 0.48, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  2.6 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1126.6 free,   4283.2 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7636.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055934988590036 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4383148     1156484       79536     6961700     7822560
+Swap:        4194300         464     4193836
+
+1797055936979036738 top -b -p 1345902 -d 1 -n 2 top - 14:12:15 up 5 days, 15:44, 10 users,  load average: 0.48, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.0 free,   4278.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:16 up 5 days, 15:44, 10 users,  load average: 0.48, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.1 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.0 free,   4278.8 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055936980844627 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4376532     1163100       79536     6961708     7829176
+Swap:        4194300         464     4193836
+
+1797055938970993665 top -b -p 1345902 -d 1 -n 2 top - 14:12:17 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.1 us, 10.2 sy,  0.0 ni, 83.7 id,  0.0 wa,  0.0 hi,  2.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.2 free,   4274.6 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7645.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:18 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  3.9 sy,  0.0 ni, 93.7 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.2 free,   4274.6 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7645.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055938973186086 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379244     1160380       79536     6961708     7826464
+Swap:        4194300         464     4193836
+
+1797055940974145968 top -b -p 1345902 -d 1 -n 2 top - 14:12:19 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.5 free,   4277.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:20 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.5 us,  1.6 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.5 free,   4277.3 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055940977524391 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379924     1159700       79536     6961708     7825784
+Swap:        4194300         464     4193836
+
+1797055942979900331 top -b -p 1345902 -d 1 -n 2 top - 14:12:21 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.4 sy,  0.0 ni, 94.8 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.7 free,   4277.0 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:22 up 5 days, 15:44, 10 users,  load average: 0.56, 0.43, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  1.9 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.7 free,   4277.0 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055942981874261 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381952     1157668       79536     6961712     7823756
+Swap:        4194300         464     4193836
+
+1797055944988779596 top -b -p 1345902 -d 1 -n 2 top - 14:12:23 up 5 days, 15:44, 10 users,  load average: 0.56, 0.43, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.8 free,   4278.9 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:24 up 5 days, 15:44, 10 users,  load average: 0.56, 0.43, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.3 sy,  0.0 ni, 96.1 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.8 free,   4278.9 used,   6798.5 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055944990340622 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378788     1160832       79536     6961716     7826920
+Swap:        4194300         464     4193836
+
+1797055946974090732 top -b -p 1345902 -d 1 -n 2 top - 14:12:25 up 5 days, 15:44, 10 users,  load average: 0.56, 0.43, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.1 us,  8.2 sy,  0.0 ni, 85.7 id,  0.0 wa,  0.0 hi,  2.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.2 free,   4277.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+top - 14:12:26 up 5 days, 15:44, 10 users,  load average: 0.56, 0.43, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.3 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.2 free,   4277.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.04 python3
+
+1797055946975394349 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4380256     1159360       79536     6961716     7825452
+Swap:        4194300         464     4193836
+
+1797055948974980580 top -b -p 1345902 -d 1 -n 2 top - 14:12:27 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.6 free,   4279.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+top - 14:12:28 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.1 sy,  0.0 ni, 96.3 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.6 free,   4279.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+1797055948976982363 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382020     1157596       79536     6961720     7823688
+Swap:        4194300         464     4193836
+
+1797055950979422011 top -b -p 1345902 -d 1 -n 2 top - 14:12:29 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.9 us,  3.7 sy,  0.0 ni, 94.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.2 free,   4278.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+top - 14:12:30 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.4 sy,  0.0 ni, 96.1 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.2 free,   4278.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+1797055950981235117 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378800     1160812       79536     6961720     7826908
+Swap:        4194300         464     4193836
+
+1797055952974322850 top -b -p 1345902 -d 1 -n 2 top - 14:12:31 up 5 days, 15:44, 10 users,  load average: 0.52, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.7 us,  3.7 sy,  0.0 ni, 92.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.9 free,   4275.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+top - 14:12:32 up 5 days, 15:44, 10 users,  load average: 0.47, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.6 sy,  0.0 ni, 95.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.9 free,   4275.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.05 python3
+
+1797055952977440522 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379044     1160568       79536     6961720     7826664
+Swap:        4194300         464     4193836
+
+1797055954972751102 top -b -p 1345902 -d 1 -n 2 top - 14:12:33 up 5 days, 15:44, 10 users,  load average: 0.47, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.4 sy,  0.0 ni, 94.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.06 python3
+
+top - 14:12:34 up 5 days, 15:44, 10 users,  load average: 0.47, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.0 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.06 python3
+
+1797055954974624962 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4376832     1162776       79536     6961724     7828876
+Swap:        4194300         464     4193836
+
+1797055956974967929 top -b -p 1345902 -d 1 -n 2 top - 14:12:35 up 5 days, 15:44, 10 users,  load average: 0.47, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  3.6 sy,  0.0 ni, 94.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1134.1 free,   4275.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.06 python3
+
+top - 14:12:36 up 5 days, 15:44, 10 users,  load average: 0.47, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.4 sy,  0.0 ni, 95.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1134.1 free,   4275.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11564   5820 S   0.0   0.1   0:00.06 python3
+
+1797055956977775173 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4376228     1163380       79536     6961724     7829480
+Swap:        4194300         464     4193836
+
+1797055958977989915 top -b -p 1345902 -d 1 -n 2 top - 14:12:37 up 5 days, 15:44, 10 users,  load average: 0.44, 0.40, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.6 us,  3.6 sy,  0.0 ni, 91.1 id,  1.8 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.1 free,   4274.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7644.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11568   5820 S   0.0   0.1   0:00.06 python3
+
+top - 14:12:38 up 5 days, 15:44, 10 users,  load average: 0.44, 0.40, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.6 us,  1.9 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.1 free,   4274.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7644.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11568   5820 S   0.0   0.1   0:00.06 python3
+
+1797055958981417671 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378076     1161528       79536     6961728     7827632
+Swap:        4194300         464     4193836
+
+1797055960979880448 top -b -p 1345902 -d 1 -n 2 top - 14:12:39 up 5 days, 15:44, 10 users,  load average: 0.44, 0.40, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.06 python3
+
+top - 14:12:40 up 5 days, 15:44, 10 users,  load average: 0.44, 0.40, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  4.5 sy,  0.0 ni, 92.8 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.06 python3
+
+1797055960984627492 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377900     1161704       79536     6961732     7827808
+Swap:        4194300         464     4193836
+
+1797055962977795074 top -b -p 1345902 -d 1 -n 2 top - 14:12:41 up 5 days, 15:44, 10 users,  load average: 0.44, 0.40, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.4 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.5 free,   4277.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:42 up 5 days, 15:44, 10 users,  load average: 0.40, 0.40, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.1 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.5 free,   4277.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055962979388824 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4380700     1158900       79536     6961732     7825008
+Swap:        4194300         464     4193836
+
+1797055964977116169 top -b -p 1345902 -d 1 -n 2 top - 14:12:43 up 5 days, 15:44, 10 users,  load average: 0.40, 0.40, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.4 us,  5.2 sy,  0.0 ni, 91.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.2 free,   4278.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:44 up 5 days, 15:44, 10 users,  load average: 0.40, 0.40, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.5 us,  2.1 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.2 free,   4278.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055964979072612 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381368     1158232       79536     6961732     7824340
+Swap:        4194300         464     4193836
+
+1797055966979268306 top -b -p 1345902 -d 1 -n 2 top - 14:12:45 up 5 days, 15:44, 10 users,  load average: 0.40, 0.40, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 98.3 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.3 free,   4276.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:46 up 5 days, 15:44, 10 users,  load average: 0.40, 0.40, 0.47
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.4 sy,  0.0 ni, 95.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.3 free,   4276.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055966981204506 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4374140     1165456       79536     6961736     7831568
+Swap:        4194300         464     4193836
+
+1797055968979126625 top -b -p 1345902 -d 1 -n 2 top - 14:12:47 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.3 sy,  0.0 ni, 95.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.5 free,   4271.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:48 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.2 us,  5.9 sy,  0.0 ni, 90.3 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.5 free,   4271.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055968981122043 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4373708     1165880       79536     6961744     7832000
+Swap:        4194300         464     4193836
+
+1797055970983776018 top -b -p 1345902 -d 1 -n 2 top - 14:12:49 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us,  3.5 sy,  0.0 ni, 91.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.9 free,   4270.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:50 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.3 us,  2.3 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.9 free,   4270.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055970986662130 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4372736     1166852       79536     6961744     7832972
+Swap:        4194300         464     4193836
+
+1797055972976668002 top -b -p 1345902 -d 1 -n 2 top - 14:12:51 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.4 sy,  0.0 ni, 94.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.1 free,   4271.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:52 up 5 days, 15:44, 10 users,  load average: 0.49, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  4.1 sy,  0.0 ni, 93.8 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1138.1 free,   4271.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7648.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055972978343367 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4380212     1159372       79536     6961748     7825496
+Swap:        4194300         464     4193836
+
+1797055974974291429 top -b -p 1345902 -d 1 -n 2 top - 14:12:53 up 5 days, 15:44, 10 users,  load average: 0.49, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.2 free,   4277.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:54 up 5 days, 15:44, 10 users,  load average: 0.49, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.8 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.2 free,   4277.6 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055974977070997 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377664     1161920       79536     6961752     7828044
+Swap:        4194300         464     4193836
+
+1797055976971339914 top -b -p 1345902 -d 1 -n 2 top - 14:12:55 up 5 days, 15:44, 10 users,  load average: 0.49, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  3.6 sy,  0.0 ni, 94.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1134.8 free,   4275.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7644.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:56 up 5 days, 15:44, 10 users,  load average: 0.49, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.5 us,  5.7 sy,  0.0 ni, 90.3 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st 
+MiB Mem :  11919.6 total,   1134.8 free,   4275.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7644.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055976973389602 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379048     1160532       79536     6961752     7826660
+Swap:        4194300         464     4193836
+
+1797055978973760010 top -b -p 1345902 -d 1 -n 2 top - 14:12:57 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 94.7 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.5 free,   4278.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+top - 14:12:58 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.4 sy,  0.0 ni, 95.9 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.5 free,   4278.2 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.07 python3
+
+1797055978975765464 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382572     1157004       79536     6961760     7823136
+Swap:        4194300         464     4193836
+
+1797055980972615084 top -b -p 1345902 -d 1 -n 2 top - 14:12:59 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.7 free,   4276.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+top - 14:13:00 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.1 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.7 free,   4276.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+1797055980974335837 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377400     1162172       79536     6961760     7828308
+Swap:        4194300         464     4193836
+
+1797055982978234328 top -b -p 1345902 -d 1 -n 2 top - 14:13:01 up 5 days, 15:44, 10 users,  load average: 0.45, 0.41, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 94.7 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.9 free,   4275.8 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+top - 14:13:02 up 5 days, 15:44, 10 users,  load average: 0.50, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.1 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.9 free,   4275.8 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+1797055982980881371 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378976     1160588       79536     6961768     7826732
+Swap:        4194300         464     4193836
+
+1797055984978126080 top -b -p 1345902 -d 1 -n 2 top - 14:13:03 up 5 days, 15:44, 10 users,  load average: 0.50, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.9 us,  7.8 sy,  0.0 ni, 86.3 id,  0.0 wa,  0.0 hi,  2.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.1 free,   4279.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+top - 14:13:04 up 5 days, 15:45, 10 users,  load average: 0.50, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  4.8 sy,  0.0 ni, 92.4 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.1 free,   4279.7 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11572   5820 S   0.0   0.1   0:00.08 python3
+
+1797055984979318084 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381048     1158508       79536     6961776     7824660
+Swap:        4194300         464     4193836
+
+1797055986977603551 top -b -p 1345902 -d 1 -n 2 top - 14:13:05 up 5 days, 15:45, 10 users,  load average: 0.50, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.4 free,   4278.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.08 python3
+
+top - 14:13:06 up 5 days, 15:45, 10 users,  load average: 0.50, 0.42, 0.48
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.6 us,  1.8 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.4 free,   4278.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.08 python3
+
+1797055986979348685 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382872     1156684       79536     6961776     7822836
+Swap:        4194300         464     4193836
+
+1797055988973273899 top -b -p 1345902 -d 1 -n 2 top - 14:13:07 up 5 days, 15:45, 10 users,  load average: 0.70, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  3.4 sy,  0.0 ni, 93.1 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.4 free,   4279.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:08 up 5 days, 15:45, 10 users,  load average: 0.70, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.0 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.4 free,   4279.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055988974929067 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381960     1157596       79536     6961776     7823748
+Swap:        4194300         464     4193836
+
+1797055990972135181 top -b -p 1345902 -d 1 -n 2 top - 14:13:09 up 5 days, 15:45, 10 users,  load average: 0.70, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.5 free,   4279.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:10 up 5 days, 15:45, 10 users,  load average: 0.70, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.8 sy,  0.0 ni, 95.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.5 free,   4279.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055990973751182 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377452     1162100       79536     6961780     7828256
+Swap:        4194300         464     4193836
+
+1797055992973173345 top -b -p 1345902 -d 1 -n 2 top - 14:13:11 up 5 days, 15:45, 10 users,  load average: 0.70, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.0 us,  8.0 sy,  0.0 ni, 88.0 id,  0.0 wa,  0.0 hi,  2.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:12 up 5 days, 15:45, 10 users,  load average: 0.72, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.2 us,  2.8 sy,  0.0 ni, 95.6 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.6 free,   4276.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055992974321951 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377220     1162332       79536     6961780     7828488
+Swap:        4194300         464     4193836
+
+1797055994972850552 top -b -p 1345902 -d 1 -n 2 top - 14:13:13 up 5 days, 15:45, 10 users,  load average: 0.72, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.2 free,   4274.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7645.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:14 up 5 days, 15:45, 10 users,  load average: 0.72, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.6 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1135.2 free,   4274.5 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7645.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055994974764181 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4377096     1162452       79536     6961792     7828612
+Swap:        4194300         464     4193836
+
+1797055996976343713 top -b -p 1345902 -d 1 -n 2 top - 14:13:15 up 5 days, 15:45, 10 users,  load average: 0.72, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.7 free,   4276.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:16 up 5 days, 15:45, 10 users,  load average: 0.72, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.8 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.7 free,   4276.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055996979224670 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378604     1160940       79536     6961796     7827104
+Swap:        4194300         464     4193836
+
+1797055998976976595 top -b -p 1345902 -d 1 -n 2 top - 14:13:17 up 5 days, 15:45, 10 users,  load average: 0.67, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 96.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.4 free,   4276.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:18 up 5 days, 15:45, 10 users,  load average: 0.67, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  2.5 sy,  0.0 ni, 96.0 id,  0.2 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.4 free,   4276.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797055998979020645 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379036     1160500       79536     6961800     7826672
+Swap:        4194300         464     4193836
+
+1797056000978730402 top -b -p 1345902 -d 1 -n 2 top - 14:13:19 up 5 days, 15:45, 10 users,  load average: 0.67, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.3 free,   4276.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+top - 14:13:20 up 5 days, 15:45, 10 users,  load average: 0.67, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  1.6 sy,  0.0 ni, 97.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1133.3 free,   4276.4 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7643.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.09 python3
+
+1797056000981946261 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379004     1160528       79536     6961800     7826704
+Swap:        4194300         464     4193836
+
+1797056002978976577 top -b -p 1345902 -d 1 -n 2 top - 14:13:21 up 5 days, 15:45, 10 users,  load average: 0.67, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.6 free,   4277.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+top - 14:13:22 up 5 days, 15:45, 10 users,  load average: 0.69, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.3 us,  2.6 sy,  0.0 ni, 95.4 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.6 free,   4277.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+1797056002981738133 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4378848     1160680       79536     6961804     7826860
+Swap:        4194300         464     4193836
+
+1797056004976651825 top -b -p 1345902 -d 1 -n 2 top - 14:13:23 up 5 days, 15:45, 10 users,  load average: 0.69, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.6 free,   4278.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+top - 14:13:24 up 5 days, 15:45, 10 users,  load average: 0.69, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.3 us,  2.0 sy,  0.0 ni, 95.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.6 free,   4278.1 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+1797056004979442632 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381704     1157824       79536     6961804     7824004
+Swap:        4194300         464     4193836
+
+1797056006976032889 top -b -p 1345902 -d 1 -n 2 top - 14:13:25 up 5 days, 15:45, 10 users,  load average: 0.69, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 94.7 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.8 free,   4281.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+top - 14:13:26 up 5 days, 15:45, 10 users,  load average: 0.69, 0.47, 0.50
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  4.2 sy,  0.0 ni, 93.4 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.8 free,   4281.9 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+1797056006978302207 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382656     1156872       79536     6961804     7823052
+Swap:        4194300         464     4193836
+
+1797056008984070819 top -b -p 1345902 -d 1 -n 2 top - 14:13:27 up 5 days, 15:45, 10 users,  load average: 0.64, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1129.9 free,   4279.8 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7639.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+top - 14:13:28 up 5 days, 15:45, 10 users,  load average: 0.64, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  2.8 sy,  0.0 ni, 95.8 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  11919.6 total,   1129.9 free,   4279.8 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7639.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+1797056008987600849 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4383552     1155972       79536     6961812     7822156
+Swap:        4194300         464     4193836
+
+1797056010976006806 top -b -p 1345902 -d 1 -n 2 top - 14:13:29 up 5 days, 15:45, 10 users,  load average: 0.64, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  1.8 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1129.4 free,   4280.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7639.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+top - 14:13:30 up 5 days, 15:45, 10 users,  load average: 0.64, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  2.0 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1129.4 free,   4280.3 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7639.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11576   5820 S   0.0   0.1   0:00.10 python3
+
+1797056010979621274 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382888     1156632       79536     6961812     7822820
+Swap:        4194300         464     4193836
+
+1797056012978181882 top -b -p 1345902 -d 1 -n 2 top - 14:13:31 up 5 days, 15:45, 10 users,  load average: 0.64, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.4 sy,  0.0 ni, 94.9 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.7 free,   4279.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+top - 14:13:32 up 5 days, 15:45, 10 users,  load average: 0.59, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.0 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.7 free,   4279.0 used,   6798.6 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+1797056012979794918 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4382464     1157056       79536     6961812     7823244
+Swap:        4194300         464     4193836
+
+1797056014978113011 top -b -p 1345902 -d 1 -n 2 top - 14:13:33 up 5 days, 15:45, 10 users,  load average: 0.59, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.5 free,   4278.2 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+top - 14:13:34 up 5 days, 15:45, 10 users,  load average: 0.59, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.1 us,  5.9 sy,  0.0 ni, 90.7 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.5 free,   4278.2 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+1797056014981023490 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4380220     1159292       79536     6961820     7825488
+Swap:        4194300         464     4193836
+
+1797056016979995776 top -b -p 1345902 -d 1 -n 2 top - 14:13:35 up 5 days, 15:45, 10 users,  load average: 0.59, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.8 us,  0.0 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.7 free,   4279.0 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+top - 14:13:36 up 5 days, 15:45, 10 users,  load average: 0.59, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  1.8 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.7 free,   4279.0 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11580   5820 S   0.0   0.1   0:00.11 python3
+
+1797056016983264655 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381844     1157668       79536     6961820     7823864
+Swap:        4194300         464     4193836
+
+1797056018976026540 top -b -p 1345902 -d 1 -n 2 top - 14:13:37 up 5 days, 15:45, 10 users,  load average: 0.62, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 96.5 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.5 free,   4282.2 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+top - 14:13:38 up 5 days, 15:45, 10 users,  load average: 0.62, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.5 sy,  0.0 ni, 97.1 id,  0.2 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.5 free,   4282.2 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+1797056018977921320 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381128     1158380       79536     6961824     7824580
+Swap:        4194300         464     4193836
+
+1797056020982224725 top -b -p 1345902 -d 1 -n 2 top - 14:13:39 up 5 days, 15:45, 10 users,  load average: 0.62, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.6 sy,  0.0 ni, 96.8 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.4 free,   4277.3 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+top - 14:13:40 up 5 days, 15:45, 10 users,  load average: 0.62, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.5 sy,  0.0 ni, 97.1 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.4 free,   4277.3 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+1797056020983863330 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4379572     1159932       79536     6961828     7826136
+Swap:        4194300         464     4193836
+
+1797056022980370560 top -b -p 1345902 -d 1 -n 2 top - 14:13:41 up 5 days, 15:45, 10 users,  load average: 0.62, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.9 us,  5.7 sy,  0.0 ni, 92.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.7 free,   4276.9 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+top - 14:13:42 up 5 days, 15:45, 10 users,  load average: 0.57, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  5.4 sy,  0.0 ni, 91.2 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st 
+MiB Mem :  11919.6 total,   1132.7 free,   4276.9 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7642.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+1797056022981913439 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381840     1157664       79536     6961828     7823868
+Swap:        4194300         464     4193836
+
+1797056024977798499 top -b -p 1345902 -d 1 -n 2 top - 14:13:43 up 5 days, 15:45, 10 users,  load average: 0.57, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.7 us,  1.7 sy,  0.0 ni, 96.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.5 free,   4279.1 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+top - 14:13:44 up 5 days, 15:45, 10 users,  load average: 0.57, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.0 us,  2.5 sy,  0.0 ni, 95.9 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1130.5 free,   4279.1 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7640.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+1797056024980264664 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381288     1158212       79536     6961832     7824420
+Swap:        4194300         464     4193836
+
+1797056026976358606 top -b -p 1345902 -d 1 -n 2 top - 14:13:45 up 5 days, 15:45, 10 users,  load average: 0.57, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.8 sy,  0.0 ni, 98.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.3 free,   4278.4 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+top - 14:13:46 up 5 days, 15:45, 10 users,  load average: 0.57, 0.46, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.5 us,  1.9 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st 
+MiB Mem :  11919.6 total,   1131.3 free,   4278.4 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7641.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.12 python3
+
+1797056026979235955 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4381152     1158348       79536     6961836     7824556
+Swap:        4194300         464     4193836
+
+1797056028975122334 top -b -p 1345902 -d 1 -n 2 top - 14:13:47 up 5 days, 15:45, 10 users,  load average: 0.60, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.4 sy,  0.0 ni, 94.8 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.6 free,   4282.1 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.13 python3
+
+top - 14:13:48 up 5 days, 15:45, 10 users,  load average: 0.60, 0.47, 0.49
+Tasks:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  2.0 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st 
+MiB Mem :  11919.6 total,   1127.6 free,   4282.1 used,   6798.7 buff/cache     
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7637.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+1345902 user       20   0   16344  11584   5820 S   0.0   0.1   0:00.13 python3
+
+1797056028977901220 free -k                total        used        free      shared  buff/cache   available
+Mem:        12205708     4383156     1156344       79536     6961840     7822552
+Swap:        4194300         464     4193836
+

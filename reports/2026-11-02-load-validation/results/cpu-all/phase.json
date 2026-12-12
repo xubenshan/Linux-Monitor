@@ -1,0 +1,13 @@
+{
+  "phase": "cpu-all",
+  "start": 1793601578.5124366,
+  "end": 1793601638.5150661,
+  "command": [
+    "stress",
+    "--cpu",
+    "6",
+    "--timeout",
+    "62s"
+  ],
+  "duration": 60
+}

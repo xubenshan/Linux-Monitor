@@ -1,0 +1,67 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:29:58Z",
+      "total": 12.2057,
+      "free": 2.22501,
+      "avail": 7.75166,
+      "buffers": 0.685684,
+      "cached": 4.6347,
+      "active": 2.49096,
+      "inactive": 6.53044,
+      "dirty": 0.001824
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:29:48Z",
+      "total": 12.2057,
+      "free": 2.22242,
+      "avail": 7.74894,
+      "buffers": 0.68568,
+      "cached": 4.63458,
+      "active": 2.49042,
+      "inactive": 6.53031,
+      "dirty": 0.001084
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:29:38Z",
+      "total": 12.2057,
+      "free": 2.22277,
+      "avail": 7.74919,
+      "buffers": 0.68568,
+      "cached": 4.63447,
+      "active": 2.49209,
+      "inactive": 6.53021,
+      "dirty": 0.001812
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:29:28Z",
+      "total": 12.2057,
+      "free": 2.22532,
+      "avail": 7.75163,
+      "buffers": 0.68568,
+      "cached": 4.63436,
+      "active": 2.49162,
+      "inactive": 6.5301,
+      "dirty": 0.000436
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:29:18Z",
+      "total": 12.2057,
+      "free": 2.23049,
+      "avail": 7.75668,
+      "buffers": 0.68568,
+      "cached": 4.63426,
+      "active": 2.49138,
+      "inactive": 6.52998,
+      "dirty": 0.001248
+    }
+  ],
+  "total_count": 5,
+  "page": 1,
+  "page_size": 1000
+}

@@ -1,0 +1,42 @@
+from lab import *
+g=sys.argv[1]
+d=Path('raw/monitor')/('validate-'+g)
+d.mkdir()
+def rpc(action):
+ run('timeout -k1 5 python3 scripts/rpc.py '+action,stdout=open(d/(action+'.txt'),'w'),check=True)
+def snap():
+ v=[time.time_ns(),time.monotonic_ns(),phase]
+ for row in open('/proc/stat'):
+  if not row.startswith('cpu'):break
+  v+=list(map(int,row.split()[1:9]))
+ v+=[int(x.split()[1]) for x in open('/proc/meminfo') if x.startswith(('MemTotal:','MemAvailable:'))]
+ v+=[int(Path('/sys/class/net/enp0s1/statistics/'+k+'_bytes').read_text()) for k in ['rx','tx']]
+ v+=next(x.split()[3:14] for x in open('/proc/diskstats') if x.split()[2]=='vda')
+ v+=[next((int(x.split()[1]) for x in open('/proc/%d/status'%load.pid) if x.startswith('VmRSS:')),0) if load and load.poll()==None else 0]
+ writer.writerow(v)
+def segment(label,seconds,cmd=None):
+ global phase,load
+ phase=label
+ print(now(),label,flush=True)
+ load=spawn(cmd,d/(label+'.log')) if cmd else None
+ try:
+  deadline=time.monotonic()+seconds
+  while time.monotonic()<deadline:
+   snap();time.sleep(.05)
+  if load:load.wait(4)
+ finally:
+  if load:end(load)
+with services(d,g) as pids, open(d/'reference.csv','w',buffering=1) as f:
+ writer=csv.writer(f);writer.writerow(['ns','mono','phase']+[i+'_'+k for i in ['all']+list('012345') for k in 'usr nice sys idle io irq soft steal'.split()]+['totalKiB','availKiB','rx','tx']+'reads rm rs rt writes wm ws wt inflight busy weight loadKiB'.split())
+ run('ip route get 192.0.2.20',stdout=open(d/'route.log','w'))
+ segment('baseline',5)
+ mp=spawn('timeout 18 mpstat -P ALL 1 14',d/'mpstat.log')
+ segment('cpu3',13,'timeout 16 taskset -c 3 stress -c 1 -t 12')
+ end(mp)
+ rpc('latest')
+ segment('memory',12,"timeout 15 python3 -c 'import time; b=bytearray(1024**3); time.sleep(10)'")
+ segment('tx',12,'timeout 15 iperf3 -c 192.0.2.20 -p 45221 -J -t 10 -b 50M --connect-timeout 2000')
+ segment('rx',12,'timeout 15 iperf3 -c 192.0.2.20 -p 45221 -J -t 10 -b 50M -R --connect-timeout 2000')
+ segment('disk',12,'timeout 16 fio --name=read --filename=disk.lab --rw=randread --bs=4k --direct=1 --iodepth=1 --ioengine=psync --time_based --runtime=10 --rate_iops=2000 --size=64M --output-format=json')
+ segment('settle',3)
+ rpc('get')

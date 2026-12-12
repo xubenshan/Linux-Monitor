@@ -1,0 +1,1 @@
+PASS: stress CPU4 and user-state comparison; physical memory RSS; sync-I/O; fio write/read counters; iperf3 bidirectional rate; five-table historical queries; configured alerts; recovery; MySQL read-connection reconnect.

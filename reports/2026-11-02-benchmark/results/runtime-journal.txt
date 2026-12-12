@@ -1,0 +1,100 @@
+Nov 02 11:28:34 monitor-vm manager[11116]: --- CPU ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   Usage: 1.04418%, User: 0.562249%, System: 0.481928%
+Nov 02 11:28:34 monitor-vm manager[11116]:   Nice: 0%, Idle: 98.5542%, IOWait: 0.401606%
+Nov 02 11:28:34 monitor-vm manager[11116]:   IRQ: 0%, SoftIRQ: 0%
+Nov 02 11:28:34 monitor-vm manager[11116]:   Load: 0.47/1.34/1.19
+Nov 02 11:28:34 monitor-vm manager[11116]: --- Memory ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   Used: 14.8001%, Total: 12.2057 MB
+Nov 02 11:28:34 monitor-vm manager[11116]:   Free: 6.18767 MB, Avail: 10.3993 MB
+Nov 02 11:28:34 monitor-vm manager[11116]: --- Network ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   In: 0 B/s, Out: 0 B/s
+Nov 02 11:28:34 monitor-vm manager[11116]:   [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+Nov 02 11:28:34 monitor-vm manager[11116]: --- Disk ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 3.65%
+Nov 02 11:28:34 monitor-vm manager[11116]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:34 monitor-vm manager[11116]:   [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 3.65%
+Nov 02 11:28:34 monitor-vm manager[11116]: --- SoftIRQ ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   CPU cores with softirq data: 6
+Nov 02 11:28:34 monitor-vm manager[11116]: --- Change Rates ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   CPU: 113.882%, Mem: -0.0181551%, Load: 0%
+Nov 02 11:28:34 monitor-vm manager[11116]:   NetIn: 0%, NetOut: 0%
+Nov 02 11:28:34 monitor-vm manager[11116]: --- Database ---
+Nov 02 11:28:34 monitor-vm manager[11116]:   Data saved to MySQL (monitor_db)
+Nov 02 11:28:34 monitor-vm manager[11116]: ====================================================
+Nov 02 11:28:35 monitor-vm systemd[1]: Started monitor-worker.service - Monitor Worker with kernel modules and eBPF.
+Nov 02 11:28:35 monitor-vm worker[11549]: Starting Monitor Server (Push Mode)...
+Nov 02 11:28:35 monitor-vm worker[11549]: Manager address: 127.0.0.1:50051
+Nov 02 11:28:35 monitor-vm worker[11549]: Push interval: 10 seconds
+Nov 02 11:28:35 monitor-vm worker[11549]: libbpf: Kernel error message: Exclusivity flag on, cannot modify
+Nov 02 11:28:35 monitor-vm worker[11549]: Attached TC ingress to enp0s1
+Nov 02 11:28:35 monitor-vm worker[11549]: Attached TC egress to enp0s1
+Nov 02 11:28:35 monitor-vm worker[11549]: NetEbpfMonitor: eBPF TC hook loaded successfully
+Nov 02 11:28:35 monitor-vm worker[11549]: MonitorPusher started, pushing to 127.0.0.1:50051 every 10 seconds
+Nov 02 11:28:35 monitor-vm worker[11549]: Press Ctrl+C to exit.
+Nov 02 11:28:35 monitor-vm worker[11549]: ================== Collected Metrics ==================
+Nov 02 11:28:35 monitor-vm worker[11549]: [Host] Hostname: monitor-vm, IP: 192.0.2.10
+Nov 02 11:28:35 monitor-vm worker[11549]: --- CPU Statistics ---
+Nov 02 11:28:35 monitor-vm worker[11549]: --- CPU Load ---
+Nov 02 11:28:35 monitor-vm worker[11549]: [Load] 1min: 0.47, 5min: 1.34, 15min: 1.19
+Nov 02 11:28:35 monitor-vm worker[11549]: --- Memory Info ---
+Nov 02 11:28:35 monitor-vm worker[11549]: [Memory] Used: 14.9953%
+Nov 02 11:28:35 monitor-vm worker[11549]:   Total: 12.2057 MB, Free: 6.16342 MB, Avail: 10.3754 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   Buffers: 0.172128 MB, Cached: 4.17318 MB, SwapCached: 0 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   Active: 2.8714 MB, Inactive: 2.72671 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   ActiveAnon: 1.32278 MB, InactiveAnon: 0 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   ActiveFile: 1.54862 MB, InactiveFile: 2.72671 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   Dirty: 0.00098 MB, Writeback: 0 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   AnonPages: 1.27562 MB, Mapped: 0.39936 MB
+Nov 02 11:28:35 monitor-vm worker[11549]:   KReclaimable: 0.152776 MB, SReclaimable: 0.152776 MB, SUnreclaim: 0.136724 MB
+Nov 02 11:28:35 monitor-vm worker[11549]: --- Disk Info ---
+Nov 02 11:28:35 monitor-vm worker[11549]: [vda]
+Nov 02 11:28:35 monitor-vm worker[11549]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Util: 0%, IO_InProgress: 5628514
+Nov 02 11:28:35 monitor-vm worker[11549]:   Reads: 30322, Writes: 14907, SectorsRead: 5146956, SectorsWritten: 11240
+Nov 02 11:28:35 monitor-vm worker[11549]: [vda1]
+Nov 02 11:28:35 monitor-vm worker[11549]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Util: 0%, IO_InProgress: 10
+Nov 02 11:28:35 monitor-vm worker[11549]:   Reads: 147, Writes: 2138, SectorsRead: 36258, SectorsWritten: 75
+Nov 02 11:28:35 monitor-vm worker[11549]: [vda2]
+Nov 02 11:28:35 monitor-vm worker[11549]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+Nov 02 11:28:35 monitor-vm worker[11549]:   Util: 0%, IO_InProgress: 5628504
+Nov 02 11:28:35 monitor-vm worker[11549]:   Reads: 30061, Writes: 12769, SectorsRead: 5106282, SectorsWritten: 11137
+Nov 02 11:28:35 monitor-vm worker[11549]: --- SoftIRQ Info ---
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu0] HI: 148, TIMER: 70825, NET_TX: 8, NET_RX: 9.93877e+07, BLOCK: 2227, IRQ_POLL: 0, TASKLET: 318, SCHED: 60952, HRTIMER: 0, RCU: 73462
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu1] HI: 5, TIMER: 29748, NET_TX: 0, NET_RX: 9.95667e+07, BLOCK: 852, IRQ_POLL: 0, TASKLET: 32, SCHED: 727129, HRTIMER: 300, RCU: 79320
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu2] HI: 1, TIMER: 11497, NET_TX: 4, NET_RX: 1051, BLOCK: 537, IRQ_POLL: 0, TASKLET: 68, SCHED: 114990, HRTIMER: 60, RCU: 34116
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu3] HI: 5, TIMER: 11911, NET_TX: 4, NET_RX: 1134, BLOCK: 496, IRQ_POLL: 0, TASKLET: 36, SCHED: 22234, HRTIMER: 120, RCU: 39796
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu4] HI: 0, TIMER: 9029, NET_TX: 1, NET_RX: 1306, BLOCK: 445, IRQ_POLL: 0, TASKLET: 4, SCHED: 23679, HRTIMER: 59, RCU: 31450
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu5] HI: 4, TIMER: 9552, NET_TX: 3, NET_RX: 1306, BLOCK: 556, IRQ_POLL: 0, TASKLET: 45, SCHED: 23802, HRTIMER: 180, RCU: 30632
+Nov 02 11:28:35 monitor-vm worker[11549]: ========================================================
+Nov 02 11:28:35 monitor-vm manager[11116]: Received monitor data from: monitor-vm
+Nov 02 11:28:35 monitor-vm manager[11116]: BENCH_DB_US,52342.3
+Nov 02 11:28:35 monitor-vm manager[11116]: ================== Received Data ==================
+Nov 02 11:28:35 monitor-vm manager[11116]: Server: monitor-vm_192.0.2.10, Score: 90.8014
+Nov 02 11:28:35 monitor-vm manager[11116]: --- CPU ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   Usage: 0%, User: 0%, System: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   Nice: 0%, Idle: 0%, IOWait: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   IRQ: 0%, SoftIRQ: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   Load: 0.47/1.34/1.19
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Memory ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   Used: 14.9953%, Total: 12.2057 MB
+Nov 02 11:28:35 monitor-vm manager[11116]:   Free: 6.16342 MB, Avail: 10.3754 MB
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Network ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   In: 0 B/s, Out: 0 B/s
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Disk ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]: --- SoftIRQ ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   CPU cores with softirq data: 6
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Change Rates ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   CPU: -100%, Mem: 1.31905%, Load: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   NetIn: 0%, NetOut: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Database ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   Data saved to MySQL (monitor_db)
+Nov 02 11:28:35 monitor-vm manager[11116]: ====================================================
+Nov 02 11:28:35 monitor-vm worker[11549]: BENCH,685.527,6.791,556,53909.9,1
+Nov 02 11:28:35 monitor-vm worker[11549]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<

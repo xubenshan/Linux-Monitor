@@ -1,0 +1,6 @@
+{
+  "monitor-worker": true,
+  "monitor-manager": true,
+  "monitor-kmods": true,
+  "mysql": true
+}

@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:44:16Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:44:06Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:43:56Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:43:46Z"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:43:36Z",
+      "rcv_bytes_rate": 84.0,
+      "snd_bytes_rate": 56.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:43:26Z",
+      "rcv_bytes_rate": 6.0,
+      "snd_bytes_rate": 23.0
+    }
+  ],
+  "total_count": 6,
+  "page": 1,
+  "page_size": 1000
+}

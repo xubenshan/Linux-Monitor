@@ -1,0 +1,8 @@
+from pathlib import Path
+s=Path('$HOME/jianli/monitor_system/verification-2026-11-22/run.py').read_text()
+exec(s[:s.index('memnow=')])
+env=json.loads((OUT/'environment.json').read_text());MEM_THRESHOLD=env['memory_anomaly_threshold']
+for phase in json.loads((OUT/'phases.json').read_text()):
+ queries(OUT/phase['phase'],phase['start'],phase['end'])
+queries(OUT,env['start_epoch'],time.time())
+print('Requeried stored history and details for all completed phases.')

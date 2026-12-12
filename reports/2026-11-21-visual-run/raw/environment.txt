@@ -1,0 +1,5 @@
+Linux monitor-vm 7.0.0-43-generic #43~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 31 07:32:05 UTC 2 aarch64 aarch64 aarch64 GNU/Linux
+6
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       4.1Gi       1.0Gi       142Mi       6.9Gi       7.5Gi
+Swap:          4.0Gi       552Ki       4.0Gi

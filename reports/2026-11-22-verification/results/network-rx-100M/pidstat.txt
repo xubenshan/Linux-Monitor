@@ -1,0 +1,277 @@
+Linux 7.0.0-43-generic (monitor-vm) 	11/22/26 	_aarch64_	(6 CPU)
+
+13:30:14      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:15        0   1482470    0.00    1.00    0.00    0.00    1.00     5  iperf3
+
+13:30:14      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:15        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:15      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:16        0   1482470    0.00    2.00    0.00    0.00    2.00     5  iperf3
+
+13:30:15      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:16        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:16      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:17        0   1482470    0.00    2.00    0.00    0.00    2.00     5  iperf3
+
+13:30:16      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:17        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:17      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:18        0   1482470    0.00    2.00    0.00    0.00    2.00     5  iperf3
+
+13:30:17      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:18        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:18      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:19        0   1482470    1.00    1.00    0.00    0.00    2.00     0  iperf3
+
+13:30:18      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:19        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:19      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:20        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:19      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:20        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:20      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:21        0   1482470    0.00    2.97    0.00    0.00    2.97     0  iperf3
+
+13:30:20      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:21        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:21      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:22        0   1482470    0.00    1.00    0.00    0.00    1.00     0  iperf3
+
+13:30:21      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:22        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:22      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:23        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:22      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:23        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:23      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:24        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:23      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:24        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:24      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:25        0   1482470    0.00    2.00    0.00    0.00    2.00     5  iperf3
+
+13:30:24      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:25        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:25      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:26        0   1482470    0.00    1.00    0.00    0.00    1.00     5  iperf3
+
+13:30:25      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:26        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:26      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:27        0   1482470    0.00    4.90    0.00    0.00    4.90     5  iperf3
+
+13:30:26      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:27        0   1482470      0.98      0.00   15688    3116   0.03  iperf3
+
+13:30:27      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:28        0   1482470    1.00    7.00    0.00    0.00    8.00     5  iperf3
+
+13:30:27      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:28        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:28      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:29        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:28      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:29        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:29      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:30        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:29      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:30        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:30      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:31        0   1482470    0.00    4.00    0.00    0.00    4.00     0  iperf3
+
+13:30:30      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:31        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:31      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:32        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:31      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:32        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:32      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:33        0   1482470    0.00    4.00    0.00    0.00    4.00     0  iperf3
+
+13:30:32      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:33        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:33      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:34        0   1482470    1.00    3.00    0.00    0.00    4.00     0  iperf3
+
+13:30:33      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:34        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:34      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:35        0   1482470    0.00    2.97    0.00    0.00    2.97     0  iperf3
+
+13:30:34      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:35        0   1482470      0.99      0.00   15688    3116   0.03  iperf3
+
+13:30:35      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:36        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:35      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:36        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:36      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:37        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:36      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:37        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:37      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:38        0   1482470    0.00    3.00    0.00    0.00    3.00     5  iperf3
+
+13:30:37      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:38        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:38      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:39        0   1482470    0.00    4.00    0.00    0.00    4.00     0  iperf3
+
+13:30:38      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:39        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:39      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:40        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:39      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:40        0   1482470      1.00      0.00   15688    3116   0.03  iperf3
+
+13:30:40      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:41        0   1482470    1.00    2.00    0.00    0.00    3.00     0  iperf3
+
+13:30:40      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:41        0   1482470      0.00      0.00   15688    3116   0.03  iperf3
+
+13:30:41      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:42        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:41      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:42        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:42      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:43        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:42      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:43        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:43      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:44        0   1482470    0.00    3.96    0.00    0.00    3.96     0  iperf3
+
+13:30:43      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:44        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:44      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:45        0   1482470    1.00    5.00    0.00    0.00    6.00     0  iperf3
+
+13:30:44      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:45        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:45      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:46        0   1482470    0.00    2.00    0.00    0.00    2.00     0  iperf3
+
+13:30:45      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:46        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:46      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:47        0   1482470    0.00    2.91    0.00    0.00    2.91     0  iperf3
+
+13:30:46      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:47        0   1482470      0.97      0.00   15688    3244   0.03  iperf3
+
+13:30:47      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:48        0   1482470    0.00    5.00    0.00    0.00    5.00     0  iperf3
+
+13:30:47      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:48        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:48      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:49        0   1482470    1.00    3.00    0.00    0.00    4.00     0  iperf3
+
+13:30:48      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:49        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:49      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:50        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:49      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:50        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:50      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:51        0   1482470    0.00    2.97    0.00    0.00    2.97     0  iperf3
+
+13:30:50      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:51        0   1482470      0.99      0.00   15688    3244   0.03  iperf3
+
+13:30:51      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:52        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:51      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:52        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:52      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:53        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:52      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:53        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:53      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:54        0   1482470    0.00    3.92    0.00    0.00    3.92     0  iperf3
+
+13:30:53      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:54        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:54      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:55        0   1482470    0.00    4.00    0.00    0.00    4.00     0  iperf3
+
+13:30:54      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:55        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:55      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:56        0   1482470    0.00    5.00    0.00    0.00    5.00     0  iperf3
+
+13:30:55      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:56        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:56      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:57        0   1482470    1.00    2.00    0.00    0.00    3.00     0  iperf3
+
+13:30:56      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:57        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+13:30:57      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:58        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:57      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:58        0   1482470      1.00      0.00   15688    3244   0.03  iperf3
+
+13:30:58      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+13:30:59        0   1482470    0.00    3.00    0.00    0.00    3.00     0  iperf3
+
+13:30:58      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+13:30:59        0   1482470      0.00      0.00   15688    3244   0.03  iperf3
+
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:        0   1482470    0.16    2.95    0.00    0.00    3.10     -  iperf3
+
+Average:      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+Average:        0   1482470      0.60      0.00   15688    3167   0.03  iperf3

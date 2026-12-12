@@ -1,0 +1,28 @@
+{
+  "mode": "procfs",
+  "rep": 2,
+  "counts_before": {
+    "server_performance": 44,
+    "server_net_detail": 81,
+    "server_disk_detail": 126,
+    "server_mem_detail": 44,
+    "server_softirq_detail": 264
+  },
+  "worker_offset": 5821,
+  "manager_offset": 2173,
+  "start_epoch": 1793589605.4744716,
+  "pids": {
+    "nginx": 8964,
+    "mysqld": 6096,
+    "worker": 9818,
+    "manager": 9805
+  },
+  "end_epoch": 1793589665.5673897,
+  "counts_after": {
+    "server_performance": 50,
+    "server_net_detail": 93,
+    "server_disk_detail": 144,
+    "server_mem_detail": 50,
+    "server_softirq_detail": 300
+  }
+}

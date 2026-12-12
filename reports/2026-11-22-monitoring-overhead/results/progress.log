@@ -1,0 +1,19 @@
+START r1-off
+DONE r1-off Requests/sec: 105264.21
+START r1-on
+DONE r1-on Requests/sec: 103087.23
+START r2-on
+Traceback (most recent call last):
+  File "$HOME/monitoring-overhead-2026-11-22/run.py", line 141, in <module>
+    assert "bpf" in filters, filters
+           ^^^^^^^^^^^^^^^^
+AssertionError
+START r2-on
+DONE r2-on Requests/sec: 107442.80
+START r2-off
+DONE r2-off Requests/sec: 113262.58
+START r3-off
+DONE r3-off Requests/sec: 113541.34
+START r3-on
+DONE r3-on Requests/sec: 108144.04
+COMPLETE

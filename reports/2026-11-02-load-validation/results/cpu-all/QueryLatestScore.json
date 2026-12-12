@@ -1,0 +1,22 @@
+{
+  "servers": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "score": 53.6847,
+      "last_update": "2026-11-02T06:40:34Z",
+      "cpu_percent": 100.0,
+      "mem_used_percent": 15.1061,
+      "disk_util_percent": 0.556572,
+      "load_avg_1": 4.02
+    }
+  ],
+  "cluster_stats": {
+    "total_servers": 1,
+    "online_servers": 1,
+    "avg_score": 53.6847,
+    "max_score": 53.6847,
+    "min_score": 53.6847,
+    "best_server": "monitor-vm_192.0.2.10",
+    "worst_server": "monitor-vm_192.0.2.10"
+  }
+}

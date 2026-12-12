@@ -1,0 +1,16 @@
+{
+  "anomalies": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-22T05:30:18Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "WARNING",
+      "value": -0.674224,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    }
+  ],
+  "total_count": 1,
+  "page": 1,
+  "page_size": 1000
+}

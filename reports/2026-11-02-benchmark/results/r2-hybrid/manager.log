@@ -1,0 +1,302 @@
+Starting Monitor Client (Manager Mode)...
+Listening on: 127.0.0.1:50051
+QueryManager: MySQL connection initialized
+QueryManager initialized successfully
+Monitor Client listening on 127.0.0.1:50051
+Waiting for workers to push data...
+Query service available for performance data queries
+Received monitor data from: monitor-vm
+BENCH_DB_US,64144.1
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 80.4882
+
+--- CPU ---
+  Usage: 0%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 2/1.62/0.9
+
+--- Memory ---
+  Used: 15.0394%, Total: 12.2057 MB
+  Free: 6.20214 MB, Avail: 10.37 MB
+
+--- Network ---
+  In: 0 B/s, Out: 0 B/s
+  [mbhost] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,69775.9
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 80.0726
+
+--- CPU ---
+  Usage: 26.8234%, User: 8.03743%, System: 12.7485%
+  Nice: 0%, Idle: 73.1029%, IOWait: 0.0736907%
+  IRQ: 0%, SoftIRQ: 6.0375%
+  Load: 1.92/1.61/0.91
+
+--- Memory ---
+  Used: 14.8964%, Total: 12.2057 MB
+  Free: 6.21918 MB, Avail: 10.3875 MB
+
+--- Network ---
+  In: 1.32628e+07 B/s, Out: 1.54089e+08 B/s
+  [mbhost] Recv: 1.32628e+07 B/s, Send: 1.54089e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.7%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.69%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: -0.950506%, Load: -4%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,64522.6
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 80.0069
+
+--- CPU ---
+  Usage: 26.9318%, User: 7.9512%, System: 13.0638%
+  Nice: 0%, Idle: 72.9776%, IOWait: 0.0906851%
+  IRQ: 0%, SoftIRQ: 5.91678%
+  Load: 1.93/1.62/0.92
+
+--- Memory ---
+  Used: 14.9096%, Total: 12.2057 MB
+  Free: 6.21705 MB, Avail: 10.3859 MB
+
+--- Network ---
+  In: 1.32477e+07 B/s, Out: 1.53905e+08 B/s
+  [mbhost] Recv: 1.32477e+07 B/s, Send: 1.53905e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.74%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.75%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0.403934%, Mem: 0.0886619%, Load: 0.520833%
+  NetIn: -0.113996%, NetOut: -0.119411%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,62696.2
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 79.9784
+
+--- CPU ---
+  Usage: 26.9418%, User: 7.83726%, System: 12.948%
+  Nice: 0%, Idle: 72.9778%, IOWait: 0.0804436%
+  IRQ: 0%, SoftIRQ: 6.15651%
+  Load: 1.94/1.64/0.93
+
+--- Memory ---
+  Used: 14.9084%, Total: 12.2057 MB
+  Free: 6.21676 MB, Avail: 10.386 MB
+
+--- Network ---
+  In: 1.33039e+07 B/s, Out: 1.54571e+08 B/s
+  [mbhost] Recv: 1.33039e+07 B/s, Send: 1.54571e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.8%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.79%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0.0371601%, Mem: -0.00813618%, Load: 0.51814%
+  NetIn: 0.424581%, NetOut: 0.43264%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,63114.6
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 79.9728
+
+--- CPU ---
+  Usage: 26.9828%, User: 8.11587%, System: 13.0514%
+  Nice: 0%, Idle: 72.942%, IOWait: 0.0751944%
+  IRQ: 0%, SoftIRQ: 5.8156%
+  Load: 1.95/1.65/0.94
+
+--- Memory ---
+  Used: 14.9049%, Total: 12.2057 MB
+  Free: 6.21676 MB, Avail: 10.3865 MB
+
+--- Network ---
+  In: 1.34379e+07 B/s, Out: 1.56118e+08 B/s
+  [mbhost] Recv: 1.34379e+07 B/s, Send: 1.56118e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.61%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.62%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0.152373%, Mem: -0.023515%, Load: 0.515463%
+  NetIn: 1.00685%, NetOut: 1.00091%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,68335.6
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 79.9346
+
+--- CPU ---
+  Usage: 27.0357%, User: 7.905%, System: 13.1459%
+  Nice: 0%, Idle: 72.8857%, IOWait: 0.0786567%
+  IRQ: 0%, SoftIRQ: 5.98475%
+  Load: 1.96/1.66/0.95
+
+--- Memory ---
+  Used: 14.911%, Total: 12.2057 MB
+  Free: 6.21559 MB, Avail: 10.3857 MB
+
+--- Network ---
+  In: 1.31034e+07 B/s, Out: 1.52237e+08 B/s
+  [mbhost] Recv: 1.31034e+07 B/s, Send: 1.52237e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.672727%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.663636%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0.195847%, Mem: 0.0411097%, Load: 0.51282%
+  NetIn: -2.48895%, NetOut: -2.48617%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,59890.1
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 79.9469
+
+--- CPU ---
+  Usage: 26.9324%, User: 7.88857%, System: 13.017%
+  Nice: 0%, Idle: 72.9821%, IOWait: 0.0855593%
+  IRQ: 0%, SoftIRQ: 6.0268%
+  Load: 1.97/1.67/0.97
+
+--- Memory ---
+  Used: 14.9109%, Total: 12.2057 MB
+  Free: 6.21512 MB, Avail: 10.3857 MB
+
+--- Network ---
+  In: 1.32566e+07 B/s, Out: 1.54015e+08 B/s
+  [mbhost] Recv: 1.32566e+07 B/s, Send: 1.54015e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.7%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.7%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: -0.382138%, Mem: -0.000658764%, Load: 0.510204%
+  NetIn: 1.16918%, NetOut: 1.16804%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+BENCH_DB_US,106536
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 79.9646
+
+--- CPU ---
+  Usage: 26.8963%, User: 7.84532%, System: 12.9534%
+  Nice: 0%, Idle: 73.025%, IOWait: 0.0787442%
+  IRQ: 0%, SoftIRQ: 6.09754%
+  Load: 1.97/1.68/0.98
+
+--- Memory ---
+  Used: 14.9066%, Total: 12.2057 MB
+  Free: 6.21526 MB, Avail: 10.3862 MB
+
+--- Network ---
+  In: 1.30689e+07 B/s, Out: 1.51833e+08 B/s
+  [mbhost] Recv: 1.30689e+07 B/s, Send: 1.51833e+08 B/s, Drops: 0/0
+  [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0.7%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0.7%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: -0.133949%, Mem: -0.0287875%, Load: 0%
+  NetIn: -1.41567%, NetOut: -1.41647%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+

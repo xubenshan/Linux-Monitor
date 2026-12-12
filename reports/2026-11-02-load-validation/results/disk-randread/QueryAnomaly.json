@@ -1,0 +1,70 @@
+{
+  "anomalies": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:44:16Z",
+      "anomaly_type": "DISK_HIGH",
+      "severity": "WARNING",
+      "value": 92.2183,
+      "threshold": 85.0,
+      "metric_name": "disk_util_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:44:06Z",
+      "anomaly_type": "DISK_HIGH",
+      "severity": "WARNING",
+      "value": 91.8725,
+      "threshold": 85.0,
+      "metric_name": "disk_util_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:43:56Z",
+      "anomaly_type": "DISK_HIGH",
+      "severity": "WARNING",
+      "value": 91.9882,
+      "threshold": 85.0,
+      "metric_name": "disk_util_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:43:46Z",
+      "anomaly_type": "DISK_HIGH",
+      "severity": "WARNING",
+      "value": 92.2069,
+      "threshold": 85.0,
+      "metric_name": "disk_util_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:43:36Z",
+      "anomaly_type": "DISK_HIGH",
+      "severity": "WARNING",
+      "value": 91.6142,
+      "threshold": 85.0,
+      "metric_name": "disk_util_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:43:36Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "WARNING",
+      "value": 0.75766,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:43:26Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "CRITICAL",
+      "value": 3.07946,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    }
+  ],
+  "total_count": 6,
+  "page": 1,
+  "page_size": 1000
+}

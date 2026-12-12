@@ -1,0 +1,237 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu5",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "14",
+      "net_rx": "6",
+      "sched": "74"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu3",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "21",
+      "net_rx": "4",
+      "sched": "114"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu2",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "13",
+      "net_rx": "8",
+      "sched": "95"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu4",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "11",
+      "net_rx": "5",
+      "sched": "83"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu1",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "11",
+      "net_rx": "5",
+      "sched": "127"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu0",
+      "timestamp": "2026-11-22T05:28:57Z",
+      "timer": "22",
+      "net_rx": "23",
+      "sched": "230"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu5",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "4",
+      "sched": "85"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu1",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "15",
+      "sched": "159"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu0",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "27",
+      "net_rx": "4",
+      "sched": "211"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu2",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "10",
+      "sched": "82"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu4",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "14",
+      "net_rx": "1",
+      "sched": "96"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu3",
+      "timestamp": "2026-11-22T05:28:47Z",
+      "timer": "8",
+      "net_rx": "1",
+      "sched": "82"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu5",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "7",
+      "sched": "95"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu1",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "9",
+      "sched": "154"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu2",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "18",
+      "sched": "112"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu0",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "27",
+      "net_rx": "6",
+      "sched": "252"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu4",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "9",
+      "sched": "94"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu3",
+      "timestamp": "2026-11-22T05:28:37Z",
+      "timer": "15",
+      "net_rx": "1",
+      "sched": "87"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu0",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "25",
+      "net_rx": "15",
+      "sched": "205"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu4",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "10",
+      "net_rx": "2",
+      "sched": "80"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu5",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "10",
+      "net_rx": "1",
+      "sched": "81"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu3",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "6",
+      "net_rx": "2",
+      "sched": "64"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu2",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "8",
+      "sched": "84"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu1",
+      "timestamp": "2026-11-22T05:28:27Z",
+      "timer": "12",
+      "net_rx": "4",
+      "sched": "128"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu4",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "17",
+      "sched": "60"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu3",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "13",
+      "net_rx": "4",
+      "sched": "55"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu5",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "14",
+      "net_rx": "1",
+      "sched": "48"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu2",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "13",
+      "net_rx": "1",
+      "sched": "57"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu1",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "15",
+      "sched": "70"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "cpu_name": "cpu0",
+      "timestamp": "2026-11-22T05:28:17Z",
+      "timer": "24",
+      "net_rx": "11",
+      "sched": "98"
+    }
+  ],
+  "total_count": 30,
+  "page": 1,
+  "page_size": 1000
+}

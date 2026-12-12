@@ -1,0 +1,83 @@
+Starting Monitor Client (Manager Mode)...
+Listening on: 127.0.0.1:50051
+QueryManager: MySQL connection initialized
+QueryManager initialized successfully
+Monitor Client listening on 127.0.0.1:50051
+Waiting for workers to push data...
+Query service available for performance data queries
+Received monitor data from: monitor-vm
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+BENCH_DB_US,52283.8
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 90.8607
+
+--- CPU ---
+  Usage: 0%, User: 0%, System: 0%
+  Nice: 0%, Idle: 0%, IOWait: 0%
+  IRQ: 0%, SoftIRQ: 0%
+  Load: 0.47/0.43/0.24
+
+--- Memory ---
+  Used: 14.7977%, Total: 12.2057 MB
+  Free: 6.2532 MB, Avail: 10.3995 MB
+
+--- Network ---
+  In: 0 B/s, Out: 0 B/s
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+
+Received monitor data from: monitor-vm
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+MYSQL_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads, writes, sectors_read, sectors_written, read_time_ms, write_time_ms, io_in' at line 1
+BENCH_DB_US,64468.6
+
+================== Received Data ==================
+Server: monitor-vm_192.0.2.10, Score: 94.0113
+
+--- CPU ---
+  Usage: 1.26282%, User: 0.550894%, System: 0.694974%
+  Nice: 0%, Idle: 98.3812%, IOWait: 0.355962%
+  IRQ: 0%, SoftIRQ: 0.0169506%
+  Load: 0.47/0.43/0.24
+
+--- Memory ---
+  Used: 14.8945%, Total: 12.2057 MB
+  Free: 6.24116 MB, Avail: 10.3877 MB
+
+--- Network ---
+  In: 0 B/s, Out: 0 B/s
+
+--- Disk ---
+  [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 1.93333%
+  [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+  [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 1.96667%
+
+--- SoftIRQ ---
+  CPU cores with softirq data: 6
+
+--- Change Rates ---
+  CPU: 0%, Mem: 0.654652%, Load: 0%
+  NetIn: 0%, NetOut: 0%
+
+--- Database ---
+  Data saved to MySQL (monitor_db)
+====================================================
+

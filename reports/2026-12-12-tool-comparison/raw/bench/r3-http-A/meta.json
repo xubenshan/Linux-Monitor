@@ -1,0 +1,21 @@
+{
+  "group": "A",
+  "name": "r3-http-A",
+  "pids": {
+    "worker": null,
+    "manager": null,
+    "mysql": 1328055,
+    "script": null
+  },
+  "hostClockTicks": 100,
+  "page": 4096,
+  "warm": 8,
+  "measured": 122,
+  "load": "timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block",
+  "startedWarm": "2026-12-12T14:37:43.620+08:00",
+  "start": "2026-12-12T14:37:51.658+08:00",
+  "end": "2026-12-12T14:39:53.661+08:00",
+  "elapsed": 122.00228756200522,
+  "wrk_rc": 0,
+  "rps": 18930.51
+}

@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:45:27Z",
+      "rcv_bytes_rate": 514744.0,
+      "snd_bytes_rate": 12525200.0,
+      "rcv_packets_rate": 8579.0,
+      "snd_packets_rate": 573.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:45:17Z",
+      "rcv_bytes_rate": 515000.0,
+      "snd_bytes_rate": 12531300.0,
+      "rcv_packets_rate": 8583.0,
+      "snd_packets_rate": 572.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:45:07Z",
+      "rcv_bytes_rate": 515408.0,
+      "snd_bytes_rate": 12541300.0,
+      "rcv_packets_rate": 8590.0,
+      "snd_packets_rate": 573.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:44:57Z",
+      "rcv_bytes_rate": 514999.0,
+      "snd_bytes_rate": 12531300.0,
+      "rcv_packets_rate": 8583.0,
+      "snd_packets_rate": 572.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:44:47Z",
+      "rcv_bytes_rate": 514643.0,
+      "snd_bytes_rate": 12522600.0,
+      "rcv_packets_rate": 8577.0,
+      "snd_packets_rate": 572.0
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "net_name": "enp0s1",
+      "timestamp": "2026-11-02T06:44:36Z",
+      "rcv_bytes_rate": 91972.0,
+      "snd_bytes_rate": 2234940.0,
+      "rcv_packets_rate": 1532.0,
+      "snd_packets_rate": 104.0
+    }
+  ],
+  "total_count": 6,
+  "page": 1,
+  "page_size": 1000
+}

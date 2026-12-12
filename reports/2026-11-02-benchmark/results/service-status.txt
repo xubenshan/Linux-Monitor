@@ -1,0 +1,66 @@
+● monitor-manager.service - Monitor Manager with MySQL persistence
+     Loaded: loaded (/etc/systemd/system/monitor-manager.service; static)
+     Active: active (running) since Mon 2026-11-02 11:27:04 CST; 1min 40s ago
+   Main PID: 11116 (manager)
+      Tasks: 15 (limit: 13002)
+     Memory: 5.8M (peak: 6.9M)
+        CPU: 590ms
+     CGroup: /system.slice/monitor-manager.service
+             └─11116 $HOME/jianli/monitor_system/build/manager/manager 127.0.0.1:50051
+
+Nov 02 11:28:35 monitor-vm manager[11116]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]: --- SoftIRQ ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   CPU cores with softirq data: 6
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Change Rates ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   CPU: -100%, Mem: 1.31905%, Load: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]:   NetIn: 0%, NetOut: 0%
+Nov 02 11:28:35 monitor-vm manager[11116]: --- Database ---
+Nov 02 11:28:35 monitor-vm manager[11116]:   Data saved to MySQL (monitor_db)
+Nov 02 11:28:35 monitor-vm manager[11116]: ====================================================
+
+● monitor-worker.service - Monitor Worker with kernel modules and eBPF
+     Loaded: loaded (/etc/systemd/system/monitor-worker.service; static)
+     Active: active (running) since Mon 2026-11-02 11:28:35 CST; 10s ago
+   Main PID: 11549 (worker)
+      Tasks: 13 (limit: 13002)
+     Memory: 2.5M (peak: 20.1M)
+        CPU: 42ms
+     CGroup: /system.slice/monitor-worker.service
+             └─11549 $HOME/jianli/monitor_system/build-ebpf/worker/worker 127.0.0.1:50051 10
+
+Nov 02 11:28:35 monitor-vm worker[11549]: --- SoftIRQ Info ---
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu0] HI: 148, TIMER: 70825, NET_TX: 8, NET_RX: 9.93877e+07, BLOCK: 2227, IRQ_POLL: 0, TASKLET: 318, SCHED: 60952, HRTIMER: 0, RCU: 73462
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu1] HI: 5, TIMER: 29748, NET_TX: 0, NET_RX: 9.95667e+07, BLOCK: 852, IRQ_POLL: 0, TASKLET: 32, SCHED: 727129, HRTIMER: 300, RCU: 79320
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu2] HI: 1, TIMER: 11497, NET_TX: 4, NET_RX: 1051, BLOCK: 537, IRQ_POLL: 0, TASKLET: 68, SCHED: 114990, HRTIMER: 60, RCU: 34116
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu3] HI: 5, TIMER: 11911, NET_TX: 4, NET_RX: 1134, BLOCK: 496, IRQ_POLL: 0, TASKLET: 36, SCHED: 22234, HRTIMER: 120, RCU: 39796
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu4] HI: 0, TIMER: 9029, NET_TX: 1, NET_RX: 1306, BLOCK: 445, IRQ_POLL: 0, TASKLET: 4, SCHED: 23679, HRTIMER: 59, RCU: 31450
+Nov 02 11:28:35 monitor-vm worker[11549]: [cpu5] HI: 4, TIMER: 9552, NET_TX: 3, NET_RX: 1306, BLOCK: 556, IRQ_POLL: 0, TASKLET: 45, SCHED: 23802, HRTIMER: 180, RCU: 30632
+Nov 02 11:28:35 monitor-vm worker[11549]: ========================================================
+Nov 02 11:28:35 monitor-vm worker[11549]: BENCH,685.527,6.791,556,53909.9,1
+Nov 02 11:28:35 monitor-vm worker[11549]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+● monitor-kmods.service - Monitor CPU and softirq collectors
+     Loaded: loaded (/etc/systemd/system/monitor-kmods.service; static)
+     Active: active (exited) since Mon 2026-11-02 11:27:04 CST; 1min 40s ago
+    Process: 11115 ExecStart=/usr/sbin/insmod $HOME/jianli/monitor_system/worker/src/kmod/cpu_stat_collector.ko (code=exited, status=0/SUCCESS)
+    Process: 11119 ExecStart=/usr/sbin/insmod $HOME/jianli/monitor_system/worker/src/kmod/softirq_collector.ko (code=exited, status=0/SUCCESS)
+   Main PID: 11119 (code=exited, status=0/SUCCESS)
+        CPU: 11ms
+
+Nov 02 11:27:04 monitor-vm systemd[1]: Starting monitor-kmods.service - Monitor CPU and softirq collectors...
+Nov 02 11:27:04 monitor-vm systemd[1]: Finished monitor-kmods.service - Monitor CPU and softirq collectors.
+
+● mysql.service - MySQL Community Server
+     Loaded: loaded (/usr/lib/systemd/system/mysql.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-11-02 11:06:31 CST; 22min ago
+   Main PID: 6096 (mysqld)
+     Status: "Server is operational"
+      Tasks: 39 (limit: 13002)
+     Memory: 392.8M (peak: 394.1M)
+        CPU: 18.298s
+     CGroup: /system.slice/mysql.service
+             └─6096 /usr/sbin/mysqld
+
+Nov 02 11:06:30 monitor-vm systemd[1]: Starting mysql.service - MySQL Community Server...
+Nov 02 11:06:31 monitor-vm systemd[1]: Started mysql.service - MySQL Community Server.

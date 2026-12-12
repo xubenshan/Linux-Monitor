@@ -1,0 +1,16 @@
+{
+  "phase": "cpu-four",
+  "start": 1795325043.939386,
+  "end": 1795325103.9410906,
+  "command": [
+    "taskset",
+    "-c",
+    "0-3",
+    "stress",
+    "--cpu",
+    "4",
+    "--timeout",
+    "62s"
+  ],
+  "duration": 60
+}

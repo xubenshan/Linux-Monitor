@@ -1,0 +1,13 @@
+{
+  "phase": "sync-io",
+  "start": 1795325192.113512,
+  "end": 1795325222.1151104,
+  "command": [
+    "stress",
+    "--io",
+    "4",
+    "--timeout",
+    "32s"
+  ],
+  "duration": 30
+}

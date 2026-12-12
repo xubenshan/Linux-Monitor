@@ -1,0 +1,156 @@
+2026-12-12T13:58:38.100+08:00 BEGIN r1-idle-A
+2026-12-12T14:00:48.119+08:00 {'group': 'A', 'name': 'r1-idle-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T13:58:38.114+08:00', 'start': '2026-12-12T13:58:46.115+08:00', 'end': '2026-12-12T14:00:48.118+08:00', 'elapsed': 122.00395866500912}
+2026-12-12T14:00:48.136+08:00 BEGIN r1-idle-B
+2026-12-12T14:00:48.158+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:00:48.267+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r1-idle-B/worker.jsonl'}
+2026-12-12T14:02:58.288+08:00 {'group': 'B', 'name': 'r1-idle-B', 'pids': {'worker': 1340303, 'manager': 1340290, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:00:48.271+08:00', 'start': '2026-12-12T14:00:56.286+08:00', 'end': '2026-12-12T14:02:58.288+08:00', 'elapsed': 122.00209510099376}
+2026-12-12T14:02:58.289+08:00 SIGTERM 1340303
+2026-12-12T14:02:59.043+08:00 exit 1340303 0
+2026-12-12T14:02:59.044+08:00 SIGTERM 1340290
+2026-12-12T14:02:59.047+08:00 exit 1340290 -15
+2026-12-12T14:02:59.095+08:00 BEGIN r1-http-B
+2026-12-12T14:02:59.106+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:02:59.207+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r1-http-B/worker.jsonl'}
+2026-12-12T14:02:59.210+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:03:07.265+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:05:09.303+08:00 {'group': 'B', 'name': 'r1-http-B', 'pids': {'worker': 1341413, 'manager': 1341400, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:02:59.209+08:00', 'start': '2026-12-12T14:03:07.265+08:00', 'end': '2026-12-12T14:05:09.268+08:00', 'elapsed': 122.00357265799539, 'wrk_rc': 0, 'rps': 19175.02}
+2026-12-12T14:05:09.303+08:00 exit 1341774 0
+2026-12-12T14:05:09.303+08:00 SIGTERM 1341413
+2026-12-12T14:05:09.487+08:00 exit 1341413 0
+2026-12-12T14:05:09.487+08:00 SIGTERM 1341400
+2026-12-12T14:05:09.491+08:00 exit 1341400 -15
+2026-12-12T14:05:09.541+08:00 BEGIN r1-http-A
+2026-12-12T14:05:09.552+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:05:17.605+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:07:19.640+08:00 {'group': 'A', 'name': 'r1-http-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:05:09.552+08:00', 'start': '2026-12-12T14:05:17.605+08:00', 'end': '2026-12-12T14:07:19.607+08:00', 'elapsed': 122.00154075602768, 'wrk_rc': 0, 'rps': 19857.5}
+2026-12-12T14:07:19.640+08:00 exit 1342895 0
+2026-12-12T14:07:19.644+08:00 BEGIN r1-idle-P
+2026-12-12T14:07:19.655+08:00 python3 -u scripts/common.py P raw/bench/r1-idle-P/common.csv {}
+2026-12-12T14:09:29.670+08:00 {'group': 'P', 'name': 'r1-idle-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1343855}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:07:19.656+08:00', 'start': '2026-12-12T14:07:27.658+08:00', 'end': '2026-12-12T14:09:29.670+08:00', 'elapsed': 122.0120494189905}
+2026-12-12T14:09:29.675+08:00 SIGTERM 1343855
+2026-12-12T14:09:29.694+08:00 exit 1343855 -15
+2026-12-12T14:09:29.698+08:00 BEGIN r1-idle-T
+2026-12-12T14:09:29.711+08:00 python3 -u scripts/common.py T raw/bench/r1-idle-T/common.csv {}
+2026-12-12T14:11:39.716+08:00 {'group': 'T', 'name': 'r1-idle-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1344825}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:09:29.712+08:00', 'start': '2026-12-12T14:09:37.715+08:00', 'end': '2026-12-12T14:11:39.716+08:00', 'elapsed': 122.00074603199027}
+2026-12-12T14:11:39.716+08:00 SIGTERM 1344825
+2026-12-12T14:11:39.718+08:00 exit 1344825 -15
+2026-12-12T14:11:39.722+08:00 BEGIN r1-http-T
+2026-12-12T14:11:39.741+08:00 python3 -u scripts/common.py T raw/bench/r1-http-T/common.csv {}
+2026-12-12T14:11:39.742+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:11:47.855+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:13:49.921+08:00 {'group': 'T', 'name': 'r1-http-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1345902}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:11:39.742+08:00', 'start': '2026-12-12T14:11:47.855+08:00', 'end': '2026-12-12T14:13:49.856+08:00', 'elapsed': 122.00131374195917, 'wrk_rc': 0, 'rps': 20061.63}
+2026-12-12T14:13:49.921+08:00 SIGTERM 1345902
+2026-12-12T14:13:49.923+08:00 exit 1345902 -15
+2026-12-12T14:13:49.923+08:00 exit 1345968 0
+2026-12-12T14:13:49.927+08:00 BEGIN r1-http-P
+2026-12-12T14:13:49.941+08:00 python3 -u scripts/common.py P raw/bench/r1-http-P/common.csv {}
+2026-12-12T14:13:49.942+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:13:57.988+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:16:00.021+08:00 {'group': 'P', 'name': 'r1-http-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1347037}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:13:49.942+08:00', 'start': '2026-12-12T14:13:57.988+08:00', 'end': '2026-12-12T14:15:59.989+08:00', 'elapsed': 122.00058748398442, 'wrk_rc': 0, 'rps': 19847.61}
+2026-12-12T14:16:00.021+08:00 SIGTERM 1347037
+2026-12-12T14:16:00.023+08:00 exit 1347037 -15
+2026-12-12T14:16:00.023+08:00 exit 1347093 0
+2026-12-12T14:16:00.026+08:00 BEGIN r2-http-A
+2026-12-12T14:16:00.038+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:16:08.153+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:18:10.187+08:00 {'group': 'A', 'name': 'r2-http-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:16:00.038+08:00', 'start': '2026-12-12T14:16:08.153+08:00', 'end': '2026-12-12T14:18:10.154+08:00', 'elapsed': 122.00094863103004, 'wrk_rc': 0, 'rps': 19950.15}
+2026-12-12T14:18:10.187+08:00 exit 1348098 0
+2026-12-12T14:18:10.191+08:00 BEGIN r2-http-B
+2026-12-12T14:18:10.202+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:18:10.306+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r2-http-B/worker.jsonl'}
+2026-12-12T14:18:10.311+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:18:18.453+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:20:20.518+08:00 {'group': 'B', 'name': 'r2-http-B', 'pids': {'worker': 1349069, 'manager': 1349054, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:18:10.311+08:00', 'start': '2026-12-12T14:18:18.453+08:00', 'end': '2026-12-12T14:20:20.454+08:00', 'elapsed': 122.00068706698949, 'wrk_rc': 0, 'rps': 19011.46}
+2026-12-12T14:20:20.519+08:00 exit 1349142 0
+2026-12-12T14:20:20.519+08:00 SIGTERM 1349069
+2026-12-12T14:20:21.466+08:00 exit 1349069 0
+2026-12-12T14:20:21.466+08:00 SIGTERM 1349054
+2026-12-12T14:20:21.470+08:00 exit 1349054 -15
+2026-12-12T14:20:21.522+08:00 BEGIN r2-idle-B
+2026-12-12T14:20:21.531+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:20:21.632+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r2-idle-B/worker.jsonl'}
+2026-12-12T14:22:31.654+08:00 {'group': 'B', 'name': 'r2-idle-B', 'pids': {'worker': 1350145, 'manager': 1350132, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:20:21.634+08:00', 'start': '2026-12-12T14:20:29.653+08:00', 'end': '2026-12-12T14:22:31.654+08:00', 'elapsed': 122.00074570096331}
+2026-12-12T14:22:31.655+08:00 SIGTERM 1350145
+2026-12-12T14:22:32.492+08:00 exit 1350145 0
+2026-12-12T14:22:32.493+08:00 SIGTERM 1350132
+2026-12-12T14:22:32.500+08:00 exit 1350132 -15
+2026-12-12T14:22:32.561+08:00 BEGIN r2-idle-A
+2026-12-12T14:24:42.578+08:00 {'group': 'A', 'name': 'r2-idle-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:22:32.571+08:00', 'start': '2026-12-12T14:22:40.577+08:00', 'end': '2026-12-12T14:24:42.578+08:00', 'elapsed': 122.0010951719596}
+2026-12-12T14:24:42.584+08:00 BEGIN r2-http-P
+2026-12-12T14:24:42.600+08:00 python3 -u scripts/common.py P raw/bench/r2-http-P/common.csv {}
+2026-12-12T14:24:42.601+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:24:50.641+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:26:52.677+08:00 {'group': 'P', 'name': 'r2-http-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1352068}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:24:42.601+08:00', 'start': '2026-12-12T14:24:50.641+08:00', 'end': '2026-12-12T14:26:52.643+08:00', 'elapsed': 122.00150163698709, 'wrk_rc': 0, 'rps': 19433.41}
+2026-12-12T14:26:52.677+08:00 SIGTERM 1352068
+2026-12-12T14:26:52.678+08:00 exit 1352068 -15
+2026-12-12T14:26:52.678+08:00 exit 1352149 0
+2026-12-12T14:26:52.682+08:00 BEGIN r2-http-T
+2026-12-12T14:26:52.695+08:00 python3 -u scripts/common.py T raw/bench/r2-http-T/common.csv {}
+2026-12-12T14:26:52.695+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:27:00.739+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:29:02.774+08:00 {'group': 'T', 'name': 'r2-http-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1353081}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:26:52.695+08:00', 'start': '2026-12-12T14:27:00.739+08:00', 'end': '2026-12-12T14:29:02.740+08:00', 'elapsed': 122.00108209700556, 'wrk_rc': 0, 'rps': 19401.64}
+2026-12-12T14:29:02.774+08:00 SIGTERM 1353081
+2026-12-12T14:29:02.776+08:00 exit 1353081 -15
+2026-12-12T14:29:02.776+08:00 exit 1353143 0
+2026-12-12T14:29:02.779+08:00 BEGIN r2-idle-T
+2026-12-12T14:29:02.791+08:00 python3 -u scripts/common.py T raw/bench/r2-idle-T/common.csv {}
+2026-12-12T14:31:12.799+08:00 {'group': 'T', 'name': 'r2-idle-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1354135}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:29:02.792+08:00', 'start': '2026-12-12T14:29:10.796+08:00', 'end': '2026-12-12T14:31:12.799+08:00', 'elapsed': 122.00327537796693}
+2026-12-12T14:31:12.801+08:00 SIGTERM 1354135
+2026-12-12T14:31:12.805+08:00 exit 1354135 -15
+2026-12-12T14:31:12.812+08:00 BEGIN r2-idle-P
+2026-12-12T14:31:12.835+08:00 python3 -u scripts/common.py P raw/bench/r2-idle-P/common.csv {}
+2026-12-12T14:33:22.845+08:00 {'group': 'P', 'name': 'r2-idle-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1355192}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:31:12.836+08:00', 'start': '2026-12-12T14:31:20.840+08:00', 'end': '2026-12-12T14:33:22.845+08:00', 'elapsed': 122.00459404004505}
+2026-12-12T14:33:22.856+08:00 SIGTERM 1355192
+2026-12-12T14:33:22.868+08:00 exit 1355192 -15
+2026-12-12T14:33:22.874+08:00 BEGIN r3-idle-B
+2026-12-12T14:33:22.893+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:33:22.995+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r3-idle-B/worker.jsonl'}
+2026-12-12T14:35:33.017+08:00 {'group': 'B', 'name': 'r3-idle-B', 'pids': {'worker': 1356204, 'manager': 1356185, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:33:22.997+08:00', 'start': '2026-12-12T14:33:31.015+08:00', 'end': '2026-12-12T14:35:33.017+08:00', 'elapsed': 122.00193052802933}
+2026-12-12T14:35:33.018+08:00 SIGTERM 1356204
+2026-12-12T14:35:33.494+08:00 exit 1356204 0
+2026-12-12T14:35:33.494+08:00 SIGTERM 1356185
+2026-12-12T14:35:33.497+08:00 exit 1356185 -15
+2026-12-12T14:35:33.560+08:00 BEGIN r3-idle-A
+2026-12-12T14:37:43.574+08:00 {'group': 'A', 'name': 'r3-idle-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:35:33.570+08:00', 'start': '2026-12-12T14:35:41.570+08:00', 'end': '2026-12-12T14:37:43.574+08:00', 'elapsed': 122.0032389779808}
+2026-12-12T14:37:43.606+08:00 BEGIN r3-http-A
+2026-12-12T14:37:43.620+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:37:51.658+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:39:53.694+08:00 {'group': 'A', 'name': 'r3-http-A', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:37:43.620+08:00', 'start': '2026-12-12T14:37:51.658+08:00', 'end': '2026-12-12T14:39:53.661+08:00', 'elapsed': 122.00228756200522, 'wrk_rc': 0, 'rps': 18930.51}
+2026-12-12T14:39:53.694+08:00 exit 1358252 0
+2026-12-12T14:39:53.697+08:00 BEGIN r3-http-B
+2026-12-12T14:39:53.708+08:00 bin/manager-fixed 127.0.0.1:55051 {}
+2026-12-12T14:39:53.816+08:00 bin/worker-fixed 127.0.0.1:55051 2 {'MONITOR_PROCFS': '1', 'MONITOR_VALIDATION_FILE': '$HOME/interview-audit-1212/raw/bench/r3-http-B/worker.jsonl'}
+2026-12-12T14:39:53.819+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:40:01.848+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:42:03.921+08:00 {'group': 'B', 'name': 'r3-http-B', 'pids': {'worker': 1359167, 'manager': 1359154, 'mysql': 1328055, 'script': None}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:39:53.819+08:00', 'start': '2026-12-12T14:40:01.848+08:00', 'end': '2026-12-12T14:42:03.852+08:00', 'elapsed': 122.00386465905467, 'wrk_rc': 0, 'rps': 18562.95}
+2026-12-12T14:42:03.922+08:00 exit 1359237 0
+2026-12-12T14:42:03.922+08:00 SIGTERM 1359167
+2026-12-12T14:42:04.936+08:00 exit 1359167 0
+2026-12-12T14:42:04.936+08:00 SIGTERM 1359154
+2026-12-12T14:42:04.940+08:00 exit 1359154 -15
+2026-12-12T14:42:04.993+08:00 BEGIN r3-idle-T
+2026-12-12T14:42:05.004+08:00 python3 -u scripts/common.py T raw/bench/r3-idle-T/common.csv {}
+2026-12-12T14:44:15.008+08:00 {'group': 'T', 'name': 'r3-idle-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1360142}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:42:05.005+08:00', 'start': '2026-12-12T14:42:13.007+08:00', 'end': '2026-12-12T14:44:15.008+08:00', 'elapsed': 122.00176090997411}
+2026-12-12T14:44:15.009+08:00 SIGTERM 1360142
+2026-12-12T14:44:15.010+08:00 exit 1360142 -15
+2026-12-12T14:44:15.013+08:00 BEGIN r3-idle-P
+2026-12-12T14:44:15.025+08:00 python3 -u scripts/common.py P raw/bench/r3-idle-P/common.csv {}
+2026-12-12T14:46:25.031+08:00 {'group': 'P', 'name': 'r3-idle-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1361268}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'idle', 'startedWarm': '2026-12-12T14:44:15.026+08:00', 'start': '2026-12-12T14:44:23.026+08:00', 'end': '2026-12-12T14:46:25.031+08:00', 'elapsed': 122.0046162630315}
+2026-12-12T14:46:25.032+08:00 SIGTERM 1361268
+2026-12-12T14:46:25.041+08:00 exit 1361268 -15
+2026-12-12T14:46:25.045+08:00 BEGIN r3-http-P
+2026-12-12T14:46:25.061+08:00 python3 -u scripts/common.py P raw/bench/r3-http-P/common.csv {}
+2026-12-12T14:46:25.062+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:46:33.209+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:48:35.251+08:00 {'group': 'P', 'name': 'r3-http-P', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1362219}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:46:25.062+08:00', 'start': '2026-12-12T14:46:33.209+08:00', 'end': '2026-12-12T14:48:35.216+08:00', 'elapsed': 122.00659415597329, 'wrk_rc': 0, 'rps': 19063.01}
+2026-12-12T14:48:35.251+08:00 SIGTERM 1362219
+2026-12-12T14:48:35.252+08:00 exit 1362219 -15
+2026-12-12T14:48:35.252+08:00 exit 1362299 0
+2026-12-12T14:48:35.255+08:00 BEGIN r3-http-T
+2026-12-12T14:48:35.266+08:00 python3 -u scripts/common.py T raw/bench/r3-http-T/common.csv {}
+2026-12-12T14:48:35.266+08:00 timeout -k2 14 taskset -c 2 wrk -t1 -c8 -d8s --timeout 3s http://192.0.2.20:45222/block
+2026-12-12T14:48:43.292+08:00 timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block {}
+2026-12-12T14:50:45.412+08:00 {'group': 'T', 'name': 'r3-http-T', 'pids': {'worker': None, 'manager': None, 'mysql': 1328055, 'script': 1363168}, 'hostClockTicks': 100, 'page': 4096, 'warm': 8, 'measured': 122, 'load': 'timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block', 'startedWarm': '2026-12-12T14:48:35.266+08:00', 'start': '2026-12-12T14:48:43.292+08:00', 'end': '2026-12-12T14:50:45.294+08:00', 'elapsed': 122.0022608890431, 'wrk_rc': 0, 'rps': 18298.16}
+2026-12-12T14:50:45.413+08:00 SIGTERM 1363168
+2026-12-12T14:50:45.416+08:00 exit 1363168 -15
+2026-12-12T14:50:45.416+08:00 exit 1363257 0

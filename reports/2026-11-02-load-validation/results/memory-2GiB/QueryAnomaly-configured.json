@@ -1,0 +1,88 @@
+{
+  "anomalies": [
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:45Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3077,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:35Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3102,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:24Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3116,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:14Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3318,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:04Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3401,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:41:04Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "CRITICAL",
+      "value": 4.37132,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:40:54Z",
+      "anomaly_type": "MEM_HIGH",
+      "severity": "WARNING",
+      "value": 32.3422,
+      "threshold": 25.0,
+      "metric_name": "mem_used_percent"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:40:54Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "WARNING",
+      "value": -0.951115,
+      "threshold": 0.5,
+      "metric_name": "cpu_percent_rate"
+    },
+    {
+      "server_name": "monitor-vm_192.0.2.10",
+      "timestamp": "2026-11-02T06:40:54Z",
+      "anomaly_type": "RATE_SPIKE",
+      "severity": "CRITICAL",
+      "value": 1.14138,
+      "threshold": 0.5,
+      "metric_name": "mem_used_percent_rate"
+    }
+  ],
+  "total_count": 6,
+  "page": 1,
+  "page_size": 1000
+}

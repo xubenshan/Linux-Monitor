@@ -1,0 +1,128 @@
+++ dirname scripts/fault.sh
++ cd scripts/..
++ o=raw/monitor/fixed
++ mkdir -p raw/monitor/fixed
+++ cat dbpath
++ export LAB_SOCKET=/tmp/monitor-db/s PYTHONPATH=$HOME/interview-audit-1212/py
++ LAB_SOCKET=/tmp/monitor-db/s
++ PYTHONPATH=$HOME/interview-audit-1212/py
++ request latest
++ date -Ins
+2026-12-12T13:51:41,489187122+08:00
++ timeout -k1 5 python3 scripts/rpc.py latest
+1797054701.5714045 latest StatusCode.UNAVAILABLE 0.0009696380002424121 failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused
++ echo rc=1
+rc=1
++ request absent
++ date -Ins
+2026-12-12T13:51:41,590231331+08:00
++ timeout -k1 5 python3 scripts/rpc.py absent
+1797054701.6563938 absent StatusCode.UNAVAILABLE 0.0009892649832181633 failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:55051: Failed to connect to remote host: Connection refused
++ echo rc=1
+rc=1
++ timeout -k2 3 env MONITOR_PROCFS=1 bin/worker-fixed 127.0.0.1:55051 2
++ man=1327760
++ trap 'kill -TERM "$man" || :; wait "$man"; if [[ ! -S "$LAB_SOCKET" ]]; then bash scripts/db.sh start; fi' EXIT
++ sleep .5
++ timeout -k2 75 bin/manager-fixed 127.0.0.1:55051
++ request reordered-fixed cpu0=2 cpu=42 cpu3=99
++ date -Ins
+2026-12-12T13:51:46,232406827+08:00
++ timeout -k1 5 python3 scripts/rpc.py reordered-fixed cpu0=2 cpu=42 cpu3=99
+1797054706.306254 reordered-fixed OK 0.014915601001121104 {}
++ echo rc=0
+rc=0
++ request ordered-fixed cpu=42 cpu0=2 cpu3=99
++ date -Ins
+2026-12-12T13:51:46,322195797+08:00
++ timeout -k1 5 python3 scripts/rpc.py ordered-fixed cpu=42 cpu0=2 cpu3=99
+1797054706.3903468 ordered-fixed OK 0.0075428709969855845 {}
++ echo rc=0
+rc=0
++ timeout -k2 4 env MONITOR_PROCFS=1 MONITOR_VALIDATION_FILE=$HOME/interview-audit-1212/raw/monitor/fixed/worker.jsonl bin/worker-fixed 127.0.0.1:55051 2
++ request latest
++ date -Ins
+2026-12-12T13:51:50,493807607+08:00
++ timeout -k1 5 python3 scripts/rpc.py latest
+1797054710.5712068 latest OK 0.00324123800965026 {'servers': [{'serverName': 'reordered-orig', 'score': 99.2371, 'lastUpdate': '2026-12-12T05:50:06Z', 'status': 'OFFLINE', 'cpuPercent': 2.0}, {'serverName': 'recovered-orig', 'score': 88.3871, 'lastUpdate': '2026-12-12T05:50:18Z', 'status': 'OFFLINE', 'cpuPercent': 33.0}, {'serverName': 'monitor-vm_192.0.2.10', 'score': 87.3717, 'lastUpdate': '2026-12-12T05:51:48Z', 'cpuPercent': 2.66552, 'memUsedPercent': 35.8142, 'diskUtilPercent': 0.448466, 'loadAvg1': 0.53}, {'serverName': 'ordered-fixed', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:51:46Z', 'cpuPercent': 42.0}, {'serverName': 'ordered-orig', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:50:06Z', 'status': 'OFFLINE', 'cpuPercent': 42.0}, {'serverName': 'reordered-fixed', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:51:46Z', 'cpuPercent': 42.0}], 'clusterStats': {'totalServers': 6, 'onlineServers': 3, 'offlineServers': 3, 'avgScore': 88.4512, 'maxScore': 99.2371, 'minScore': 85.2371, 'bestServer': 'reordered-orig', 'worstServer': 'ordered-fixed'}}
++ echo rc=0
+rc=0
++ showdb
++ bash scripts/db.sh sql -e 'select id,server_name,cpu_percent,mem_used_percent,total,rcv_rate,timestamp from server_performance order by id desc limit 9;'
+id	server_name	cpu_percent	mem_used_percent	total	rcv_rate	timestamp
+8	monitor-vm_192.0.2.10	2.66552	35.8142	12.4986	1.62921	2026-12-12 13:51:48
+7	ordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+6	reordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+5	recovered-orig	33	0	0	1024	2026-12-12 13:50:18
+4	monitor-vm_192.0.2.10	31.6972	41.7337	12.2057	2.26948	2026-12-12 13:50:08
+3	monitor-vm_192.0.2.10	0	42.7843	12.2057	0	2026-12-12 13:50:06
+2	ordered-orig	42	0	0	1024	2026-12-12 13:50:06
+1	reordered-orig	2	0	0	1024	2026-12-12 13:50:06
++ bash scripts/db.sh stop
++ date -Ins
+2026-12-12T13:51:54,612645709+08:00
++ request failed-fixed cpu=45
++ date -Ins
+2026-12-12T13:51:54,613379199+08:00
++ timeout -k1 5 python3 scripts/rpc.py failed-fixed cpu=45
+1797054714.6773443 failed-fixed StatusCode.UNAVAILABLE 0.00158761499915272 MySQL write failed
++ echo rc=1
+rc=1
++ request latest
++ date -Ins
+2026-12-12T13:51:54,693772488+08:00
++ timeout -k1 5 python3 scripts/rpc.py latest
+1797054714.7542427 latest StatusCode.UNAVAILABLE 0.0015113159897737205 Latest score unavailable
++ echo rc=1
+rc=1
++ request get
++ date -Ins
+2026-12-12T13:51:54,772373766+08:00
++ timeout -k1 5 python3 scripts/rpc.py get
+1797054714.8353016 get OK 0.0013112550368532538 {'name': 'failed-fixed', 'cpuStat': [{'cpuName': 'cpu', 'cpuPercent': 45.0}], 'netInfo': [{'name': 'enp0s1', 'sendRate': 2097152.0, 'rcvRate': 1048576.0}]}
++ echo rc=0
+rc=0
++ timeout -k2 3 env MONITOR_PROCFS=1 bin/worker-fixed 127.0.0.1:55051 2
++ bash scripts/db.sh start
+version()	@@socket	@@datadir
+8.0.46-0ubuntu0.24.04.6	/tmp/monitor-db/s	/tmp/monitor-db/
++ showdb
++ bash scripts/db.sh sql -e 'select id,server_name,cpu_percent,mem_used_percent,total,rcv_rate,timestamp from server_performance order by id desc limit 9;'
+id	server_name	cpu_percent	mem_used_percent	total	rcv_rate	timestamp
+8	monitor-vm_192.0.2.10	2.66552	35.8142	12.4986	1.62921	2026-12-12 13:51:48
+7	ordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+6	reordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+5	recovered-orig	33	0	0	1024	2026-12-12 13:50:18
+4	monitor-vm_192.0.2.10	31.6972	41.7337	12.2057	2.26948	2026-12-12 13:50:08
+3	monitor-vm_192.0.2.10	0	42.7843	12.2057	0	2026-12-12 13:50:06
+2	ordered-orig	42	0	0	1024	2026-12-12 13:50:06
+1	reordered-orig	2	0	0	1024	2026-12-12 13:50:06
++ request recovered-fixed cpu=33
++ date -Ins
+2026-12-12T13:51:59,419646339+08:00
++ timeout -k1 5 python3 scripts/rpc.py recovered-fixed cpu=33
+1797054719.4913976 recovered-fixed OK 0.010469034954439849 {}
++ echo rc=0
+rc=0
++ request latest
++ date -Ins
+2026-12-12T13:51:59,507999290+08:00
++ timeout -k1 5 python3 scripts/rpc.py latest
+1797054719.5750313 latest OK 0.0027976109995506704 {'servers': [{'serverName': 'reordered-orig', 'score': 99.2371, 'lastUpdate': '2026-12-12T05:50:06Z', 'status': 'OFFLINE', 'cpuPercent': 2.0}, {'serverName': 'recovered-fixed', 'score': 88.3871, 'lastUpdate': '2026-12-12T05:51:59Z', 'cpuPercent': 33.0}, {'serverName': 'recovered-orig', 'score': 88.3871, 'lastUpdate': '2026-12-12T05:50:18Z', 'status': 'OFFLINE', 'cpuPercent': 33.0}, {'serverName': 'monitor-vm_192.0.2.10', 'score': 87.3717, 'lastUpdate': '2026-12-12T05:51:48Z', 'cpuPercent': 2.66552, 'memUsedPercent': 35.8142, 'diskUtilPercent': 0.448466, 'loadAvg1': 0.53}, {'serverName': 'ordered-fixed', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:51:46Z', 'cpuPercent': 42.0}, {'serverName': 'ordered-orig', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:50:06Z', 'status': 'OFFLINE', 'cpuPercent': 42.0}, {'serverName': 'reordered-fixed', 'score': 85.2371, 'lastUpdate': '2026-12-12T05:51:46Z', 'cpuPercent': 42.0}], 'clusterStats': {'totalServers': 7, 'onlineServers': 4, 'offlineServers': 3, 'avgScore': 88.44204, 'maxScore': 99.2371, 'minScore': 85.2371, 'bestServer': 'reordered-orig', 'worstServer': 'ordered-fixed'}}
++ echo rc=0
+rc=0
++ showdb
++ bash scripts/db.sh sql -e 'select id,server_name,cpu_percent,mem_used_percent,total,rcv_rate,timestamp from server_performance order by id desc limit 9;'
+id	server_name	cpu_percent	mem_used_percent	total	rcv_rate	timestamp
+9	recovered-fixed	33	0	0	1024	2026-12-12 13:51:59
+8	monitor-vm_192.0.2.10	2.66552	35.8142	12.4986	1.62921	2026-12-12 13:51:48
+7	ordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+6	reordered-fixed	42	0	0	1024	2026-12-12 13:51:46
+5	recovered-orig	33	0	0	1024	2026-12-12 13:50:18
+4	monitor-vm_192.0.2.10	31.6972	41.7337	12.2057	2.26948	2026-12-12 13:50:08
+3	monitor-vm_192.0.2.10	0	42.7843	12.2057	0	2026-12-12 13:50:06
+2	ordered-orig	42	0	0	1024	2026-12-12 13:50:06
+1	reordered-orig	2	0	0	1024	2026-12-12 13:50:06
++ kill -TERM 1327760
++ wait 1327760
++ [[ ! -S /tmp/monitor-db/s ]]

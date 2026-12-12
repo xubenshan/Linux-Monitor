@@ -1,0 +1,1 @@
+PASS: 12 trials; 54/54 measured pushes; 698 inserted rows; zero SQL/socket/capture-drop errors. r3-hybrid has 8 network rows because TC map includes only interfaces observed since attachment.

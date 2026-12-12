@@ -1,0 +1,25 @@
+[  2%] Building CXX object proto/CMakeFiles/monitor_proto.dir/monitor_info.pb.cc.o
+[  5%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_load.pb.cc.o
+[  7%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_softirq.pb.cc.o
+[ 10%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_stat.pb.cc.o
+[ 12%] Building CXX object proto/CMakeFiles/monitor_proto.dir/mem_info.pb.cc.o
+[ 15%] Building CXX object proto/CMakeFiles/monitor_proto.dir/net_info.pb.cc.o
+[ 17%] Building CXX object proto/CMakeFiles/monitor_proto.dir/disk_info.pb.cc.o
+[ 20%] Building CXX object proto/CMakeFiles/monitor_proto.dir/query_api.pb.cc.o
+[ 23%] Building CXX object proto/CMakeFiles/monitor_proto.dir/monitor_info.grpc.pb.cc.o
+[ 25%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_load.grpc.pb.cc.o
+[ 28%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_softirq.grpc.pb.cc.o
+[ 30%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_stat.grpc.pb.cc.o
+[ 33%] Building CXX object proto/CMakeFiles/monitor_proto.dir/mem_info.grpc.pb.cc.o
+[ 35%] Building CXX object proto/CMakeFiles/monitor_proto.dir/net_info.grpc.pb.cc.o
+[ 38%] Building CXX object proto/CMakeFiles/monitor_proto.dir/disk_info.grpc.pb.cc.o
+[ 41%] Building CXX object proto/CMakeFiles/monitor_proto.dir/query_api.grpc.pb.cc.o
+[ 43%] Linking CXX static library libmonitor_proto.a
+[ 84%] Built target monitor_proto
+[ 89%] Building CXX object manager/CMakeFiles/manager.dir/src/main.cpp.o
+[ 89%] Building CXX object manager/CMakeFiles/manager.dir/src/host_manager.cpp.o
+[ 92%] Building CXX object manager/CMakeFiles/manager.dir/src/query_manager.cpp.o
+[ 94%] Building CXX object manager/CMakeFiles/manager.dir/src/rpc/grpc_server.cpp.o
+[ 97%] Building CXX object manager/CMakeFiles/manager.dir/src/rpc/query_service.cpp.o
+[100%] Linking CXX executable manager
+[100%] Built target manager

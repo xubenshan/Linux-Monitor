@@ -1,0 +1,19 @@
+{
+  "phase": "memory-2GiB",
+  "start": 1795325117.9982097,
+  "end": 1795325177.999996,
+  "command": [
+    "taskset",
+    "-c",
+    "4",
+    "stress",
+    "--vm",
+    "1",
+    "--vm-bytes",
+    "2G",
+    "--vm-keep",
+    "--timeout",
+    "62s"
+  ],
+  "duration": 60
+}

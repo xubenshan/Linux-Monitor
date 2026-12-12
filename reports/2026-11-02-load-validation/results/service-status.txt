@@ -1,0 +1,64 @@
+● monitor-worker.service - Monitor Worker with kernel modules and eBPF
+     Loaded: loaded (/etc/systemd/system/monitor-worker.service; static)
+     Active: active (running) since Mon 2026-11-02 14:49:16 CST; 10s ago
+   Main PID: 14789 (worker)
+      Tasks: 13 (limit: 13002)
+     Memory: 3.2M (peak: 19.8M)
+        CPU: 67ms
+     CGroup: /system.slice/monitor-worker.service
+             └─14789 $HOME/jianli/monitor_system/build-ebpf/worker/worker 127.0.0.1:50051 10
+
+Nov 02 14:49:27 monitor-vm worker[14789]: --- SoftIRQ Info ---
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu0] HI: 0, TIMER: 19, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 52, HRTIMER: 0, RCU: 7
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu1] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 44, HRTIMER: 0, RCU: 7
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu2] HI: 0, TIMER: 10, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 38, HRTIMER: 0, RCU: 4
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu3] HI: 0, TIMER: 9, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 32, HRTIMER: 0, RCU: 6
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu4] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 33, HRTIMER: 0, RCU: 3
+Nov 02 14:49:27 monitor-vm worker[14789]: [cpu5] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 27, HRTIMER: 0, RCU: 5
+Nov 02 14:49:27 monitor-vm worker[14789]: ========================================================
+Nov 02 14:49:27 monitor-vm worker[14789]: BENCH,1233.09,9,758,53980.2,1
+Nov 02 14:49:27 monitor-vm worker[14789]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+● monitor-manager.service - Monitor Manager with MySQL persistence
+     Loaded: loaded (/etc/systemd/system/monitor-manager.service; static)
+     Active: active (running) since Mon 2026-11-02 11:27:04 CST; 3h 22min ago
+   Main PID: 11116 (manager)
+      Tasks: 15 (limit: 13002)
+     Memory: 6.5M (peak: 7.4M)
+        CPU: 48.762s
+     CGroup: /system.slice/monitor-manager.service
+             └─11116 $HOME/jianli/monitor_system/build/manager/manager 127.0.0.1:50051
+
+Nov 02 14:49:27 monitor-vm manager[11116]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 02 14:49:27 monitor-vm manager[11116]:   [vda2] Read: 0 KB/s, Write: 208.455 KB/s, Util: 1.0522%
+Nov 02 14:49:27 monitor-vm manager[11116]: --- SoftIRQ ---
+Nov 02 14:49:27 monitor-vm manager[11116]:   CPU cores with softirq data: 6
+Nov 02 14:49:27 monitor-vm manager[11116]: --- Change Rates ---
+Nov 02 14:49:27 monitor-vm manager[11116]:   CPU: 0%, Mem: -1.28361%, Load: 27.7778%
+Nov 02 14:49:27 monitor-vm manager[11116]:   NetIn: 0%, NetOut: 0%
+Nov 02 14:49:27 monitor-vm manager[11116]: --- Database ---
+Nov 02 14:49:27 monitor-vm manager[11116]:   Data saved to MySQL (monitor_db)
+Nov 02 14:49:27 monitor-vm manager[11116]: ====================================================
+
+● monitor-kmods.service - Monitor CPU and softirq collectors
+     Loaded: loaded (/etc/systemd/system/monitor-kmods.service; static)
+     Active: active (exited) since Mon 2026-11-02 11:27:04 CST; 3h 22min ago
+   Main PID: 11119 (code=exited, status=0/SUCCESS)
+        CPU: 11ms
+
+Nov 02 11:27:04 monitor-vm systemd[1]: Starting monitor-kmods.service - Monitor CPU and softirq collectors...
+Nov 02 11:27:04 monitor-vm systemd[1]: Finished monitor-kmods.service - Monitor CPU and softirq collectors.
+
+● mysql.service - MySQL Community Server
+     Loaded: loaded (/usr/lib/systemd/system/mysql.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-11-02 11:06:31 CST; 3h 42min ago
+   Main PID: 6096 (mysqld)
+     Status: "Server is operational"
+      Tasks: 39 (limit: 13002)
+     Memory: 434.0M (peak: 434.4M)
+        CPU: 4min 53.332s
+     CGroup: /system.slice/mysql.service
+             └─6096 /usr/sbin/mysqld
+
+Nov 02 11:06:30 monitor-vm systemd[1]: Starting mysql.service - MySQL Community Server...
+Nov 02 11:06:31 monitor-vm systemd[1]: Started mysql.service - MySQL Community Server.

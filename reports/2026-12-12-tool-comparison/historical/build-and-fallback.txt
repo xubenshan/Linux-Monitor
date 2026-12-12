@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eux
+python3 scripts/patch-monitor.py
+cmake --build build-OFF -j4
+bash scripts/link.sh fixed
+cp build-OFF/worker/worker bin/worker-fixed
+cmake --build build-ON --target worker -j4
+cp build-ON/worker/worker bin/worker-mix
++ timeout -k2 5 env MONITOR_PROCFS=1 MONITOR_VALIDATION_FILE=$HOME/interview-audit-1212/raw/monitor/fallback.jsonl bin/worker-mix 127.0.0.1:55051 2

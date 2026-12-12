@@ -1,0 +1,306 @@
+2026-11-22T13:13:06.378147+08:00 monitor-vm manager[1013490]: BENCH_DB_US,76744
+2026-11-22T13:13:06.378147+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:13:16.473541+08:00 monitor-vm manager[1013490]: BENCH_DB_US,66409.6
+2026-11-22T13:13:16.473541+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:13:26.554976+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68735.3
+2026-11-22T13:13:26.554976+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:13:36.642915+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71101.5
+2026-11-22T13:13:36.642915+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:13:46.745033+08:00 monitor-vm manager[1013490]: BENCH_DB_US,81858.6
+2026-11-22T13:13:46.745033+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:13:56.830474+08:00 monitor-vm manager[1013490]: BENCH_DB_US,70074.3
+2026-11-22T13:13:56.830474+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:06.925045+08:00 monitor-vm manager[1013490]: BENCH_DB_US,79082
+2026-11-22T13:14:06.925045+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:17.010103+08:00 monitor-vm manager[1013490]: BENCH_DB_US,62592.2
+2026-11-22T13:14:17.010103+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:27.088226+08:00 monitor-vm manager[1013490]: BENCH_DB_US,62136.3
+2026-11-22T13:14:27.088226+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:37.251497+08:00 monitor-vm manager[1013490]: BENCH_DB_US,124510
+2026-11-22T13:14:37.251497+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:47.359212+08:00 monitor-vm manager[1013490]: BENCH_DB_US,78786.3
+2026-11-22T13:14:47.359212+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:14:57.466161+08:00 monitor-vm manager[1013490]: BENCH_DB_US,74953.2
+2026-11-22T13:14:57.466161+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:07.534884+08:00 monitor-vm manager[1013490]: BENCH_DB_US,55589.7
+2026-11-22T13:15:07.534884+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:17.646119+08:00 monitor-vm manager[1013490]: BENCH_DB_US,85477.3
+2026-11-22T13:15:17.646119+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:27.743814+08:00 monitor-vm manager[1013490]: BENCH_DB_US,74218.2
+2026-11-22T13:15:27.743814+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:37.823771+08:00 monitor-vm manager[1013490]: BENCH_DB_US,67414.6
+2026-11-22T13:15:37.824149+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:47.932907+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68498.4
+2026-11-22T13:15:47.932907+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:15:58.017533+08:00 monitor-vm manager[1013490]: BENCH_DB_US,70928.8
+2026-11-22T13:15:58.017533+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:08.086746+08:00 monitor-vm manager[1013490]: BENCH_DB_US,56601.9
+2026-11-22T13:16:08.086746+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:18.171813+08:00 monitor-vm manager[1013490]: BENCH_DB_US,72522.9
+2026-11-22T13:16:18.171813+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:28.251125+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69601
+2026-11-22T13:16:28.251125+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:38.343516+08:00 monitor-vm manager[1013490]: BENCH_DB_US,70525.5
+2026-11-22T13:16:38.343516+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:48.459309+08:00 monitor-vm manager[1013490]: BENCH_DB_US,87283.1
+2026-11-22T13:16:48.459309+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:16:58.557483+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69197.1
+2026-11-22T13:16:58.557483+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:08.647894+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71323.7
+2026-11-22T13:17:08.647894+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:18.738459+08:00 monitor-vm manager[1013490]: BENCH_DB_US,59437.4
+2026-11-22T13:17:18.738459+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:28.817983+08:00 monitor-vm manager[1013490]: BENCH_DB_US,67594.1
+2026-11-22T13:17:28.817983+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:38.917941+08:00 monitor-vm manager[1013490]: BENCH_DB_US,64926.9
+2026-11-22T13:17:38.917941+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:49.011942+08:00 monitor-vm manager[1013490]: BENCH_DB_US,74239.2
+2026-11-22T13:17:49.011942+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:17:59.142169+08:00 monitor-vm manager[1013490]: BENCH_DB_US,94955.9
+2026-11-22T13:17:59.142169+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:09.259131+08:00 monitor-vm manager[1013490]: BENCH_DB_US,86827.9
+2026-11-22T13:18:09.259131+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:19.367269+08:00 monitor-vm manager[1013490]: BENCH_DB_US,85220.2
+2026-11-22T13:18:19.367953+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:29.493407+08:00 monitor-vm manager[1013490]: BENCH_DB_US,87420
+2026-11-22T13:18:29.493407+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:39.666342+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68296.6
+2026-11-22T13:18:39.666342+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:49.760330+08:00 monitor-vm manager[1013490]: BENCH_DB_US,77066.4
+2026-11-22T13:18:49.760330+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:18:59.855422+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69208.1
+2026-11-22T13:18:59.855422+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:19:09.951027+08:00 monitor-vm manager[1013490]: BENCH_DB_US,76099.4
+2026-11-22T13:19:09.951027+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:19:20.044131+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68377.5
+2026-11-22T13:19:20.044131+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:19:30.128263+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68159.1
+2026-11-22T13:19:30.128263+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:19:40.212177+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71902.1
+2026-11-22T13:19:40.212177+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:19:50.301998+08:00 monitor-vm manager[1013490]: BENCH_DB_US,78299.2
+2026-11-22T13:19:50.301998+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:00.461151+08:00 monitor-vm manager[1013490]: BENCH_DB_US,143877
+2026-11-22T13:20:00.467956+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:10.546303+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71258.4
+2026-11-22T13:20:10.546576+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:20.629750+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69955.8
+2026-11-22T13:20:20.629750+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:30.820253+08:00 monitor-vm manager[1013490]: BENCH_DB_US,170297
+2026-11-22T13:20:30.820253+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:40.942955+08:00 monitor-vm manager[1013490]: BENCH_DB_US,89328.2
+2026-11-22T13:20:40.942955+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:20:51.047207+08:00 monitor-vm manager[1013490]: BENCH_DB_US,61810.4
+2026-11-22T13:20:51.047207+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:01.133581+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71072.6
+2026-11-22T13:21:01.133581+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:11.229286+08:00 monitor-vm manager[1013490]: BENCH_DB_US,63112
+2026-11-22T13:21:11.229286+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:21.314167+08:00 monitor-vm manager[1013490]: BENCH_DB_US,60374.1
+2026-11-22T13:21:21.314167+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:31.401634+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69433.2
+2026-11-22T13:21:31.401898+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:41.487991+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69057
+2026-11-22T13:21:41.487991+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:21:51.581465+08:00 monitor-vm manager[1013490]: BENCH_DB_US,76052.1
+2026-11-22T13:21:51.581465+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:01.692084+08:00 monitor-vm manager[1013490]: BENCH_DB_US,73514.7
+2026-11-22T13:22:01.692084+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:11.783030+08:00 monitor-vm manager[1013490]: BENCH_DB_US,67746.2
+2026-11-22T13:22:11.783030+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:21.901237+08:00 monitor-vm manager[1013490]: BENCH_DB_US,92830.9
+2026-11-22T13:22:21.901237+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:32.001136+08:00 monitor-vm manager[1013490]: BENCH_DB_US,83644.6
+2026-11-22T13:22:32.001136+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:42.108157+08:00 monitor-vm manager[1013490]: BENCH_DB_US,82771.1
+2026-11-22T13:22:42.108157+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:22:52.199523+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71829.9
+2026-11-22T13:22:52.199523+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:02.318232+08:00 monitor-vm manager[1013490]: BENCH_DB_US,92713.2
+2026-11-22T13:23:02.318232+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:12.439286+08:00 monitor-vm manager[1013490]: BENCH_DB_US,80449.5
+2026-11-22T13:23:12.439286+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:22.538063+08:00 monitor-vm manager[1013490]: BENCH_DB_US,78799.1
+2026-11-22T13:23:22.538063+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:27.668822+08:00 monitor-vm manager[1013490]: BENCH_DB_US,63397.5
+2026-11-22T13:23:27.668822+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:37.749913+08:00 monitor-vm manager[1013490]: BENCH_DB_US,63374.5
+2026-11-22T13:23:37.749913+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:47.826753+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68388.1
+2026-11-22T13:23:47.827213+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:23:57.914126+08:00 monitor-vm manager[1013490]: BENCH_DB_US,72167
+2026-11-22T13:23:57.914126+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:03.623855+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: The client was disconnected by the server because of inactivity. See wait_timeout and interactive_timeout for configuring this behavior.
+2026-11-22T13:24:03.623855+08:00 monitor-vm manager[1013490]: QueryManager: query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.624874+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.624874+08:00 monitor-vm manager[1013490]: QueryManager: net detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.625459+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.625459+08:00 monitor-vm manager[1013490]: QueryManager: disk detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.626040+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.626040+08:00 monitor-vm manager[1013490]: QueryManager: mem detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.626976+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.626976+08:00 monitor-vm manager[1013490]: QueryManager: softirq detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.627448+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.627448+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.628035+08:00 monitor-vm manager[1013490]: QueryManager: latest score query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.630002+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:03.630002+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:24:07.980259+08:00 monitor-vm manager[1013490]: BENCH_DB_US,51413.7
+2026-11-22T13:24:07.980259+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:18.046105+08:00 monitor-vm manager[1013490]: BENCH_DB_US,53608.7
+2026-11-22T13:24:18.046105+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:28.106916+08:00 monitor-vm manager[1013490]: BENCH_DB_US,56653.3
+2026-11-22T13:24:28.106916+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:38.167908+08:00 monitor-vm manager[1013490]: BENCH_DB_US,52453.8
+2026-11-22T13:24:38.167908+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:48.236051+08:00 monitor-vm manager[1013490]: BENCH_DB_US,57537
+2026-11-22T13:24:48.236051+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:24:58.330913+08:00 monitor-vm manager[1013490]: BENCH_DB_US,78614.9
+2026-11-22T13:24:58.331484+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:05.678716+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.678716+08:00 monitor-vm manager[1013490]: QueryManager: query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.679242+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.679242+08:00 monitor-vm manager[1013490]: QueryManager: net detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.680305+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.680305+08:00 monitor-vm manager[1013490]: QueryManager: disk detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.680924+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.680924+08:00 monitor-vm manager[1013490]: QueryManager: mem detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.681327+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.681327+08:00 monitor-vm manager[1013490]: QueryManager: softirq detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.682003+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.682003+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.682493+08:00 monitor-vm manager[1013490]: QueryManager: latest score query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.683444+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:05.683444+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:25:08.416259+08:00 monitor-vm manager[1013490]: BENCH_DB_US,74997.5
+2026-11-22T13:25:08.416259+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:18.509961+08:00 monitor-vm manager[1013490]: BENCH_DB_US,69197.4
+2026-11-22T13:25:18.509961+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:28.632482+08:00 monitor-vm manager[1013490]: BENCH_DB_US,99257.3
+2026-11-22T13:25:28.633560+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:38.720480+08:00 monitor-vm manager[1013490]: BENCH_DB_US,71533.7
+2026-11-22T13:25:38.720480+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:48.800396+08:00 monitor-vm manager[1013490]: BENCH_DB_US,68006
+2026-11-22T13:25:48.800396+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:25:58.885141+08:00 monitor-vm manager[1013490]: BENCH_DB_US,70694.3
+2026-11-22T13:25:58.885141+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:08.959059+08:00 monitor-vm manager[1013490]: BENCH_DB_US,61751.7
+2026-11-22T13:26:08.959059+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:19.044278+08:00 monitor-vm manager[1013490]: BENCH_DB_US,67031.9
+2026-11-22T13:26:19.044278+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:19.800900+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.800900+08:00 monitor-vm manager[1013490]: QueryManager: query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.801881+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.801881+08:00 monitor-vm manager[1013490]: QueryManager: net detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.802542+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.802542+08:00 monitor-vm manager[1013490]: QueryManager: disk detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.802973+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.802973+08:00 monitor-vm manager[1013490]: QueryManager: mem detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.803472+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.803472+08:00 monitor-vm manager[1013490]: QueryManager: softirq detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.804454+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.804454+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.804964+08:00 monitor-vm manager[1013490]: QueryManager: latest score query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.805561+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:19.805561+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:26:29.132027+08:00 monitor-vm manager[1013490]: BENCH_DB_US,70894.7
+2026-11-22T13:26:29.132027+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:39.228670+08:00 monitor-vm manager[1013490]: BENCH_DB_US,89965.1
+2026-11-22T13:26:39.228670+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:49.327046+08:00 monitor-vm manager[1013490]: BENCH_DB_US,91831.4
+2026-11-22T13:26:49.327046+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:26:59.436318+08:00 monitor-vm manager[1013490]: BENCH_DB_US,101708
+2026-11-22T13:26:59.436318+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:03.846365+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.846365+08:00 monitor-vm manager[1013490]: QueryManager: query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.847273+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.847273+08:00 monitor-vm manager[1013490]: QueryManager: net detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.848033+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.848033+08:00 monitor-vm manager[1013490]: QueryManager: disk detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.848530+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.848530+08:00 monitor-vm manager[1013490]: QueryManager: mem detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.849095+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.849095+08:00 monitor-vm manager[1013490]: QueryManager: softirq detail query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.849670+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.849670+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.850287+08:00 monitor-vm manager[1013490]: QueryManager: latest score query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.851028+08:00 monitor-vm manager[1013490]: QueryManager: count query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:03.851028+08:00 monitor-vm manager[1013490]: QueryManager: anomaly query failed: Lost connection to MySQL server during query
+2026-11-22T13:27:09.543316+08:00 monitor-vm manager[1013490]: BENCH_DB_US,79674.6
+2026-11-22T13:27:09.543316+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:19.689324+08:00 monitor-vm manager[1013490]: BENCH_DB_US,134321
+2026-11-22T13:27:19.689324+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:29.798006+08:00 monitor-vm manager[1013490]: BENCH_DB_US,99747.7
+2026-11-22T13:27:29.798006+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:39.897825+08:00 monitor-vm manager[1013490]: BENCH_DB_US,95307.9
+2026-11-22T13:27:39.897954+08:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:46.916094+08:00 monitor-vm systemd[1]: Stopping monitor-manager.service - Monitor Manager with MySQL persistence...
+2026-11-22T13:27:46.918465+08:00 monitor-vm systemd[1]: Stopped monitor-manager.service - Monitor Manager with MySQL persistence.
+2026-11-22T13:27:46.926254+08:00 monitor-vm systemd[1]: Started monitor-manager.service - Monitor Manager with MySQL persistence.
+2026-11-22T13:27:46.940929+08:00 monitor-vm manager[1480905]: Starting Monitor Client (Manager Mode)...
+2026-11-22T13:27:46.971283+08:00 monitor-vm manager[1480905]: QueryManager: MySQL connection initialized
+2026-11-22T13:27:47.122323+08:00 monitor-vm manager[1480905]: BENCH_DB_US,142045
+2026-11-22T13:27:47.122323+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:27:57.221347+08:00 monitor-vm manager[1480905]: BENCH_DB_US,89239.1
+2026-11-22T13:27:57.221347+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:07.316536+08:00 monitor-vm manager[1480905]: BENCH_DB_US,74523.6
+2026-11-22T13:28:07.316536+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:13.364928+08:00 monitor-vm manager[1480905]: QueryManager: MySQL read connection reconnected
+2026-11-22T13:28:17.479622+08:00 monitor-vm manager[1480905]: BENCH_DB_US,143244
+2026-11-22T13:28:17.479622+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:27.629293+08:00 monitor-vm manager[1480905]: BENCH_DB_US,136185
+2026-11-22T13:28:27.629293+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:37.784414+08:00 monitor-vm manager[1480905]: BENCH_DB_US,145708
+2026-11-22T13:28:37.784414+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:47.939225+08:00 monitor-vm manager[1480905]: BENCH_DB_US,135201
+2026-11-22T13:28:47.939225+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:28:58.076053+08:00 monitor-vm manager[1480905]: BENCH_DB_US,127923
+2026-11-22T13:28:58.076053+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:08.175198+08:00 monitor-vm manager[1480905]: BENCH_DB_US,78183.6
+2026-11-22T13:29:08.175198+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:18.267391+08:00 monitor-vm manager[1480905]: BENCH_DB_US,74805.4
+2026-11-22T13:29:18.267391+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:28.344655+08:00 monitor-vm manager[1480905]: BENCH_DB_US,69037.4
+2026-11-22T13:29:28.344655+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:38.425278+08:00 monitor-vm manager[1480905]: BENCH_DB_US,73259.3
+2026-11-22T13:29:38.425278+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:48.512878+08:00 monitor-vm manager[1480905]: BENCH_DB_US,80978.5
+2026-11-22T13:29:48.512878+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:29:58.610007+08:00 monitor-vm manager[1480905]: BENCH_DB_US,85726.6
+2026-11-22T13:29:58.610007+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:08.700917+08:00 monitor-vm manager[1480905]: BENCH_DB_US,82968.4
+2026-11-22T13:30:08.700917+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:18.792973+08:00 monitor-vm manager[1480905]: BENCH_DB_US,75386
+2026-11-22T13:30:18.792973+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:28.888793+08:00 monitor-vm manager[1480905]: BENCH_DB_US,83527.4
+2026-11-22T13:30:28.888793+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:39.022862+08:00 monitor-vm manager[1480905]: BENCH_DB_US,87439.6
+2026-11-22T13:30:39.022862+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:49.123100+08:00 monitor-vm manager[1480905]: BENCH_DB_US,86436
+2026-11-22T13:30:49.123100+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:30:59.213438+08:00 monitor-vm manager[1480905]: BENCH_DB_US,84246.6
+2026-11-22T13:30:59.213438+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:09.300438+08:00 monitor-vm manager[1480905]: BENCH_DB_US,72562.2
+2026-11-22T13:31:09.300438+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:19.398200+08:00 monitor-vm manager[1480905]: BENCH_DB_US,73586
+2026-11-22T13:31:19.398200+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:29.521278+08:00 monitor-vm manager[1480905]: BENCH_DB_US,86951.2
+2026-11-22T13:31:29.521278+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:39.608113+08:00 monitor-vm manager[1480905]: BENCH_DB_US,62908.3
+2026-11-22T13:31:39.608113+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:49.696076+08:00 monitor-vm manager[1480905]: BENCH_DB_US,63119.5
+2026-11-22T13:31:49.696076+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:31:59.808193+08:00 monitor-vm manager[1480905]: BENCH_DB_US,75195.1
+2026-11-22T13:31:59.808193+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:09.891365+08:00 monitor-vm manager[1480905]: BENCH_DB_US,73238.7
+2026-11-22T13:32:09.891365+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:20.003571+08:00 monitor-vm manager[1480905]: BENCH_DB_US,98357.4
+2026-11-22T13:32:20.003571+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:30.092426+08:00 monitor-vm manager[1480905]: BENCH_DB_US,67915.1
+2026-11-22T13:32:30.093218+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:36.247134+08:00 monitor-vm manager[1480905]: BENCH_DB_US,82643
+2026-11-22T13:32:36.247492+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:46.367570+08:00 monitor-vm manager[1480905]: BENCH_DB_US,82410.1
+2026-11-22T13:32:46.368092+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)
+2026-11-22T13:32:56.471880+08:00 monitor-vm manager[1480905]: BENCH_DB_US,77968.2
+2026-11-22T13:32:56.471880+08:00 monitor-vm manager[1480905]:   Data saved to MySQL (monitor_db)

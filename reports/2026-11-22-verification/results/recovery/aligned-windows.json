@@ -1,0 +1,115 @@
+[
+  {
+    "start": 1795325489.4327183,
+    "end": 1795325499.5441234,
+    "cpu": {
+      "cpu": {
+        "worker": 2.11948156,
+        "reference": 1.7957927142124166
+      },
+      "cpu0": {
+        "worker": 1.56060183,
+        "reference": 1.435897435897436
+      },
+      "cpu1": {
+        "worker": 1.67117918,
+        "reference": 1.5368852459016393
+      },
+      "cpu2": {
+        "worker": 3.07778406,
+        "reference": 2.871794871794872
+      },
+      "cpu3": {
+        "worker": 2.94968724,
+        "reference": 2.6694045174537986
+      },
+      "cpu4": {
+        "worker": 1.60337555,
+        "reference": 1.02880658436214
+      },
+      "cpu5": {
+        "worker": 1.85133505,
+        "reference": 1.7364657814096014
+      }
+    },
+    "disk": {
+      "vda": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0
+        },
+        "write_bytes_per_sec": {
+          "worker": 211853.7320668005,
+          "reference": 214259.13806112166
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0
+        },
+        "write_iops": {
+          "worker": 17.50442094130154,
+          "reference": 17.703167683445557
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.632768361581921,
+          "reference": 0.632768361581921
+        },
+        "util_percent": {
+          "worker": 0.8504972886734081,
+          "reference": 0.8601539100431174
+        }
+      },
+      "vda2": {
+        "read_bytes_per_sec": {
+          "worker": 0.0,
+          "reference": 0.0
+        },
+        "write_bytes_per_sec": {
+          "worker": 211853.7320668005,
+          "reference": 214259.13806112166
+        },
+        "read_iops": {
+          "worker": 0.0,
+          "reference": 0.0
+        },
+        "write_iops": {
+          "worker": 17.50442094130154,
+          "reference": 17.703167683445557
+        },
+        "avg_read_latency_ms": {
+          "worker": 0.0,
+          "reference": 0
+        },
+        "avg_write_latency_ms": {
+          "worker": 0.632768361581921,
+          "reference": 0.632768361581921
+        },
+        "util_percent": {
+          "worker": 0.8504972886734081,
+          "reference": 0.8601539100431174
+        }
+      }
+    },
+    "net": {
+      "rx": {
+        "worker_Bps": 945,
+        "reference_Bps": 493.888372999176
+      },
+      "tx": {
+        "worker_Bps": 887,
+        "reference_Bps": 417.3746821639452
+      }
+    },
+    "memory": {
+      "worker_available_mib": 7565.7148828125,
+      "reference_available_mib": 7560.83203125,
+      "worker_used_pct": 36.5272827,
+      "reference_used_pct": 36.56824710807341,
+      "rss_mib": 0.0
+    }
+  }
+]

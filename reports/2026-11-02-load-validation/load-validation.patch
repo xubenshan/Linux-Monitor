@@ -1,0 +1,63 @@
+--- a/worker/src/monitor/disk_monitor.cpp
++++ b/worker/src/monitor/disk_monitor.cpp
+@@ -1,6 +1,7 @@
+ #include "monitor/disk_monitor.h"
+ 
+ #include <ctime>
++#include <chrono>
+ #include <fstream>
+ #include <map>
+ #include <sstream>
+@@ -20,17 +21,18 @@
+ void DiskMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
+   std::ifstream ifs("/proc/diskstats");
+   std::string line;
+-  double now = ::time(nullptr);
++  double now = std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count();
+ 
+   while (std::getline(ifs, line)) {
+     std::istringstream iss(line);
+     int major, minor;
+     std::string name;
+     DiskSample curr{};
+-    iss >> major >> minor >> name >> curr.reads >> curr.writes >>
+-        curr.sectors_read >> curr.sectors_written >> curr.read_time_ms >>
+-        curr.write_time_ms >> curr.io_in_progress >> curr.io_time_ms >>
+-        curr.weighted_io_time_ms;
++    uint64_t reads_merged = 0, writes_merged = 0;
++    if (!(iss >> major >> minor >> name >> curr.reads >> reads_merged
++          >> curr.sectors_read >> curr.read_time_ms >> curr.writes >> writes_merged
++          >> curr.sectors_written >> curr.write_time_ms >> curr.io_in_progress
++          >> curr.io_time_ms >> curr.weighted_io_time_ms)) continue;
+     if (name.find("loop") == 0 || name.find("ram") == 0)
+       continue;  // 跳过虚拟盘
+ 
+--- a/worker/src/rpc/monitor_pusher.cpp
++++ b/worker/src/rpc/monitor_pusher.cpp
+@@ -2,6 +2,9 @@
+ 
+ #include <iostream>
+ #include <chrono>
++#include <fstream>
++#include <cstdlib>
++#include <google/protobuf/util/json_util.h>
+ 
+ namespace monitor {
+ 
+@@ -60,6 +63,16 @@
+   auto bench_start = std::chrono::steady_clock::now();
+   collector_->CollectAll(&info);
+   auto bench_collect = std::chrono::steady_clock::now();
++  if (const char* path = std::getenv("MONITOR_VALIDATION_FILE")) {
++    std::string json;
++    if (google::protobuf::util::MessageToJsonString(info, &json).ok()) {
++      std::ofstream out(path, std::ios::app);
++      auto ns = std::chrono::duration_cast<std::chrono::nanoseconds>(
++          std::chrono::system_clock::now().time_since_epoch()).count();
++      out << "{\"wall_ns\":" << ns << ",\"data\":" << json << "}\n";
++    }
++  }
++
+   std::string bench_payload;
+   info.SerializeToString(&bench_payload);
+   auto bench_serial = std::chrono::steady_clock::now();

@@ -1,0 +1,340 @@
+1795333693.294318 monitor-vm worker[1548314]: ================== Collected Metrics ==================
+1795333693.294318 monitor-vm worker[1548314]: [Host] Hostname: monitor-vm, IP: 192.0.2.10
+1795333693.294318 monitor-vm worker[1548314]: --- CPU Statistics ---
+1795333693.294318 monitor-vm worker[1548314]: [cpu] Total: 28.621%, User: 8.45199%, System: 13.5874%, Nice: 0%, Idle: 71.3103%, IOWait: 0.0687014%, IRQ: 0%, SoftIRQ: 6.58159%
+1795333693.294318 monitor-vm worker[1548314]: [cpu0] Total: 96.8994%, User: 29.6459%, System: 43.3787%, Nice: 0%, Idle: 3.10062%, IOWait: 0%, IRQ: 0%, SoftIRQ: 23.8748%
+1795333693.294318 monitor-vm worker[1548314]: [cpu1] Total: 68.2239%, User: 14.9628%, System: 36.9668%, Nice: 0%, Idle: 31.7761%, IOWait: 0%, IRQ: 0%, SoftIRQ: 16.2943%
+1795333693.294318 monitor-vm worker[1548314]: [cpu2] Total: 1.9708%, User: 1.36832%, System: 0.602471%, Nice: 0%, Idle: 97.9781%, IOWait: 0.0510569%, IRQ: 0%, SoftIRQ: 0%
+1795333693.294318 monitor-vm worker[1548314]: [cpu3] Total: 3.125%, User: 2.17435%, System: 0.950647%, Nice: 0%, Idle: 96.8042%, IOWait: 0.0707929%, IRQ: 0%, SoftIRQ: 0%
+1795333693.294318 monitor-vm worker[1548314]: [cpu4] Total: 1.92132%, User: 1.18939%, System: 0.73193%, Nice: 0%, Idle: 97.916%, IOWait: 0.162651%, IRQ: 0%, SoftIRQ: 0%
+1795333693.294318 monitor-vm worker[1548314]: [cpu5] Total: 2.42763%, User: 1.67598%, System: 0.741493%, Nice: 0%, Idle: 97.4505%, IOWait: 0.121889%, IRQ: 0%, SoftIRQ: 0.0101574%
+1795333693.294318 monitor-vm worker[1548314]: --- CPU Load ---
+1795333693.294318 monitor-vm worker[1548314]: [Load] 1min: 1.91, 5min: 1.22, 15min: 0.68
+1795333693.294318 monitor-vm worker[1548314]: --- Memory Info ---
+1795333693.294318 monitor-vm worker[1548314]: [Memory] Used: 36.589%
+1795333693.294318 monitor-vm worker[1548314]:   Total: 12.2057 MB, Free: 2.08134 MB, Avail: 7.73976 MB
+1795333693.294318 monitor-vm worker[1548314]:   Buffers: 0.686896 MB, Cached: 4.76502 MB, SwapCached: 0.00028 MB
+1795333693.294318 monitor-vm worker[1548314]:   Active: 2.61538 MB, Inactive: 6.53754 MB
+1795333693.294318 monitor-vm worker[1548314]:   ActiveAnon: 1.78817 MB, InactiveAnon: 2.05259 MB
+1795333693.294318 monitor-vm worker[1548314]:   ActiveFile: 0.827208 MB, InactiveFile: 4.48495 MB
+1795333693.294318 monitor-vm worker[1548314]:   Dirty: 0.002448 MB, Writeback: 0 MB
+1795333693.294318 monitor-vm worker[1548314]:   AnonPages: 3.7237 MB, Mapped: 0.901036 MB
+1795333693.294318 monitor-vm worker[1548314]:   KReclaimable: 0.562356 MB, SReclaimable: 0.562356 MB, SUnreclaim: 0.215288 MB
+1795333693.294318 monitor-vm worker[1548314]: --- Network Info ---
+1795333693.294318 monitor-vm worker[1548314]: [mbs2211]
+1795333693.294318 monitor-vm worker[1548314]:   Recv: 0 B/s (0 pkt/s)
+1795333693.294318 monitor-vm worker[1548314]:   Send: 0 B/s (0 pkt/s)
+1795333693.294318 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333693.294318 monitor-vm worker[1548314]: [enp0s1]
+1795333693.294318 monitor-vm worker[1548314]:   Recv: 0 B/s (0 pkt/s)
+1795333693.294318 monitor-vm worker[1548314]:   Send: 0 B/s (0 pkt/s)
+1795333693.294318 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333693.294318 monitor-vm worker[1548314]: --- Disk Info ---
+1795333693.294318 monitor-vm worker[1548314]: [vda]
+1795333693.294318 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333693.294318 monitor-vm worker[1548314]:   Write: 196.657 KB/s, IOPS: 17.4807, Latency: 0.346591 ms
+1795333693.294318 monitor-vm worker[1548314]:   Util: 0.506542%, IO_InProgress: 0
+1795333693.294318 monitor-vm worker[1548314]:   Reads: 3442670, Writes: 3370564, SectorsRead: 41105132, SectorsWritten: 81134394
+1795333693.294318 monitor-vm worker[1548314]: [vda1]
+1795333693.294318 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333693.295528 monitor-vm manager[1548300]: Received monitor data from: monitor-vm
+1795333693.295779 monitor-vm worker[1548314]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333693.295779 monitor-vm worker[1548314]:   Util: 0%, IO_InProgress: 0
+1795333693.295779 monitor-vm worker[1548314]:   Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+1795333693.295779 monitor-vm worker[1548314]: [vda2]
+1795333693.295779 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333693.295779 monitor-vm worker[1548314]:   Write: 196.657 KB/s, IOPS: 17.4807, Latency: 0.346591 ms
+1795333693.295779 monitor-vm worker[1548314]:   Util: 0.506542%, IO_InProgress: 0
+1795333693.295779 monitor-vm worker[1548314]:   Reads: 3442380, Writes: 3370562, SectorsRead: 41063010, SectorsWritten: 81134392
+1795333693.295779 monitor-vm worker[1548314]: --- SoftIRQ Info ---
+1795333693.295779 monitor-vm worker[1548314]: [cpu0] HI: 0, TIMER: 61, NET_TX: 0, NET_RX: 105061, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 21, HRTIMER: 0, RCU: 76
+1795333693.295779 monitor-vm worker[1548314]: [cpu1] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 105283, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 819, HRTIMER: 0, RCU: 75
+1795333693.295779 monitor-vm worker[1548314]: [cpu2] HI: 0, TIMER: 6, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 241, HRTIMER: 0, RCU: 32
+1795333693.295779 monitor-vm worker[1548314]: [cpu3] HI: 0, TIMER: 3, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 19, HRTIMER: 0, RCU: 32
+1795333693.295779 monitor-vm worker[1548314]: [cpu4] HI: 0, TIMER: 4, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 15, HRTIMER: 0, RCU: 33
+1795333693.295779 monitor-vm worker[1548314]: [cpu5] HI: 0, TIMER: 8, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 15, HRTIMER: 0, RCU: 21
+1795333693.295779 monitor-vm worker[1548314]: ========================================================
+1795333693.364061 monitor-vm manager[1548300]: BENCH_DB_US,69031
+1795333693.364061 monitor-vm manager[1548300]: ================== Received Data ==================
+1795333693.364061 monitor-vm manager[1548300]: Server: monitor-vm_192.0.2.10, Score: 75.7466
+1795333693.364061 monitor-vm manager[1548300]: --- CPU ---
+1795333693.364061 monitor-vm manager[1548300]:   Usage: 28.621%, User: 8.45199%, System: 13.5874%
+1795333693.364061 monitor-vm manager[1548300]:   Nice: 0%, Idle: 71.3103%, IOWait: 0.0687014%
+1795333693.364061 monitor-vm manager[1548300]:   IRQ: 0%, SoftIRQ: 6.58159%
+1795333693.364061 monitor-vm manager[1548300]:   Load: 1.91/1.22/0.68
+1795333693.364061 monitor-vm manager[1548300]: --- Memory ---
+1795333693.364061 monitor-vm manager[1548300]:   Used: 36.589%, Total: 12.2057 MB
+1795333693.364061 monitor-vm manager[1548300]:   Free: 2.08134 MB, Avail: 7.73976 MB
+1795333693.364061 monitor-vm manager[1548300]: --- Network ---
+1795333693.364061 monitor-vm manager[1548300]:   In: 0 B/s, Out: 0 B/s
+1795333693.364061 monitor-vm manager[1548300]:   [mbs2211] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+1795333693.364061 monitor-vm manager[1548300]:   [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+1795333693.364061 monitor-vm manager[1548300]: --- Disk ---
+1795333693.364061 monitor-vm manager[1548300]:   [vda] Read: 0 KB/s, Write: 196.657 KB/s, Util: 0.506542%
+1795333693.364061 monitor-vm manager[1548300]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+1795333693.364061 monitor-vm manager[1548300]:   [vda2] Read: 0 KB/s, Write: 196.657 KB/s, Util: 0.506542%
+1795333693.364061 monitor-vm manager[1548300]: --- SoftIRQ ---
+1795333693.364061 monitor-vm manager[1548300]:   CPU cores with softirq data: 6
+1795333693.364061 monitor-vm manager[1548300]: --- Change Rates ---
+1795333693.364061 monitor-vm manager[1548300]:   CPU: 0%, Mem: -0.262716%, Load: 1.0582%
+1795333693.364061 monitor-vm manager[1548300]:   NetIn: 0%, NetOut: 0%
+1795333693.364061 monitor-vm manager[1548300]: --- Database ---
+1795333693.364061 monitor-vm manager[1548300]:   Data saved to MySQL (monitor_db)
+1795333693.364061 monitor-vm manager[1548300]: ====================================================
+1795333693.365087 monitor-vm worker[1548314]: BENCH,240.966,6.167,775,69940.9,1
+1795333693.365087 monitor-vm worker[1548314]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+1795333703.378945 monitor-vm worker[1548314]: ================== Collected Metrics ==================
+1795333703.378945 monitor-vm worker[1548314]: [Host] Hostname: monitor-vm, IP: 192.0.2.10
+1795333703.378945 monitor-vm worker[1548314]: --- CPU Statistics ---
+1795333703.378945 monitor-vm worker[1548314]: [cpu] Total: 29.2628%, User: 8.63735%, System: 13.9772%, Nice: 0%, Idle: 70.6564%, IOWait: 0.0808032%, IRQ: 0%, SoftIRQ: 6.64821%
+1795333703.378945 monitor-vm worker[1548314]: [cpu0] Total: 99.7499%, User: 31.1056%, System: 44.4422%, Nice: 0%, Idle: 0.250125%, IOWait: 0%, IRQ: 0%, SoftIRQ: 24.2021%
+1795333703.378945 monitor-vm worker[1548314]: [cpu1] Total: 70.2915%, User: 14.7802%, System: 39.023%, Nice: 0%, Idle: 29.7085%, IOWait: 0%, IRQ: 0%, SoftIRQ: 16.4883%
+1795333703.378945 monitor-vm worker[1548314]: [cpu2] Total: 1.44765%, User: 0.978693%, System: 0.468957%, Nice: 0%, Idle: 98.5116%, IOWait: 0.0407789%, IRQ: 0%, SoftIRQ: 0%
+1795333703.378945 monitor-vm worker[1548314]: [cpu3] Total: 2.34327%, User: 1.64334%, System: 0.699939%, Nice: 0%, Idle: 97.5756%, IOWait: 0.0811524%, IRQ: 0%, SoftIRQ: 0%
+1795333703.378945 monitor-vm worker[1548314]: [cpu4] Total: 3.62694%, User: 2.66179%, System: 0.965153%, Nice: 0%, Idle: 96.0987%, IOWait: 0.274307%, IRQ: 0%, SoftIRQ: 0%
+1795333703.378945 monitor-vm worker[1548314]: [cpu5] Total: 1.49813%, User: 0.981881%, System: 0.516247%, Nice: 0%, Idle: 98.4209%, IOWait: 0.0809799%, IRQ: 0%, SoftIRQ: 0%
+1795333703.378945 monitor-vm worker[1548314]: --- CPU Load ---
+1795333703.378945 monitor-vm worker[1548314]: [Load] 1min: 1.92, 5min: 1.25, 15min: 0.7
+1795333703.378945 monitor-vm worker[1548314]: --- Memory Info ---
+1795333703.378945 monitor-vm worker[1548314]: [Memory] Used: 36.6107%
+1795333703.378945 monitor-vm worker[1548314]:   Total: 12.2057 MB, Free: 2.07865 MB, Avail: 7.73711 MB
+1795333703.378945 monitor-vm worker[1548314]:   Buffers: 0.686896 MB, Cached: 4.76514 MB, SwapCached: 0.00028 MB
+1795333703.378945 monitor-vm worker[1548314]:   Active: 2.61913 MB, Inactive: 6.53757 MB
+1795333703.378945 monitor-vm worker[1548314]:   ActiveAnon: 1.79192 MB, InactiveAnon: 2.05259 MB
+1795333703.378945 monitor-vm worker[1548314]:   ActiveFile: 0.827208 MB, InactiveFile: 4.48498 MB
+1795333703.378945 monitor-vm worker[1548314]:   Dirty: 0.003048 MB, Writeback: 0 MB
+1795333703.378945 monitor-vm worker[1548314]:   AnonPages: 3.72748 MB, Mapped: 0.90108 MB
+1795333703.378945 monitor-vm worker[1548314]:   KReclaimable: 0.562372 MB, SReclaimable: 0.562372 MB, SUnreclaim: 0.215288 MB
+1795333703.378945 monitor-vm worker[1548314]: --- Network Info ---
+1795333703.378945 monitor-vm worker[1548314]: [mbs2211]
+1795333703.378945 monitor-vm worker[1548314]:   Recv: 1.28118e+07 B/s (109689 pkt/s)
+1795333703.378945 monitor-vm worker[1548314]:   Send: 1.46306e+08 B/s (109686 pkt/s)
+1795333703.378945 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333703.378945 monitor-vm worker[1548314]: [enp0s1]
+1795333703.378945 monitor-vm worker[1548314]:   Recv: 518 B/s (2 pkt/s)
+1795333703.378945 monitor-vm worker[1548314]:   Send: 452 B/s (1 pkt/s)
+1795333703.378945 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333703.378945 monitor-vm worker[1548314]: --- Disk Info ---
+1795333703.378945 monitor-vm worker[1548314]: [vda]
+1795333703.378945 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333703.378945 monitor-vm worker[1548314]:   Write: 224.507 KB/s, IOPS: 19.6345, Latency: 0.333333 ms
+1795333703.378945 monitor-vm worker[1548314]:   Util: 0.555318%, IO_InProgress: 0
+1795333703.378945 monitor-vm worker[1548314]:   Reads: 3442670, Writes: 3370762, SectorsRead: 41105132, SectorsWritten: 81138922
+1795333703.378945 monitor-vm worker[1548314]: [vda1]
+1795333703.380188 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333703.380188 monitor-vm worker[1548314]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333703.380188 monitor-vm worker[1548314]:   Util: 0%, IO_InProgress: 0
+1795333703.380188 monitor-vm worker[1548314]:   Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+1795333703.380188 monitor-vm worker[1548314]: [vda2]
+1795333703.380188 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333703.380188 monitor-vm worker[1548314]:   Write: 224.507 KB/s, IOPS: 19.6345, Latency: 0.333333 ms
+1795333703.380188 monitor-vm worker[1548314]:   Util: 0.565234%, IO_InProgress: 0
+1795333703.380188 monitor-vm worker[1548314]:   Reads: 3442380, Writes: 3370760, SectorsRead: 41063010, SectorsWritten: 81138920
+1795333703.380188 monitor-vm worker[1548314]: --- SoftIRQ Info ---
+1795333703.380188 monitor-vm worker[1548314]: [cpu0] HI: 0, TIMER: 65, NET_TX: 0, NET_RX: 108320, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 19, HRTIMER: 0, RCU: 72
+1795333703.380188 monitor-vm worker[1548314]: [cpu1] HI: 0, TIMER: 25, NET_TX: 0, NET_RX: 108535, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 849, HRTIMER: 0, RCU: 70
+1795333703.380188 monitor-vm worker[1548314]: [cpu2] HI: 0, TIMER: 3, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 193, HRTIMER: 0, RCU: 26
+1795333703.380188 monitor-vm worker[1548314]: [cpu3] HI: 0, TIMER: 5, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 15, HRTIMER: 0, RCU: 19
+1795333703.380188 monitor-vm worker[1548314]: [cpu4] HI: 0, TIMER: 4, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 12, HRTIMER: 0, RCU: 31
+1795333703.380188 monitor-vm worker[1548314]: [cpu5] HI: 0, TIMER: 3, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 12, HRTIMER: 0, RCU: 28
+1795333703.380188 monitor-vm worker[1548314]: ========================================================
+1795333703.380652 monitor-vm manager[1548300]: Received monitor data from: monitor-vm
+1795333703.455951 monitor-vm manager[1548300]: BENCH_DB_US,76815.7
+1795333703.455951 monitor-vm manager[1548300]: ================== Received Data ==================
+1795333703.455951 monitor-vm manager[1548300]: Server: monitor-vm_192.0.2.10, Score: 72.7338
+1795333703.455951 monitor-vm manager[1548300]: --- CPU ---
+1795333703.455951 monitor-vm manager[1548300]:   Usage: 29.2628%, User: 8.63735%, System: 13.9772%
+1795333703.455951 monitor-vm manager[1548300]:   Nice: 0%, Idle: 70.6564%, IOWait: 0.0808032%
+1795333703.455951 monitor-vm manager[1548300]:   IRQ: 0%, SoftIRQ: 6.64821%
+1795333703.455951 monitor-vm manager[1548300]:   Load: 1.92/1.25/0.7
+1795333703.455951 monitor-vm manager[1548300]: --- Memory ---
+1795333703.455951 monitor-vm manager[1548300]:   Used: 36.6107%, Total: 12.2057 MB
+1795333703.455951 monitor-vm manager[1548300]:   Free: 2.07865 MB, Avail: 7.73711 MB
+1795333703.455951 monitor-vm manager[1548300]: --- Network ---
+1795333703.455951 monitor-vm manager[1548300]:   In: 1.28118e+07 B/s, Out: 1.46306e+08 B/s
+1795333703.455951 monitor-vm manager[1548300]:   [mbs2211] Recv: 1.28118e+07 B/s, Send: 1.46306e+08 B/s, Drops: 0/0
+1795333703.455951 monitor-vm manager[1548300]:   [enp0s1] Recv: 518 B/s, Send: 452 B/s, Drops: 0/0
+1795333703.455951 monitor-vm manager[1548300]: --- Disk ---
+1795333703.455951 monitor-vm manager[1548300]:   [vda] Read: 0 KB/s, Write: 224.507 KB/s, Util: 0.555318%
+1795333703.455951 monitor-vm manager[1548300]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+1795333703.455951 monitor-vm manager[1548300]:   [vda2] Read: 0 KB/s, Write: 224.507 KB/s, Util: 0.565234%
+1795333703.455951 monitor-vm manager[1548300]: --- SoftIRQ ---
+1795333703.455951 monitor-vm manager[1548300]:   CPU cores with softirq data: 6
+1795333703.455951 monitor-vm manager[1548300]: --- Change Rates ---
+1795333703.455951 monitor-vm manager[1548300]:   CPU: 2.24244%, Mem: 0.0592916%, Load: 0.52356%
+1795333703.455951 monitor-vm manager[1548300]:   NetIn: 0%, NetOut: 0%
+1795333703.455951 monitor-vm manager[1548300]: --- Database ---
+1795333703.455951 monitor-vm manager[1548300]:   Data saved to MySQL (monitor_db)
+1795333703.455951 monitor-vm manager[1548300]: ====================================================
+1795333703.456833 monitor-vm worker[1548314]: BENCH,197.006,6.292,810,77389.8,1
+1795333703.456833 monitor-vm worker[1548314]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+1795333713.470088 monitor-vm worker[1548314]: ================== Collected Metrics ==================
+1795333713.470088 monitor-vm worker[1548314]: [Host] Hostname: monitor-vm, IP: 192.0.2.10
+1795333713.470088 monitor-vm worker[1548314]: --- CPU Statistics ---
+1795333713.470088 monitor-vm worker[1548314]: [cpu] Total: 29.2492%, User: 8.39448%, System: 14.0876%, Nice: 0%, Idle: 70.6374%, IOWait: 0.113416%, IRQ: 0%, SoftIRQ: 6.76714%
+1795333713.470088 monitor-vm worker[1548314]: [cpu0] Total: 99.79%, User: 29.703%, System: 45.4145%, Nice: 0%, Idle: 0.210021%, IOWait: 0%, IRQ: 0%, SoftIRQ: 24.6725%
+1795333713.470088 monitor-vm worker[1548314]: [cpu1] Total: 70.4278%, User: 14.9049%, System: 38.8864%, Nice: 0%, Idle: 29.5722%, IOWait: 0%, IRQ: 0%, SoftIRQ: 16.6365%
+1795333713.470088 monitor-vm worker[1548314]: [cpu2] Total: 2.93007%, User: 2.21542%, System: 0.704441%, Nice: 0%, Idle: 96.9985%, IOWait: 0.071465%, IRQ: 0%, SoftIRQ: 0.0102093%
+1795333713.470088 monitor-vm worker[1548314]: [cpu3] Total: 1.2775%, User: 0.83139%, System: 0.446112%, Nice: 0%, Idle: 98.5704%, IOWait: 0.152084%, IRQ: 0%, SoftIRQ: 0%
+1795333713.470088 monitor-vm worker[1548314]: [cpu4] Total: 2.1361%, User: 1.6275%, System: 0.508595%, Nice: 0%, Idle: 97.6401%, IOWait: 0.223782%, IRQ: 0%, SoftIRQ: 0%
+1795333713.470088 monitor-vm worker[1548314]: [cpu5] Total: 1.99615%, User: 1.40845%, System: 0.587699%, Nice: 0%, Idle: 97.7809%, IOWait: 0.22292%, IRQ: 0%, SoftIRQ: 0%
+1795333713.470088 monitor-vm worker[1548314]: --- CPU Load ---
+1795333713.470088 monitor-vm worker[1548314]: [Load] 1min: 1.93, 5min: 1.28, 15min: 0.71
+1795333713.470088 monitor-vm worker[1548314]: --- Memory Info ---
+1795333713.470088 monitor-vm worker[1548314]: [Memory] Used: 36.6363%
+1795333713.470088 monitor-vm worker[1548314]:   Total: 12.2057 MB, Free: 2.07549 MB, Avail: 7.73398 MB
+1795333713.470088 monitor-vm worker[1548314]:   Buffers: 0.686896 MB, Cached: 4.76508 MB, SwapCached: 0.00028 MB
+1795333713.470088 monitor-vm worker[1548314]:   Active: 2.62106 MB, Inactive: 6.53759 MB
+1795333713.470088 monitor-vm worker[1548314]:   ActiveAnon: 1.79386 MB, InactiveAnon: 2.05259 MB
+1795333713.470088 monitor-vm worker[1548314]:   ActiveFile: 0.827208 MB, InactiveFile: 4.485 MB
+1795333713.470088 monitor-vm worker[1548314]:   Dirty: 0.00112 MB, Writeback: 0 MB
+1795333713.470088 monitor-vm worker[1548314]:   AnonPages: 3.72936 MB, Mapped: 0.901116 MB
+1795333713.470088 monitor-vm worker[1548314]:   KReclaimable: 0.562372 MB, SReclaimable: 0.562372 MB, SUnreclaim: 0.215288 MB
+1795333713.470088 monitor-vm worker[1548314]: --- Network Info ---
+1795333713.470088 monitor-vm worker[1548314]: [mbs2211]
+1795333713.470088 monitor-vm worker[1548314]:   Recv: 1.28193e+07 B/s (109748 pkt/s)
+1795333713.470088 monitor-vm worker[1548314]:   Send: 1.46401e+08 B/s (109745 pkt/s)
+1795333713.470088 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333713.470088 monitor-vm worker[1548314]: [enp0s1]
+1795333713.470088 monitor-vm worker[1548314]:   Recv: 1702 B/s (12 pkt/s)
+1795333713.470088 monitor-vm worker[1548314]:   Send: 1831 B/s (12 pkt/s)
+1795333713.470088 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333713.470088 monitor-vm worker[1548314]: --- Disk Info ---
+1795333713.470088 monitor-vm worker[1548314]: [vda]
+1795333713.470088 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333713.470088 monitor-vm worker[1548314]:   Write: 542.24 KB/s, IOPS: 62.8253, Latency: 0.378549 ms
+1795333713.470088 monitor-vm worker[1548314]:   Util: 0.822477%, IO_InProgress: 0
+1795333713.470088 monitor-vm worker[1548314]:   Reads: 3442670, Writes: 3371396, SectorsRead: 41105132, SectorsWritten: 81149866
+1795333713.470088 monitor-vm worker[1548314]: [vda1]
+1795333713.471297 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333713.471297 monitor-vm worker[1548314]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333713.471297 monitor-vm worker[1548314]:   Util: 0%, IO_InProgress: 0
+1795333713.471297 monitor-vm worker[1548314]:   Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+1795333713.471297 monitor-vm worker[1548314]: [vda2]
+1795333713.471297 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333713.471297 monitor-vm worker[1548314]:   Write: 542.24 KB/s, IOPS: 62.8253, Latency: 0.378549 ms
+1795333713.471297 monitor-vm worker[1548314]:   Util: 0.852205%, IO_InProgress: 0
+1795333713.471297 monitor-vm worker[1548314]:   Reads: 3442380, Writes: 3371394, SectorsRead: 41063010, SectorsWritten: 81149864
+1795333713.471297 monitor-vm worker[1548314]: --- SoftIRQ Info ---
+1795333713.471297 monitor-vm worker[1548314]: [cpu0] HI: 0, TIMER: 66, NET_TX: 0, NET_RX: 108697, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 18, HRTIMER: 0, RCU: 75
+1795333713.471297 monitor-vm worker[1548314]: [cpu1] HI: 0, TIMER: 22, NET_TX: 0, NET_RX: 108911, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 844, HRTIMER: 0, RCU: 72
+1795333713.471297 monitor-vm worker[1548314]: [cpu2] HI: 0, TIMER: 7, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 210, HRTIMER: 0, RCU: 28
+1795333713.471297 monitor-vm worker[1548314]: [cpu3] HI: 0, TIMER: 4, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 18, HRTIMER: 0, RCU: 28
+1795333713.471297 monitor-vm worker[1548314]: [cpu4] HI: 0, TIMER: 4, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 13, HRTIMER: 0, RCU: 24
+1795333713.471297 monitor-vm worker[1548314]: [cpu5] HI: 0, TIMER: 3, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 6, HRTIMER: 0, RCU: 24
+1795333713.471297 monitor-vm worker[1548314]: ========================================================
+1795333713.471546 monitor-vm manager[1548300]: Received monitor data from: monitor-vm
+1795333713.538063 monitor-vm manager[1548300]: BENCH_DB_US,67126.8
+1795333713.538063 monitor-vm manager[1548300]: ================== Received Data ==================
+1795333713.538063 monitor-vm manager[1548300]: Server: monitor-vm_192.0.2.10, Score: 72.671
+1795333713.538063 monitor-vm manager[1548300]: --- CPU ---
+1795333713.538063 monitor-vm manager[1548300]:   Usage: 29.2492%, User: 8.39448%, System: 14.0876%
+1795333713.538063 monitor-vm manager[1548300]:   Nice: 0%, Idle: 70.6374%, IOWait: 0.113416%
+1795333713.538063 monitor-vm manager[1548300]:   IRQ: 0%, SoftIRQ: 6.76714%
+1795333713.538063 monitor-vm manager[1548300]:   Load: 1.93/1.28/0.71
+1795333713.538063 monitor-vm manager[1548300]: --- Memory ---
+1795333713.538063 monitor-vm manager[1548300]:   Used: 36.6363%, Total: 12.2057 MB
+1795333713.538063 monitor-vm manager[1548300]:   Free: 2.07549 MB, Avail: 7.73398 MB
+1795333713.538063 monitor-vm manager[1548300]: --- Network ---
+1795333713.538063 monitor-vm manager[1548300]:   In: 1.28193e+07 B/s, Out: 1.46401e+08 B/s
+1795333713.538063 monitor-vm manager[1548300]:   [mbs2211] Recv: 1.28193e+07 B/s, Send: 1.46401e+08 B/s, Drops: 0/0
+1795333713.538063 monitor-vm manager[1548300]:   [enp0s1] Recv: 1702 B/s, Send: 1831 B/s, Drops: 0/0
+1795333713.538063 monitor-vm manager[1548300]: --- Disk ---
+1795333713.538063 monitor-vm manager[1548300]:   [vda] Read: 0 KB/s, Write: 542.24 KB/s, Util: 0.822477%
+1795333713.538063 monitor-vm manager[1548300]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+1795333713.538063 monitor-vm manager[1548300]:   [vda2] Read: 0 KB/s, Write: 542.24 KB/s, Util: 0.852205%
+1795333713.538063 monitor-vm manager[1548300]: --- SoftIRQ ---
+1795333713.538063 monitor-vm manager[1548300]:   CPU cores with softirq data: 6
+1795333713.538063 monitor-vm manager[1548300]: --- Change Rates ---
+1795333713.538063 monitor-vm manager[1548300]:   CPU: -0.0464016%, Mem: 0.0700824%, Load: 0.520833%
+1795333713.538063 monitor-vm manager[1548300]:   NetIn: 0.0587976%, NetOut: 0.0651896%
+1795333713.538063 monitor-vm manager[1548300]: --- Database ---
+1795333713.538063 monitor-vm manager[1548300]:   Data saved to MySQL (monitor_db)
+1795333713.538063 monitor-vm manager[1548300]: ====================================================
+1795333713.538715 monitor-vm worker[1548314]: BENCH,235.507,6.5,820,68130,1
+1795333713.538715 monitor-vm worker[1548314]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+1795333723.543926 monitor-vm worker[1548314]: ================== Collected Metrics ==================
+1795333723.543926 monitor-vm worker[1548314]: [Host] Hostname: monitor-vm, IP: 192.0.2.10
+1795333723.543926 monitor-vm worker[1548314]: --- CPU Statistics ---
+1795333723.543926 monitor-vm worker[1548314]: [cpu] Total: 30.0428%, User: 8.78468%, System: 14.4952%, Nice: 0%, Idle: 69.8759%, IOWait: 0.0813557%, IRQ: 0%, SoftIRQ: 6.76291%
+1795333723.543926 monitor-vm worker[1548314]: [cpu0] Total: 99.65%, User: 29.797%, System: 45.9254%, Nice: 0%, Idle: 0.349965%, IOWait: 0%, IRQ: 0%, SoftIRQ: 23.9276%
+1795333723.543926 monitor-vm worker[1548314]: [cpu1] Total: 70.492%, User: 14.4188%, System: 38.8819%, Nice: 0%, Idle: 29.508%, IOWait: 0%, IRQ: 0%, SoftIRQ: 17.1912%
+1795333723.543926 monitor-vm worker[1548314]: [cpu2] Total: 2.6343%, User: 1.86983%, System: 0.764463%, Nice: 0%, Idle: 97.1901%, IOWait: 0.17562%, IRQ: 0%, SoftIRQ: 0%
+1795333723.543926 monitor-vm worker[1548314]: [cpu3] Total: 4.39269%, User: 3.20768%, System: 1.185%, Nice: 0%, Idle: 95.4949%, IOWait: 0.112371%, IRQ: 0%, SoftIRQ: 0%
+1795333723.543926 monitor-vm worker[1548314]: [cpu4] Total: 2.14014%, User: 1.39932%, System: 0.730528%, Nice: 0%, Idle: 97.8084%, IOWait: 0.0514456%, IRQ: 0%, SoftIRQ: 0.0102891%
+1795333723.543926 monitor-vm worker[1548314]: [cpu5] Total: 2.9956%, User: 1.99366%, System: 1.00194%, Nice: 0%, Idle: 96.8613%, IOWait: 0.143135%, IRQ: 0%, SoftIRQ: 0%
+1795333723.543926 monitor-vm worker[1548314]: --- CPU Load ---
+1795333723.543926 monitor-vm worker[1548314]: [Load] 1min: 1.94, 5min: 1.3, 15min: 0.73
+1795333723.543926 monitor-vm worker[1548314]: --- Memory Info ---
+1795333723.543926 monitor-vm worker[1548314]: [Memory] Used: 36.613%
+1795333723.543926 monitor-vm worker[1548314]:   Total: 12.2057 MB, Free: 2.07832 MB, Avail: 7.73683 MB
+1795333723.543926 monitor-vm worker[1548314]:   Buffers: 0.686896 MB, Cached: 4.7651 MB, SwapCached: 0.00028 MB
+1795333723.543926 monitor-vm worker[1548314]:   Active: 2.61892 MB, Inactive: 6.53762 MB
+1795333723.543926 monitor-vm worker[1548314]:   ActiveAnon: 1.79172 MB, InactiveAnon: 2.05259 MB
+1795333723.543926 monitor-vm worker[1548314]:   ActiveFile: 0.827208 MB, InactiveFile: 4.48503 MB
+1795333723.543926 monitor-vm worker[1548314]:   Dirty: 0.00214 MB, Writeback: 0 MB
+1795333723.543926 monitor-vm worker[1548314]:   AnonPages: 3.7272 MB, Mapped: 0.90116 MB
+1795333723.543926 monitor-vm worker[1548314]:   KReclaimable: 0.562372 MB, SReclaimable: 0.562372 MB, SUnreclaim: 0.21532 MB
+1795333723.543926 monitor-vm worker[1548314]: --- Network Info ---
+1795333723.543926 monitor-vm worker[1548314]: [mbs2211]
+1795333723.543926 monitor-vm worker[1548314]:   Recv: 1.25953e+07 B/s (107834 pkt/s)
+1795333723.543926 monitor-vm worker[1548314]:   Send: 1.43836e+08 B/s (107830 pkt/s)
+1795333723.543926 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333723.543926 monitor-vm worker[1548314]: [enp0s1]
+1795333723.543926 monitor-vm worker[1548314]:   Recv: 10132 B/s (6 pkt/s)
+1795333723.543926 monitor-vm worker[1548314]:   Send: 894 B/s (5 pkt/s)
+1795333723.543926 monitor-vm worker[1548314]:   Errors(in/out): 0/0, Drops(in/out): 0/0
+1795333723.543926 monitor-vm worker[1548314]: --- Disk Info ---
+1795333723.543926 monitor-vm worker[1548314]: [vda]
+1795333723.543926 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333723.543926 monitor-vm worker[1548314]:   Write: 199.731 KB/s, IOPS: 18.9606, Latency: 0.356021 ms
+1795333723.543926 monitor-vm worker[1548314]:   Util: 0.59562%, IO_InProgress: 0
+1795333723.543926 monitor-vm worker[1548314]:   Reads: 3442670, Writes: 3371587, SectorsRead: 41105132, SectorsWritten: 81153890
+1795333723.543926 monitor-vm worker[1548314]: [vda1]
+1795333723.545143 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333723.545143 monitor-vm worker[1548314]:   Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333723.545143 monitor-vm worker[1548314]:   Util: 0%, IO_InProgress: 0
+1795333723.545143 monitor-vm worker[1548314]:   Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+1795333723.545143 monitor-vm worker[1548314]: [vda2]
+1795333723.545143 monitor-vm worker[1548314]:   Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+1795333723.545143 monitor-vm worker[1548314]:   Write: 199.731 KB/s, IOPS: 18.9606, Latency: 0.356021 ms
+1795333723.545143 monitor-vm worker[1548314]:   Util: 0.605547%, IO_InProgress: 0
+1795333723.545143 monitor-vm worker[1548314]:   Reads: 3442380, Writes: 3371585, SectorsRead: 41063010, SectorsWritten: 81153888
+1795333723.545143 monitor-vm worker[1548314]: --- SoftIRQ Info ---
+1795333723.545143 monitor-vm worker[1548314]: [cpu0] HI: 0, TIMER: 81, NET_TX: 0, NET_RX: 106545, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 29, HRTIMER: 0, RCU: 113
+1795333723.545143 monitor-vm worker[1548314]: [cpu1] HI: 0, TIMER: 25, NET_TX: 0, NET_RX: 106754, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 834, HRTIMER: 0, RCU: 110
+1795333723.545143 monitor-vm worker[1548314]: [cpu2] HI: 0, TIMER: 6, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 259, HRTIMER: 0, RCU: 55
+1795333723.545143 monitor-vm worker[1548314]: [cpu3] HI: 0, TIMER: 6, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 34, HRTIMER: 0, RCU: 42
+1795333723.545143 monitor-vm worker[1548314]: [cpu4] HI: 0, TIMER: 8, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 21, HRTIMER: 0, RCU: 54
+1795333723.545143 monitor-vm worker[1548314]: [cpu5] HI: 0, TIMER: 5, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 7, HRTIMER: 0, RCU: 53
+1795333723.545143 monitor-vm worker[1548314]: ========================================================
+1795333723.545380 monitor-vm manager[1548300]: Received monitor data from: monitor-vm
+1795333723.614231 monitor-vm manager[1548300]: BENCH_DB_US,69794.1
+1795333723.614231 monitor-vm manager[1548300]: ================== Received Data ==================
+1795333723.614231 monitor-vm manager[1548300]: Server: monitor-vm_192.0.2.10, Score: 72.4251
+1795333723.614231 monitor-vm manager[1548300]: --- CPU ---
+1795333723.614231 monitor-vm manager[1548300]:   Usage: 30.0428%, User: 8.78468%, System: 14.4952%
+1795333723.614231 monitor-vm manager[1548300]:   Nice: 0%, Idle: 69.8759%, IOWait: 0.0813557%
+1795333723.614231 monitor-vm manager[1548300]:   IRQ: 0%, SoftIRQ: 6.76291%
+1795333723.614231 monitor-vm manager[1548300]:   Load: 1.94/1.3/0.73
+1795333723.614231 monitor-vm manager[1548300]: --- Memory ---
+1795333723.614231 monitor-vm manager[1548300]:   Used: 36.613%, Total: 12.2057 MB
+1795333723.614231 monitor-vm manager[1548300]:   Free: 2.07832 MB, Avail: 7.73683 MB
+1795333723.614231 monitor-vm manager[1548300]: --- Network ---
+1795333723.614231 monitor-vm manager[1548300]:   In: 1.25953e+07 B/s, Out: 1.43836e+08 B/s
+1795333723.614231 monitor-vm manager[1548300]:   [mbs2211] Recv: 1.25953e+07 B/s, Send: 1.43836e+08 B/s, Drops: 0/0
+1795333723.614231 monitor-vm manager[1548300]:   [enp0s1] Recv: 10132 B/s, Send: 894 B/s, Drops: 0/0
+1795333723.614231 monitor-vm manager[1548300]: --- Disk ---
+1795333723.614231 monitor-vm manager[1548300]:   [vda] Read: 0 KB/s, Write: 199.731 KB/s, Util: 0.59562%
+1795333723.614231 monitor-vm manager[1548300]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+1795333723.614231 monitor-vm manager[1548300]:   [vda2] Read: 0 KB/s, Write: 199.731 KB/s, Util: 0.605547%
+1795333723.614231 monitor-vm manager[1548300]: --- SoftIRQ ---
+1795333723.614231 monitor-vm manager[1548300]:   CPU cores with softirq data: 6
+1795333723.614231 monitor-vm manager[1548300]: --- Change Rates ---
+1795333723.614231 monitor-vm manager[1548300]:   CPU: 2.71301%, Mem: -0.0636818%, Load: 0.51814%
+1795333723.614231 monitor-vm manager[1548300]:   NetIn: -1.74716%, NetOut: -1.75195%
+1795333723.614231 monitor-vm manager[1548300]: --- Database ---
+1795333723.614231 monitor-vm manager[1548300]:   Data saved to MySQL (monitor_db)
+1795333723.614231 monitor-vm manager[1548300]: ====================================================
+1795333723.615187 monitor-vm worker[1548314]: BENCH,220.882,6.458,820,70608.5,1
+1795333723.615187 monitor-vm worker[1548314]: >>> Pushed monitor data to 127.0.0.1:50051 successfully <<<

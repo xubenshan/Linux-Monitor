@@ -1,0 +1,809 @@
+Nov 21 21:11:49 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:11:49 monitor-vm manager[1013490]: BENCH_DB_US,76876.9
+Nov 21 21:11:49 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:11:49 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 83.5222
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Usage: 0%, User: 0%, System: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Nice: 0%, Idle: 0%, IOWait: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Load: 0.58/0.47/0.35
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Used: 35.5927%, Total: 12.2057 MB
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Free: 1.19125 MB, Avail: 7.86137 MB
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   In: 0 B/s, Out: 0 B/s
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   CPU: -100%, Mem: 0.275601%, Load: -7.93651%
+Nov 21 21:11:49 monitor-vm manager[1013490]:   NetIn: -100%, NetOut: -100%
+Nov 21 21:11:49 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:11:49 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:11:49 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:11:59 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:11:59 monitor-vm manager[1013490]: BENCH_DB_US,72014.2
+Nov 21 21:11:59 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:11:59 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.029
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Usage: 3.20248%, User: 2.07402%, System: 1.08187%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Nice: 0%, Idle: 96.5836%, IOWait: 0.213959%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0465879%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Load: 0.57/0.47/0.36
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Used: 35.6502%, Total: 12.2057 MB
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Free: 1.16787 MB, Avail: 7.85434 MB
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   In: 0 B/s, Out: 0 B/s
+Nov 21 21:11:59 monitor-vm manager[1013490]:   [enp0s1] Recv: 0 B/s, Send: 0 B/s, Drops: 0/0
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   [vda] Read: 1548.61 KB/s, Write: 330.487 KB/s, Util: 1.30768%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   [vda2] Read: 1548.61 KB/s, Write: 330.487 KB/s, Util: 1.36712%
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   CPU: 0%, Mem: 0.161686%, Load: -1.72414%
+Nov 21 21:11:59 monitor-vm manager[1013490]:   NetIn: 0%, NetOut: 0%
+Nov 21 21:11:59 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:11:59 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:11:59 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:12:09 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:12:10 monitor-vm manager[1013490]: BENCH_DB_US,171997
+Nov 21 21:12:10 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:12:10 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 86.9184
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Usage: 2.66311%, User: 1.73128%, System: 0.876816%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.2217%, IOWait: 0.11519%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0550159%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Load: 0.8/0.52/0.37
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Used: 35.6426%, Total: 12.2057 MB
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Free: 1.16823 MB, Avail: 7.85527 MB
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   In: 677 B/s, Out: 471 B/s
+Nov 21 21:12:10 monitor-vm manager[1013490]:   [enp0s1] Recv: 677 B/s, Send: 471 B/s, Drops: 0/0
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   [vda] Read: 1.58487 KB/s, Write: 290.03 KB/s, Util: 0.802338%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   [vda2] Read: 1.58487 KB/s, Write: 290.03 KB/s, Util: 0.822149%
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   CPU: -16.8423%, Mem: -0.0213365%, Load: 40.3509%
+Nov 21 21:12:10 monitor-vm manager[1013490]:   NetIn: 0%, NetOut: 0%
+Nov 21 21:12:10 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:12:10 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:12:10 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:12:20 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:12:20 monitor-vm manager[1013490]: BENCH_DB_US,89483.9
+Nov 21 21:12:20 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:12:20 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 86.8988
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Usage: 2.4215%, User: 1.55619%, System: 0.78241%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.3281%, IOWait: 0.25044%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0829044%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Load: 0.75/0.52/0.38
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Used: 35.6319%, Total: 12.2057 MB
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Free: 1.16904 MB, Avail: 7.85658 MB
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   In: 818 B/s, Out: 492 B/s
+Nov 21 21:12:20 monitor-vm manager[1013490]:   [enp0s1] Recv: 818 B/s, Send: 492 B/s, Drops: 0/0
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 401.522 KB/s, Util: 1.94695%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 401.522 KB/s, Util: 2.09371%
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   CPU: -9.0726%, Mem: -0.0301493%, Load: -6.25%
+Nov 21 21:12:20 monitor-vm manager[1013490]:   NetIn: 20.8272%, NetOut: 4.4586%
+Nov 21 21:12:20 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:12:20 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:12:20 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:12:30 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:12:30 monitor-vm manager[1013490]: BENCH_DB_US,110154
+Nov 21 21:12:30 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:12:30 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 74.2815
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Usage: 36.6502%, User: 36.0048%, System: 0.611234%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Nice: 0%, Idle: 63.1671%, IOWait: 0.182687%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0341472%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Load: 1.2/0.62/0.41
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Used: 35.6311%, Total: 12.2057 MB
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Free: 1.16856 MB, Avail: 7.85667 MB
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   In: 1063 B/s, Out: 1900 B/s
+Nov 21 21:12:30 monitor-vm manager[1013490]:   [enp0s1] Recv: 1063 B/s, Send: 1900 B/s, Drops: 0/0
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   [vda] Read: 12.6452 KB/s, Write: 213.387 KB/s, Util: 1.34355%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   [vda2] Read: 12.6452 KB/s, Write: 213.387 KB/s, Util: 1.34355%
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   CPU: 1413.53%, Mem: -0.00202341%, Load: 60%
+Nov 21 21:12:30 monitor-vm manager[1013490]:   NetIn: 29.9511%, NetOut: 286.179%
+Nov 21 21:12:30 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:12:30 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:12:30 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:12:40 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:12:40 monitor-vm manager[1013490]: BENCH_DB_US,72739.3
+Nov 21 21:12:40 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:12:40 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 50.9755
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Usage: 99.9933%, User: 99.6425%, System: 0.34916%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Nice: 0%, Idle: 0.00167062%, IOWait: 0.00501186%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.00167062%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Load: 1.94/0.8/0.47
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Used: 35.6373%, Total: 12.2057 MB
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Free: 1.16741 MB, Avail: 7.85592 MB
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   In: 746 B/s, Out: 516 B/s
+Nov 21 21:12:40 monitor-vm manager[1013490]:   [enp0s1] Recv: 746 B/s, Send: 516 B/s, Drops: 0/0
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 216.72 KB/s, Util: 0.682195%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 216.72 KB/s, Util: 0.682195%
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   CPU: 172.832%, Mem: 0.0172903%, Load: 61.6667%
+Nov 21 21:12:40 monitor-vm manager[1013490]:   NetIn: -29.8213%, NetOut: -72.8421%
+Nov 21 21:12:40 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:12:40 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:12:40 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:12:50 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:12:50 monitor-vm manager[1013490]: BENCH_DB_US,154335
+Nov 21 21:12:50 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:12:50 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 49.9462
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Usage: 99.9982%, User: 99.6347%, System: 0.347777%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Nice: 0%, Idle: 0.00175645%, IOWait: 0%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0158081%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Load: 2.56/0.97/0.53
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Used: 35.5818%, Total: 12.2057 MB
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Free: 1.17372 MB, Avail: 7.8627 MB
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   In: 824 B/s, Out: 491 B/s
+Nov 21 21:12:50 monitor-vm manager[1013490]:   [enp0s1] Recv: 824 B/s, Send: 491 B/s, Drops: 0/0
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 265.173 KB/s, Util: 0.744311%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 265.173 KB/s, Util: 0.754235%
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   CPU: 0.00492892%, Mem: -0.155779%, Load: 31.9588%
+Nov 21 21:12:50 monitor-vm manager[1013490]:   NetIn: 10.4558%, NetOut: -4.84496%
+Nov 21 21:12:50 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:12:50 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:12:50 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:00 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:00 monitor-vm manager[1013490]: BENCH_DB_US,76101.8
+Nov 21 21:13:00 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:00 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 49.0026
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Usage: 99.9924%, User: 99.6198%, System: 0.357328%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Nice: 0%, Idle: 0.00763522%, IOWait: 0%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0152704%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Load: 3.09/1.13/0.59
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Used: 35.6302%, Total: 12.2057 MB
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Free: 1.16728 MB, Avail: 7.85678 MB
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   In: 704 B/s, Out: 494 B/s
+Nov 21 21:13:00 monitor-vm manager[1013490]:   [enp0s1] Recv: 704 B/s, Send: 494 B/s, Drops: 0/0
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 418.549 KB/s, Util: 1.05326%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 418.549 KB/s, Util: 1.07295%
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   CPU: -0.00588237%, Mem: 0.136124%, Load: 20.7031%
+Nov 21 21:13:00 monitor-vm manager[1013490]:   NetIn: -14.5631%, NetOut: 0.610998%
+Nov 21 21:13:00 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:00 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:00 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:10 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:10 monitor-vm manager[1013490]: BENCH_DB_US,87259.9
+Nov 21 21:13:10 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:10 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 48.3302
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Usage: 99.97%, User: 99.4844%, System: 0.477184%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Nice: 0%, Idle: 0.0266956%, IOWait: 0.00333695%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.00834237%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Load: 3.54/1.3/0.65
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Used: 35.6268%, Total: 12.2057 MB
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Free: 1.16718 MB, Avail: 7.8572 MB
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   In: 830 B/s, Out: 504 B/s
+Nov 21 21:13:10 monitor-vm manager[1013490]:   [enp0s1] Recv: 830 B/s, Send: 504 B/s, Drops: 0/0
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 206.346 KB/s, Util: 0.605149%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 206.346 KB/s, Util: 0.615069%
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   CPU: -0.022394%, Mem: -0.00956077%, Load: 14.5631%
+Nov 21 21:13:10 monitor-vm manager[1013490]:   NetIn: 17.8977%, NetOut: 2.02429%
+Nov 21 21:13:10 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:10 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:10 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:20 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:20 monitor-vm manager[1013490]: BENCH_DB_US,71423.1
+Nov 21 21:13:20 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:20 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 73.7834
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Usage: 21.8832%, User: 20.6112%, System: 1.2636%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Nice: 0%, Idle: 78.0627%, IOWait: 0.0540577%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.00844652%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Load: 3.07/1.27/0.64
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Used: 44.4559%, Total: 12.2057 MB
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Free: 0.171192 MB, Avail: 6.77955 MB
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   In: 535 B/s, Out: 471 B/s
+Nov 21 21:13:20 monitor-vm manager[1013490]:   [enp0s1] Recv: 535 B/s, Send: 471 B/s, Drops: 0/0
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   [vda] Read: 0.792531 KB/s, Write: 261.931 KB/s, Util: 0.673651%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   [vda2] Read: 0.792531 KB/s, Write: 261.931 KB/s, Util: 0.693464%
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   CPU: -78.1102%, Mem: 24.7821%, Load: -13.2768%
+Nov 21 21:13:20 monitor-vm manager[1013490]:   NetIn: -35.5422%, NetOut: -6.54762%
+Nov 21 21:13:20 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:20 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:20 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:30 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:30 monitor-vm manager[1013490]: BENCH_DB_US,68556.3
+Nov 21 21:13:30 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:30 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 75.1818
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Usage: 19.103%, User: 18.3451%, System: 0.754513%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Nice: 0%, Idle: 80.7836%, IOWait: 0.113346%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.00338347%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Load: 2.83/1.28/0.65
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Used: 44.3413%, Total: 12.2057 MB
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Free: 0.184688 MB, Avail: 6.79353 MB
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   In: 672 B/s, Out: 466 B/s
+Nov 21 21:13:30 monitor-vm manager[1013490]:   [enp0s1] Recv: 672 B/s, Send: 466 B/s, Drops: 0/0
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 382.887 KB/s, Util: 0.743951%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 382.887 KB/s, Util: 0.75387%
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   CPU: -12.7047%, Mem: -0.257709%, Load: -7.81759%
+Nov 21 21:13:30 monitor-vm manager[1013490]:   NetIn: 25.6075%, NetOut: -1.06157%
+Nov 21 21:13:30 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:30 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:30 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:40 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:40 monitor-vm manager[1013490]: BENCH_DB_US,72483.9
+Nov 21 21:13:40 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:40 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 75.8161
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Usage: 18.6957%, User: 18.0852%, System: 0.598681%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Nice: 0%, Idle: 81.2082%, IOWait: 0.0961263%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.011805%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Load: 2.55/1.27/0.66
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Used: 44.2976%, Total: 12.2057 MB
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Free: 0.189624 MB, Avail: 6.79887 MB
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   In: 824 B/s, Out: 499 B/s
+Nov 21 21:13:40 monitor-vm manager[1013490]:   [enp0s1] Recv: 824 B/s, Send: 499 B/s, Drops: 0/0
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 210.61 KB/s, Util: 0.654438%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 210.61 KB/s, Util: 0.67427%
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   CPU: -2.13225%, Mem: -0.0986681%, Load: -9.89399%
+Nov 21 21:13:40 monitor-vm manager[1013490]:   NetIn: 22.619%, NetOut: 7.08155%
+Nov 21 21:13:40 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:40 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:40 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:13:51 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:13:51 monitor-vm manager[1013490]: BENCH_DB_US,67546.3
+Nov 21 21:13:51 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:13:51 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 76.3168
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Usage: 18.4597%, User: 17.9433%, System: 0.516366%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Nice: 0%, Idle: 81.4445%, IOWait: 0.0958724%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Load: 2.31/1.26/0.66
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Used: 44.242%, Total: 12.2057 MB
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Free: 0.196 MB, Avail: 6.80565 MB
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   In: 606 B/s, Out: 509 B/s
+Nov 21 21:13:51 monitor-vm manager[1013490]:   [enp0s1] Recv: 606 B/s, Send: 509 B/s, Drops: 0/0
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 189.984 KB/s, Util: 0.644519%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 189.984 KB/s, Util: 0.66435%
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   CPU: -1.26269%, Mem: -0.125401%, Load: -9.41177%
+Nov 21 21:13:51 monitor-vm manager[1013490]:   NetIn: -26.4563%, NetOut: 2.00401%
+Nov 21 21:13:51 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:13:51 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:13:51 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:01 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:01 monitor-vm manager[1013490]: BENCH_DB_US,84119.3
+Nov 21 21:14:01 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:01 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 82.7373
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Usage: 5.33699%, User: 4.40801%, System: 0.913752%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Nice: 0%, Idle: 94.4769%, IOWait: 0.186135%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0152292%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Load: 2.03/1.23/0.66
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Used: 35.788%, Total: 12.2057 MB
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Free: 1.19596 MB, Avail: 7.83753 MB
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   In: 678 B/s, Out: 472 B/s
+Nov 21 21:14:01 monitor-vm manager[1013490]:   [enp0s1] Recv: 678 B/s, Send: 472 B/s, Drops: 0/0
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   [vda] Read: 2710.52 KB/s, Write: 28017.7 KB/s, Util: 8.3216%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   [vda2] Read: 2710.52 KB/s, Write: 28017.7 KB/s, Util: 8.50013%
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   CPU: -71.0884%, Mem: -19.1086%, Load: -12.1212%
+Nov 21 21:14:01 monitor-vm manager[1013490]:   NetIn: 11.8812%, NetOut: -7.26916%
+Nov 21 21:14:01 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:01 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:01 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:11 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:11 monitor-vm manager[1013490]: BENCH_DB_US,74240.3
+Nov 21 21:14:11 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:11 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 84.3236
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Usage: 2.28072%, User: 1.48255%, System: 0.793071%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.5936%, IOWait: 0.125669%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.00509468%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Load: 1.72/1.19/0.65
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Used: 35.7339%, Total: 12.2057 MB
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Free: 1.20202 MB, Avail: 7.84412 MB
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   In: 823 B/s, Out: 498 B/s
+Nov 21 21:14:11 monitor-vm manager[1013490]:   [enp0s1] Recv: 823 B/s, Send: 498 B/s, Drops: 0/0
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 33127 KB/s, Util: 8.44036%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 33127 KB/s, Util: 8.60877%
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   CPU: -57.2658%, Mem: -0.151008%, Load: -15.2709%
+Nov 21 21:14:11 monitor-vm manager[1013490]:   NetIn: 21.3864%, NetOut: 5.50847%
+Nov 21 21:14:11 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:11 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:11 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:21 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:21 monitor-vm manager[1013490]: BENCH_DB_US,79031.2
+Nov 21 21:14:21 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:21 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 84.4936
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Usage: 2.27211%, User: 1.41221%, System: 0.842907%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.5885%, IOWait: 0.139352%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0169941%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Load: 1.4/1.15/0.65
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Used: 35.8149%, Total: 12.2057 MB
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Free: 1.19169 MB, Avail: 7.83425 MB
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   In: 536 B/s, Out: 471 B/s
+Nov 21 21:14:21 monitor-vm manager[1013490]:   [enp0s1] Recv: 536 B/s, Send: 471 B/s, Drops: 0/0
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 32967 KB/s, Util: 10.3433%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 32967 KB/s, Util: 10.8888%
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   CPU: -0.377398%, Mem: 0.226433%, Load: -18.6047%
+Nov 21 21:14:21 monitor-vm manager[1013490]:   NetIn: -34.8724%, NetOut: -5.42169%
+Nov 21 21:14:21 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:21 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:21 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:31 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:31 monitor-vm manager[1013490]: BENCH_DB_US,92153.4
+Nov 21 21:14:31 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:31 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 84.1009
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Usage: 6.06376%, User: 5.13756%, System: 0.871612%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Nice: 0%, Idle: 93.8032%, IOWait: 0.133044%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0545824%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Load: 1.27/1.13/0.64
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Used: 35.7245%, Total: 12.2057 MB
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Free: 1.20183 MB, Avail: 7.84528 MB
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   In: 76301 B/s, Out: 1.83805e+06 B/s
+Nov 21 21:14:31 monitor-vm manager[1013490]:   [enp0s1] Recv: 76301 B/s, Send: 1.83805e+06 B/s, Drops: 0/0
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   [vda] Read: 33.3225 KB/s, Write: 20884.5 KB/s, Util: 5.78184%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   [vda2] Read: 33.3225 KB/s, Write: 20884.5 KB/s, Util: 6.02978%
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   CPU: 166.878%, Mem: -0.252273%, Load: -9.28571%
+Nov 21 21:14:31 monitor-vm manager[1013490]:   NetIn: 14135.3%, NetOut: 390145%
+Nov 21 21:14:31 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:31 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:31 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:41 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:41 monitor-vm manager[1013490]: BENCH_DB_US,80668.1
+Nov 21 21:14:41 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:41 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 80.3805
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Usage: 18.8062%, User: 18.021%, System: 0.629555%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Nice: 0%, Idle: 81.086%, IOWait: 0.107777%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.155678%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Load: 1.23/1.12/0.65
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Used: 35.7291%, Total: 12.2057 MB
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Free: 1.20103 MB, Avail: 7.84471 MB
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   In: 258488 B/s, Out: 6.26872e+06 B/s
+Nov 21 21:14:41 monitor-vm manager[1013490]:   [enp0s1] Recv: 258488 B/s, Send: 6.26872e+06 B/s, Drops: 0/0
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 408.156 KB/s, Util: 0.88084%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 408.156 KB/s, Util: 0.920428%
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   CPU: 210.142%, Mem: 0.0129312%, Load: -3.1496%
+Nov 21 21:14:41 monitor-vm manager[1013490]:   NetIn: 238.774%, NetOut: 241.052%
+Nov 21 21:14:41 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:41 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:41 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:14:51 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:14:51 monitor-vm manager[1013490]: BENCH_DB_US,72596.6
+Nov 21 21:14:51 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:14:51 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 80.6045
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Usage: 18.4228%, User: 17.7095%, System: 0.490945%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Nice: 0%, Idle: 81.466%, IOWait: 0.111157%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.222315%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Load: 1.19/1.12/0.65
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Used: 35.7108%, Total: 12.2057 MB
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Free: 1.20302 MB, Avail: 7.84695 MB
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   In: 258098 B/s, Out: 6.27403e+06 B/s
+Nov 21 21:14:51 monitor-vm manager[1013490]:   [enp0s1] Recv: 258098 B/s, Send: 6.27403e+06 B/s, Drops: 0/0
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 195.726 KB/s, Util: 0.792413%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 195.726 KB/s, Util: 0.802318%
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   CPU: -2.0389%, Mem: -0.0512696%, Load: -3.25203%
+Nov 21 21:14:51 monitor-vm manager[1013490]:   NetIn: -0.150877%, NetOut: 0.0846265%
+Nov 21 21:14:51 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:14:51 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:14:51 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:01 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:01 monitor-vm manager[1013490]: BENCH_DB_US,70778.2
+Nov 21 21:15:01 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:01 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 80.6678
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Usage: 18.4343%, User: 17.7124%, System: 0.510786%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Nice: 0%, Idle: 81.4721%, IOWait: 0.0936441%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.211125%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Load: 1.16/1.11/0.66
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Used: 35.7274%, Total: 12.2057 MB
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Free: 1.2008 MB, Avail: 7.84492 MB
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   In: 258172 B/s, Out: 6.26627e+06 B/s
+Nov 21 21:15:01 monitor-vm manager[1013490]:   [enp0s1] Recv: 258172 B/s, Send: 6.26627e+06 B/s, Drops: 0/0
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 211.755 KB/s, Util: 0.644386%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 211.755 KB/s, Util: 0.6543%
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   CPU: 0.0622641%, Mem: 0.0464355%, Load: -2.52102%
+Nov 21 21:15:01 monitor-vm manager[1013490]:   NetIn: 0.0286713%, NetOut: -0.123605%
+Nov 21 21:15:01 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:01 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:01 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:11 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:11 monitor-vm manager[1013490]: BENCH_DB_US,74845.8
+Nov 21 21:15:11 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:11 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 85.3071
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Usage: 5.03662%, User: 4.39656%, System: 0.581873%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Nice: 0%, Idle: 94.8299%, IOWait: 0.133489%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0581873%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Load: 1.22/1.13/0.66
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Used: 35.7183%, Total: 12.2057 MB
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Free: 1.20176 MB, Avail: 7.84604 MB
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   In: 45546 B/s, Out: 1.07988e+06 B/s
+Nov 21 21:15:11 monitor-vm manager[1013490]:   [enp0s1] Recv: 45546 B/s, Send: 1.07988e+06 B/s, Drops: 0/0
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 428.219 KB/s, Util: 1.03889%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 428.219 KB/s, Util: 1.05867%
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   CPU: -72.6779%, Mem: -0.0254972%, Load: 5.17242%
+Nov 21 21:15:11 monitor-vm manager[1013490]:   NetIn: -82.3583%, NetOut: -82.7669%
+Nov 21 21:15:11 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:11 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:11 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:21 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:21 monitor-vm manager[1013490]: BENCH_DB_US,70248.1
+Nov 21 21:15:21 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:21 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 86.9183
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Usage: 1.45877%, User: 1.01584%, System: 0.376236%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Nice: 0%, Idle: 98.4198%, IOWait: 0.121421%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0666963%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Load: 1.03/1.09/0.66
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Used: 35.721%, Total: 12.2057 MB
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Free: 1.20119 MB, Avail: 7.8457 MB
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   In: 496 B/s, Out: 437 B/s
+Nov 21 21:15:21 monitor-vm manager[1013490]:   [enp0s1] Recv: 496 B/s, Send: 437 B/s, Drops: 0/0
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 221.375 KB/s, Util: 0.910845%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 221.375 KB/s, Util: 0.920745%
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   CPU: -71.0368%, Mem: 0.00770025%, Load: -15.5738%
+Nov 21 21:15:21 monitor-vm manager[1013490]:   NetIn: -98.911%, NetOut: -99.9595%
+Nov 21 21:15:21 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:21 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:21 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:31 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:32 monitor-vm manager[1013490]: BENCH_DB_US,96692.9
+Nov 21 21:15:32 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:32 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.083
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Usage: 1.89105%, User: 1.26013%, System: 0.598434%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Nice: 0%, Idle: 98.0115%, IOWait: 0.0974592%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0324864%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Load: 0.87/1.05/0.65
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Used: 35.6806%, Total: 12.2057 MB
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Free: 1.20595 MB, Avail: 7.85064 MB
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   In: 198 B/s, Out: 52 B/s
+Nov 21 21:15:32 monitor-vm manager[1013490]:   [enp0s1] Recv: 198 B/s, Send: 52 B/s, Drops: 0/0
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 195.979 KB/s, Util: 0.663161%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 195.979 KB/s, Util: 0.673058%
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   CPU: 29.6334%, Mem: -0.11321%, Load: -15.534%
+Nov 21 21:15:32 monitor-vm manager[1013490]:   NetIn: -60.0806%, NetOut: -88.1007%
+Nov 21 21:15:32 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:32 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:32 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:42 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:42 monitor-vm manager[1013490]: BENCH_DB_US,78382.2
+Nov 21 21:15:42 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:42 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.1548
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Usage: 2.39968%, User: 1.63179%, System: 0.716477%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.4975%, IOWait: 0.102844%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0514218%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Load: 0.74/1.02/0.64
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Used: 35.4575%, Total: 12.2057 MB
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Free: 1.23274 MB, Avail: 7.87786 MB
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   In: 911 B/s, Out: 557 B/s
+Nov 21 21:15:42 monitor-vm manager[1013490]:   [enp0s1] Recv: 911 B/s, Send: 557 B/s, Drops: 0/0
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   [vda] Read: 9.47006 KB/s, Write: 199.266 KB/s, Util: 0.887818%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   [vda2] Read: 9.47006 KB/s, Write: 199.266 KB/s, Util: 0.897683%
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   CPU: 26.8969%, Mem: -0.625202%, Load: -14.9425%
+Nov 21 21:15:42 monitor-vm manager[1013490]:   NetIn: 360.101%, NetOut: 971.154%
+Nov 21 21:15:42 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:42 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:42 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:15:52 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:15:52 monitor-vm manager[1013490]: BENCH_DB_US,70763.4
+Nov 21 21:15:52 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:15:52 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.4739
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Usage: 1.95529%, User: 1.3041%, System: 0.61511%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.9004%, IOWait: 0.144327%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0360819%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Load: 0.63/0.98/0.63
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Used: 35.507%, Total: 12.2057 MB
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Free: 1.22647 MB, Avail: 7.87182 MB
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   In: 541 B/s, Out: 476 B/s
+Nov 21 21:15:52 monitor-vm manager[1013490]:   [enp0s1] Recv: 541 B/s, Send: 476 B/s, Drops: 0/0
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 489.566 KB/s, Util: 0.911004%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 489.566 KB/s, Util: 0.930808%
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   CPU: -18.5188%, Mem: 0.139559%, Load: -14.8649%
+Nov 21 21:15:52 monitor-vm manager[1013490]:   NetIn: -40.6147%, NetOut: -14.5422%
+Nov 21 21:15:52 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:15:52 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:15:52 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:16:02 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:16:02 monitor-vm manager[1013490]: BENCH_DB_US,78857.7
+Nov 21 21:16:02 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:16:02 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.626
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Usage: 2.03876%, User: 1.34722%, System: 0.655682%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.8485%, IOWait: 0.112695%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0358576%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Load: 0.53/0.95/0.63
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Used: 35.4977%, Total: 12.2057 MB
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Free: 1.22743 MB, Avail: 7.87296 MB
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   In: 671 B/s, Out: 466 B/s
+Nov 21 21:16:02 monitor-vm manager[1013490]:   [enp0s1] Recv: 671 B/s, Send: 466 B/s, Drops: 0/0
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 198.852 KB/s, Util: 0.851656%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 198.852 KB/s, Util: 0.851656%
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   CPU: 4.2688%, Mem: -0.0261175%, Load: -15.873%
+Nov 21 21:16:02 monitor-vm manager[1013490]:   NetIn: 24.0296%, NetOut: -2.10084%
+Nov 21 21:16:02 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:02 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:02 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:16:12 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:16:12 monitor-vm manager[1013490]: BENCH_DB_US,82960.3
+Nov 21 21:16:12 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:16:12 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.7763
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Usage: 1.9241%, User: 1.31235%, System: 0.582697%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.9324%, IOWait: 0.143538%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0290494%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Load: 0.45/0.92/0.62
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Used: 35.4912%, Total: 12.2057 MB
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Free: 1.22801 MB, Avail: 7.87375 MB
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   In: 925 B/s, Out: 564 B/s
+Nov 21 21:16:12 monitor-vm manager[1013490]:   [enp0s1] Recv: 925 B/s, Send: 564 B/s, Drops: 0/0
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 189.556 KB/s, Util: 0.97944%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 189.556 KB/s, Util: 1.01901%
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   CPU: -5.62424%, Mem: -0.0182795%, Load: -15.0943%
+Nov 21 21:16:12 monitor-vm manager[1013490]:   NetIn: 37.854%, NetOut: 21.03%
+Nov 21 21:16:12 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:12 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:12 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:16:22 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:16:22 monitor-vm manager[1013490]: BENCH_DB_US,68036.2
+Nov 21 21:16:22 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:16:22 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.742
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Usage: 2.22966%, User: 1.44202%, System: 0.741513%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.6166%, IOWait: 0.15377%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.046131%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Load: 0.38/0.89/0.61
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Used: 35.5398%, Total: 12.2057 MB
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Free: 1.2219 MB, Avail: 7.86782 MB
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   In: 946 B/s, Out: 897 B/s
+Nov 21 21:16:22 monitor-vm manager[1013490]:   [enp0s1] Recv: 946 B/s, Send: 897 B/s, Drops: 0/0
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 449.47 KB/s, Util: 1.14641%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 449.47 KB/s, Util: 1.21559%
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   CPU: 15.8811%, Mem: 0.136847%, Load: -15.5556%
+Nov 21 21:16:22 monitor-vm manager[1013490]:   NetIn: 2.27027%, NetOut: 59.0426%
+Nov 21 21:16:22 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:22 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:22 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:16:32 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:16:32 monitor-vm manager[1013490]: BENCH_DB_US,71029.9
+Nov 21 21:16:32 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:16:32 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.9488
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Usage: 2.03525%, User: 1.348%, System: 0.649846%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.8105%, IOWait: 0.15428%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0374012%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Load: 0.32/0.86/0.61
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Used: 35.5418%, Total: 12.2057 MB
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Free: 1.2214 MB, Avail: 7.86757 MB
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   In: 10735 B/s, Out: 1194 B/s
+Nov 21 21:16:32 monitor-vm manager[1013490]:   [enp0s1] Recv: 10735 B/s, Send: 1194 B/s, Drops: 0/0
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 214.456 KB/s, Util: 0.931554%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 214.456 KB/s, Util: 0.951374%
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   CPU: -8.71939%, Mem: 0.005721%, Load: -15.7895%
+Nov 21 21:16:32 monitor-vm manager[1013490]:   NetIn: 1034.78%, NetOut: 33.1104%
+Nov 21 21:16:32 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:32 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:32 monitor-vm manager[1013490]: ====================================================
+Nov 21 21:16:42 monitor-vm manager[1013490]: Received monitor data from: monitor-vm
+Nov 21 21:16:42 monitor-vm manager[1013490]: BENCH_DB_US,76662.9
+Nov 21 21:16:42 monitor-vm manager[1013490]: ================== Received Data ==================
+Nov 21 21:16:42 monitor-vm manager[1013490]: Server: monitor-vm_192.0.2.10, Score: 87.3825
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- CPU ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Usage: 2.59229%, User: 1.67283%, System: 0.880077%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Nice: 0%, Idle: 97.3153%, IOWait: 0.0924594%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   IRQ: 0%, SoftIRQ: 0.0393809%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Load: 0.57/0.9/0.62
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Memory ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Used: 35.5412%, Total: 12.2057 MB
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Free: 1.22126 MB, Avail: 7.86765 MB
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Network ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   In: 874 B/s, Out: 524 B/s
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [enp0s1] Recv: 874 B/s, Send: 524 B/s, Drops: 0/0
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Disk ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [vda] Read: 0 KB/s, Write: 214.706 KB/s, Util: 0.642537%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [vda1] Read: 0 KB/s, Write: 0 KB/s, Util: 0%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   [vda2] Read: 0 KB/s, Write: 214.706 KB/s, Util: 0.652423%
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- SoftIRQ ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   CPU cores with softirq data: 6
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Change Rates ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   CPU: 27.3695%, Mem: -0.00184607%, Load: 78.125%
+Nov 21 21:16:42 monitor-vm manager[1013490]:   NetIn: -91.8584%, NetOut: -56.1139%
+Nov 21 21:16:42 monitor-vm manager[1013490]: --- Database ---
+Nov 21 21:16:42 monitor-vm manager[1013490]:   Data saved to MySQL (monitor_db)
+Nov 21 21:16:42 monitor-vm manager[1013490]: ====================================================

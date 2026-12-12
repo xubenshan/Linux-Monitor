@@ -1,0 +1,21 @@
+{
+  "group": "T",
+  "name": "r2-http-T",
+  "pids": {
+    "worker": null,
+    "manager": null,
+    "mysql": 1328055,
+    "script": 1353081
+  },
+  "hostClockTicks": 100,
+  "page": 4096,
+  "warm": 8,
+  "measured": 122,
+  "load": "timeout -k2 128 taskset -c 2 wrk -t1 -c8 -d122s --timeout 3s http://192.0.2.20:45222/block",
+  "startedWarm": "2026-12-12T14:26:52.695+08:00",
+  "start": "2026-12-12T14:27:00.739+08:00",
+  "end": "2026-12-12T14:29:02.740+08:00",
+  "elapsed": 122.00108209700556,
+  "wrk_rc": 0,
+  "rps": 19401.64
+}

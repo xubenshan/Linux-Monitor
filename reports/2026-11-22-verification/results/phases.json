@@ -1,0 +1,150 @@
+[
+  {
+    "phase": "baseline",
+    "start": 1795325008.5499964,
+    "end": 1795325043.5505657,
+    "command": null,
+    "duration": 35
+  },
+  {
+    "phase": "cpu-four",
+    "start": 1795325043.939386,
+    "end": 1795325103.9410906,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "stress",
+      "--cpu",
+      "4",
+      "--timeout",
+      "62s"
+    ],
+    "duration": 60
+  },
+  {
+    "phase": "memory-2GiB",
+    "start": 1795325117.9982097,
+    "end": 1795325177.999996,
+    "command": [
+      "taskset",
+      "-c",
+      "4",
+      "stress",
+      "--vm",
+      "1",
+      "--vm-bytes",
+      "2G",
+      "--vm-keep",
+      "--timeout",
+      "62s"
+    ],
+    "duration": 60
+  },
+  {
+    "phase": "sync-io",
+    "start": 1795325192.113512,
+    "end": 1795325222.1151104,
+    "command": [
+      "stress",
+      "--io",
+      "4",
+      "--timeout",
+      "32s"
+    ],
+    "duration": 30
+  },
+  {
+    "phase": "disk-seqwrite",
+    "start": 1795325236.1589317,
+    "end": 1795325281.1612232,
+    "command": [
+      "fio",
+      "--name=monitor-interview",
+      "--filename=$HOME/jianli/monitor_system/verification-2026-11-22/fio-test.bin",
+      "--size=512M",
+      "--ioengine=libaio",
+      "--direct=1",
+      "--iodepth=32",
+      "--numjobs=1",
+      "--group_reporting",
+      "--time_based",
+      "--runtime=47",
+      "--output-format=json",
+      "--rw=write",
+      "--bs=128k",
+      "--rate=64M"
+    ],
+    "duration": 45
+  },
+  {
+    "phase": "disk-randread",
+    "start": 1795325295.6107035,
+    "end": 1795325340.6129131,
+    "command": [
+      "fio",
+      "--name=monitor-interview",
+      "--filename=$HOME/jianli/monitor_system/verification-2026-11-22/fio-test.bin",
+      "--size=512M",
+      "--ioengine=libaio",
+      "--direct=1",
+      "--iodepth=32",
+      "--numjobs=1",
+      "--group_reporting",
+      "--time_based",
+      "--runtime=47",
+      "--output-format=json",
+      "--rw=randread",
+      "--bs=4k"
+    ],
+    "duration": 45
+  },
+  {
+    "phase": "network-tx-100M",
+    "start": 1795325355.0207703,
+    "end": 1795325400.021357,
+    "command": [
+      "iperf3",
+      "-c",
+      "192.0.2.20",
+      "-p",
+      "15203",
+      "-t",
+      "47",
+      "-b",
+      "100M",
+      "-i",
+      "1",
+      "-J"
+    ],
+    "duration": 45
+  },
+  {
+    "phase": "network-rx-100M",
+    "start": 1795325414.1347775,
+    "end": 1795325459.1359842,
+    "command": [
+      "iperf3",
+      "-c",
+      "192.0.2.20",
+      "-p",
+      "15203",
+      "-t",
+      "47",
+      "-b",
+      "100M",
+      "-R",
+      "-i",
+      "1",
+      "-J"
+    ],
+    "duration": 45
+  },
+  {
+    "phase": "recovery",
+    "start": 1795325473.2622137,
+    "end": 1795325508.264962,
+    "command": null,
+    "duration": 35
+  }
+]

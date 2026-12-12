@@ -1,0 +1,26 @@
+{
+  "mode": "baseline",
+  "rep": 2,
+  "counts_before": {
+    "server_performance": 34,
+    "server_net_detail": 62,
+    "server_disk_detail": 96,
+    "server_mem_detail": 34,
+    "server_softirq_detail": 204
+  },
+  "worker_offset": 0,
+  "manager_offset": 0,
+  "start_epoch": 1793589458.395633,
+  "pids": {
+    "nginx": 8964,
+    "mysqld": 6096
+  },
+  "end_epoch": 1793589518.5491283,
+  "counts_after": {
+    "server_performance": 34,
+    "server_net_detail": 62,
+    "server_disk_detail": 96,
+    "server_mem_detail": 34,
+    "server_softirq_detail": 204
+  }
+}

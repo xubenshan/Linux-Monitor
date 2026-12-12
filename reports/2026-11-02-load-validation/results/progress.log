@@ -1,0 +1,19 @@
+START baseline
+DONE baseline
+START cpu-one
+DONE cpu-one
+START cpu-all
+DONE cpu-all
+START memory-2GiB
+DONE memory-2GiB
+START disk-seqwrite
+DONE disk-seqwrite
+START disk-randread
+DONE disk-randread
+START network-tx-100M
+DONE network-tx-100M
+START network-rx-100M
+DONE network-rx-100M
+START recovery
+DONE recovery
+COMPLETE

@@ -1,0 +1,417 @@
+diff --git a/manager/include/host_manager.h b/manager/include/host_manager.h
+index 3f6951b..37cca6d 100644
+--- a/manager/include/host_manager.h
++++ b/manager/include/host_manager.h
+@@ -31,5 +31,5 @@ class HostManager {
+ 
+   // 接收工作者推送的数据（由 gRPC 服务调用）
+-  void OnDataReceived(const monitor::proto::MonitorInfo& info);
++  bool OnDataReceived(const monitor::proto::MonitorInfo& info);
+ 
+   // 获取所有主机评分
+@@ -42,5 +42,5 @@ class HostManager {
+   void ProcessLoop();
+   double CalcScore(const monitor::proto::MonitorInfo& info);
+-  void WriteToMysql(const std::string& host_name, const HostScore& host_score,
++  bool WriteToMysql(const std::string& host_name, const HostScore& host_score,
+                     double net_in_rate, double net_out_rate,
+                     float cpu_percent_rate, float usr_percent_rate,
+diff --git a/manager/include/query_manager.h b/manager/include/query_manager.h
+index 110ab07..06589b4 100644
+--- a/manager/include/query_manager.h
++++ b/manager/include/query_manager.h
+@@ -202,5 +202,5 @@ class QueryManager {
+ 
+   // 最新评分查询
+-  std::vector<ServerScoreSummary> QueryLatestScore(ClusterStats* stats);
++  std::vector<ServerScoreSummary> QueryLatestScore(ClusterStats* stats, bool* ok = nullptr);
+ 
+   // 详细数据查询
+diff --git a/manager/include/rpc/grpc_server.h b/manager/include/rpc/grpc_server.h
+index 5dcf18d..73c8bcb 100644
+--- a/manager/include/rpc/grpc_server.h
++++ b/manager/include/rpc/grpc_server.h
+@@ -21,5 +21,5 @@ struct HostData {
+ 
+ // 数据接收回调函数类型
+-using DataReceivedCallback = std::function<void(const monitor::proto::MonitorInfo&)>;
++using DataReceivedCallback = std::function<bool(const monitor::proto::MonitorInfo&)>;
+ 
+ // gRPC 服务实现类 - 接收工作者推送的监控数据
+diff --git a/manager/sql/init_server_performance.sql b/manager/sql/init_server_performance.sql
+index 3d86a0a..73e5409 100644
+--- a/manager/sql/init_server_performance.sql
++++ b/manager/sql/init_server_performance.sql
+@@ -30,6 +30,6 @@ CREATE TABLE IF NOT EXISTS server_performance (
+     disk_util_percent FLOAT DEFAULT 0,        -- 磁盘利用率（最大值），单位：%
+     -- 网络指标
+-    send_rate FLOAT DEFAULT 0,                -- 发送速率，单位：kB/s
+-    rcv_rate FLOAT DEFAULT 0,                 -- 接收速率，单位：kB/s
++    send_rate FLOAT DEFAULT 0,                -- 发送速率，单位：KiB/s
++    rcv_rate FLOAT DEFAULT 0,                 -- 接收速率，单位：KiB/s
+     -- 性能评分
+     score FLOAT DEFAULT 0,                    -- 综合评分，范围：0-100，分数越高性能越好
+@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS server_net_detail (
+     drop_out BIGINT DEFAULT 0,                  -- 发送丢弃数
+     -- 速率指标
+-    rcv_bytes_rate FLOAT DEFAULT 0,             -- 接收速率，单位：kB/s
++    rcv_bytes_rate FLOAT DEFAULT 0,             -- 接收速率，单位：B/s
+     rcv_packets_rate FLOAT DEFAULT 0,           -- 接收包数速率，单位：个/s
+-    snd_bytes_rate FLOAT DEFAULT 0,             -- 发送速率，单位：kB/s
++    snd_bytes_rate FLOAT DEFAULT 0,             -- 发送速率，单位：B/s
+     snd_packets_rate FLOAT DEFAULT 0,           -- 发送包数速率，单位：个/s
+     -- 速率变化率
+diff --git a/manager/src/host_manager.cpp b/manager/src/host_manager.cpp
+index 9536556..57b71e1 100644
+--- a/manager/src/host_manager.cpp
++++ b/manager/src/host_manager.cpp
+@@ -124,5 +124,11 @@ void HostManager::ProcessLoop() {
+ }
+ 
+-void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
++static const monitor::proto::CpuStat* Aggregate(const monitor::proto::MonitorInfo& info) {
++  for (const auto& cpu : info.cpu_stat())
++    if (cpu.cpu_name() == "cpu") return &cpu;
++  return nullptr;
++}
++
++bool HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+   // 构建服务器唯一标识: hostname_ip
+   std::string host_name;
+@@ -148,5 +154,5 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+   if (host_name.empty()) {
+     std::cerr << "Received data with empty server identifier" << std::endl;
+-    return;
++    return false;
+   }
+ 
+@@ -163,6 +169,6 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+   // 当前采样
+   PerfSample curr;
+-  if (info.cpu_stat_size() > 0) {
+-    const auto& cpu = info.cpu_stat(0);
++  if (const auto* aggregate = Aggregate(info)) {
++    const auto& cpu = *aggregate;
+     curr.cpu_percent = cpu.cpu_percent();
+     curr.usr_percent = cpu.usr_percent();
+@@ -222,5 +228,5 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+ 
+   // 写入所有表
+-  WriteToMysql(host_name, HostScore{info, score, now}, net_in_rate, net_out_rate,
++  const bool saved = WriteToMysql(host_name, HostScore{info, score, now}, net_in_rate, net_out_rate,
+                cpu_percent_rate, usr_percent_rate, system_percent_rate,
+                nice_percent_rate, idle_percent_rate, io_wait_percent_rate,
+@@ -248,7 +254,7 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+   std::cout << "\n--- Memory ---" << std::endl;
+   std::cout << "  Used: " << curr.mem_used_percent << "%, "
+-            << "Total: " << curr.mem_total << " MB" << std::endl;
+-  std::cout << "  Free: " << curr.mem_free << " MB, "
+-            << "Avail: " << curr.mem_avail << " MB" << std::endl;
++            << "Total: " << curr.mem_total << " GB" << std::endl;
++  std::cout << "  Free: " << curr.mem_free << " GB, "
++            << "Avail: " << curr.mem_avail << " GB" << std::endl;
+   
+   // 网络详细信息
+@@ -269,6 +275,6 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+     const auto& disk = info.disk_info(i);
+     std::cout << "  [" << disk.name() << "] "
+-              << "Read: " << disk.read_bytes_per_sec() / 1024.0 << " KB/s, "
+-              << "Write: " << disk.write_bytes_per_sec() / 1024.0 << " KB/s, "
++              << "Read: " << disk.read_bytes_per_sec() / 1024.0 << " KiB/s, "
++              << "Write: " << disk.write_bytes_per_sec() / 1024.0 << " KiB/s, "
+               << "Util: " << disk.util_percent() << "%" << std::endl;
+     if (disk.util_percent() > max_disk_util) max_disk_util = disk.util_percent();
+@@ -291,6 +297,7 @@ void HostManager::OnDataReceived(const monitor::proto::MonitorInfo& info) {
+   
+   std::cout << "\n--- Database ---" << std::endl;
+-  std::cout << "  Data saved to MySQL (monitor_db)" << std::endl;
++  std::cout << (saved ? "  Data saved to MySQL (monitor_db)" : "  MySQL write failed") << std::endl;
+   std::cout << "====================================================\n" << std::endl;
++  return saved;
+ }
+ 
+@@ -339,6 +346,6 @@ double HostManager::CalcScore(const monitor::proto::MonitorInfo& info) {
+   int cpu_cores = 1;
+ 
+-  if (info.cpu_stat_size() > 0) {
+-    cpu_percent = info.cpu_stat(0).cpu_percent();
++  if (const auto* aggregate = Aggregate(info)) {
++    cpu_percent = aggregate->cpu_percent();
+     cpu_cores = info.cpu_stat_size() - 1;
+     if (cpu_cores < 1) cpu_cores = 1;
+@@ -380,5 +387,5 @@ double HostManager::CalcScore(const monitor::proto::MonitorInfo& info) {
+ }
+ 
+-void HostManager::WriteToMysql(
++bool HostManager::WriteToMysql(
+     const std::string& host_name, const HostScore& host_score,
+     double net_in_rate, double net_out_rate, float cpu_percent_rate,
+@@ -392,9 +399,10 @@ void HostManager::WriteToMysql(
+     float net_in_drop_rate_rate, float net_out_drop_rate_rate) {
+ #ifdef ENABLE_MYSQL
++  bool saved = true;
+   auto bench_db_start = std::chrono::steady_clock::now();
+   MYSQL* conn = mysql_init(NULL);
+   if (!conn) {
+     std::cerr << "mysql_init failed\n";
+-    return;
++    return false;
+   }
+   if (!mysql_real_connect(conn, MYSQL_HOST, MYSQL_USER, MYSQL_PASS, MYSQL_DB, 0,
+@@ -402,5 +410,5 @@ void HostManager::WriteToMysql(
+     std::cerr << "mysql_real_connect failed: " << mysql_error(conn) << "\n";
+     mysql_close(conn);
+-    return;
++    return false;
+   }
+ 
+@@ -437,6 +445,6 @@ void HostManager::WriteToMysql(
+       rcv_rate = info.net_info(0).rcv_rate() / 1024.0;
+     }
+-    if (info.cpu_stat_size() > 0) {
+-      const auto& cpu = info.cpu_stat(0);
++    if (const auto* aggregate = Aggregate(info)) {
++      const auto& cpu = *aggregate;
+       cpu_percent = cpu.cpu_percent();
+       usr_percent = cpu.usr_percent();
+@@ -495,5 +503,8 @@ void HostManager::WriteToMysql(
+         << net_in_rate_rate << "," << net_out_rate_rate
+         << ",'" << time_buf << "')";
+-    if (mysql_query(conn, oss.str().c_str())) std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    if (mysql_query(conn, oss.str().c_str())) {
++      saved = false;
++      std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    }
+   }
+ 
+@@ -543,5 +554,8 @@ void HostManager::WriteToMysql(
+         << rate_u64(curr.drop_out, last.drop_out)
+         << ",'" << time_buf << "')";
+-    if (mysql_query(conn, oss.str().c_str())) std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    if (mysql_query(conn, oss.str().c_str())) {
++      saved = false;
++      std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    }
+     
+     last = curr;
+@@ -585,5 +599,8 @@ void HostManager::WriteToMysql(
+         << rate(curr.hrtimer, last.hrtimer) << "," << rate(curr.rcu, last.rcu)
+         << ",'" << time_buf << "')";
+-    if (mysql_query(conn, oss.str().c_str())) std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    if (mysql_query(conn, oss.str().c_str())) {
++      saved = false;
++      std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    }
+     
+     last = curr;
+@@ -646,5 +663,8 @@ void HostManager::WriteToMysql(
+         << rate(curr.sunreclaim, last.sunreclaim)
+         << ",'" << time_buf << "')";
+-    if (mysql_query(conn, oss.str().c_str())) std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    if (mysql_query(conn, oss.str().c_str())) {
++      saved = false;
++      std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    }
+     
+     last = curr;
+@@ -694,5 +714,8 @@ void HostManager::WriteToMysql(
+         << rate(curr.util_percent, last.util_percent)
+         << ",'" << time_buf << "')";
+-    if (mysql_query(conn, oss.str().c_str())) std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    if (mysql_query(conn, oss.str().c_str())) {
++      saved = false;
++      std::cerr << "MYSQL_ERROR: " << mysql_error(conn) << std::endl;
++    }
+     
+     last = curr;
+@@ -701,4 +724,5 @@ void HostManager::WriteToMysql(
+   mysql_close(conn);
+   std::cout << "BENCH_DB_US," << std::chrono::duration<double, std::micro>(std::chrono::steady_clock::now()-bench_db_start).count() << std::endl;
++  return saved;
+ #else
+   (void)host_name; (void)host_score; (void)net_in_rate; (void)net_out_rate;
+@@ -711,4 +735,5 @@ void HostManager::WriteToMysql(
+   (void)mem_avail_rate; (void)net_in_rate_rate; (void)net_out_rate_rate;
+   (void)net_in_drop_rate_rate; (void)net_out_drop_rate_rate;
++  return false;
+ #endif
+ }
+diff --git a/manager/src/main.cpp b/manager/src/main.cpp
+index 64bbc9a..2ef19f8 100644
+--- a/manager/src/main.cpp
++++ b/manager/src/main.cpp
+@@ -36,5 +36,5 @@ int main(int argc, char* argv[]) {
+   service.SetDataReceivedCallback(
+       [&mgr](const monitor::proto::MonitorInfo& info) {
+-        mgr.OnDataReceived(info);
++        return mgr.OnDataReceived(info);
+       });
+ 
+diff --git a/manager/src/query_manager.cpp b/manager/src/query_manager.cpp
+index 0b7c06f..46f01eb 100644
+--- a/manager/src/query_manager.cpp
++++ b/manager/src/query_manager.cpp
+@@ -555,5 +555,6 @@ std::vector<ServerScoreSummary> QueryManager::QueryScoreRank(SortOrder order,
+ 
+ std::vector<ServerScoreSummary> QueryManager::QueryLatestScore(
+-    ClusterStats* stats) {
++    ClusterStats* stats, bool* ok) {
++  if (ok) *ok = false;
+   std::vector<ServerScoreSummary> records;
+ 
+@@ -631,4 +632,5 @@ std::vector<ServerScoreSummary> QueryManager::QueryLatestScore(
+   mysql_free_result(result);
+ 
++  if (ok) *ok = true;
+   // 填充集群统计
+   if (stats) {
+diff --git a/manager/src/rpc/grpc_server.cpp b/manager/src/rpc/grpc_server.cpp
+index 8faf111..e2095bb 100644
+--- a/manager/src/rpc/grpc_server.cpp
++++ b/manager/src/rpc/grpc_server.cpp
+@@ -31,6 +31,6 @@ namespace monitor {
+ 
+   // 调用回调函数
+-  if (callback_) {
+-    callback_(*request);
++  if (callback_ && !callback_(*request)) {
++    return grpc::Status(grpc::StatusCode::UNAVAILABLE, "MySQL write failed");
+   }
+ 
+diff --git a/manager/src/rpc/query_service.cpp b/manager/src/rpc/query_service.cpp
+index 3127575..f272667 100644
+--- a/manager/src/rpc/query_service.cpp
++++ b/manager/src/rpc/query_service.cpp
+@@ -253,5 +253,7 @@ void QueryServiceImpl::SetTimestamp(
+ 
+   ClusterStats stats;
+-  auto records = query_manager_->QueryLatestScore(&stats);
++  bool ok = false;
++  auto records = query_manager_->QueryLatestScore(&stats, &ok);
++  if (!ok) return grpc::Status(grpc::StatusCode::UNAVAILABLE, "Latest score unavailable");
+ 
+   for (const auto& rec : records) {
+diff --git a/worker/CMakeLists.txt b/worker/CMakeLists.txt
+index 5b87981..25071c3 100644
+--- a/worker/CMakeLists.txt
++++ b/worker/CMakeLists.txt
+@@ -69,5 +69,5 @@ set(WORKER_SOURCES
+ # 根据 eBPF 支持选择网络监控实现
+ if(EBPF_FOUND)
+-    list(APPEND WORKER_SOURCES src/monitor/net_ebpf_monitor.cpp)
++    list(APPEND WORKER_SOURCES src/monitor/net_ebpf_monitor.cpp src/monitor/net_monitor.cpp)
+ else()
+     list(APPEND WORKER_SOURCES src/monitor/net_monitor.cpp)
+diff --git a/worker/include/monitor/net_ebpf_monitor.h b/worker/include/monitor/net_ebpf_monitor.h
+index 84f660a..a9a84e5 100644
+--- a/worker/include/monitor/net_ebpf_monitor.h
++++ b/worker/include/monitor/net_ebpf_monitor.h
+@@ -7,4 +7,5 @@
+ 
+ #include "monitor/monitor_inter.h"
++#include "monitor/net_monitor.h"
+ 
+ struct bpf_object;
+@@ -55,4 +56,5 @@ class NetEbpfMonitor : public MonitorInter {
+   int map_fd_ = -1;
+   bool loaded_ = false;
++  NetMonitor fallback_;
+   
+   std::chrono::steady_clock::time_point last_update_;
+diff --git a/worker/src/monitor/mem_monitor.cpp b/worker/src/monitor/mem_monitor.cpp
+index 4bdfbc1..d4cb927 100644
+--- a/worker/src/monitor/mem_monitor.cpp
++++ b/worker/src/monitor/mem_monitor.cpp
+@@ -3,9 +3,9 @@
+ 
+ namespace monitor {
+-static constexpr float KBToGB = 1000 * 1000;
++static constexpr float KBToGB = 1000000000.0f / 1024.0f;
+ 
+ void MemMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
+   ReadFile mem_file("/proc/meminfo");
+-  struct MenInfo mem_info;
++  struct MenInfo mem_info{};
+   std::vector<std::string> mem_datas;
+   while (mem_file.ReadLine(&mem_datas)) {
+diff --git a/worker/src/monitor/net_ebpf_monitor.cpp b/worker/src/monitor/net_ebpf_monitor.cpp
+index 7813e66..9d13a0c 100644
+--- a/worker/src/monitor/net_ebpf_monitor.cpp
++++ b/worker/src/monitor/net_ebpf_monitor.cpp
+@@ -242,5 +242,7 @@ std::string NetEbpfMonitor::GetIfName(uint32_t ifindex) {
+ 
+ void NetEbpfMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
+-    if (!monitor_info || !loaded_ || map_fd_ < 0) {
++    if (!monitor_info) return;
++    if (!loaded_ || map_fd_ < 0) {
++        fallback_.UpdateOnce(monitor_info);
+         return;
+     }
+diff --git a/worker/src/rpc/monitor_pusher.cpp b/worker/src/rpc/monitor_pusher.cpp
+index 86b35e2..a245a0b 100644
+--- a/worker/src/rpc/monitor_pusher.cpp
++++ b/worker/src/rpc/monitor_pusher.cpp
+@@ -116,23 +116,23 @@ bool MonitorPusher::PushOnce() {
+     std::cout << "\n--- Memory Info ---" << std::endl;
+     std::cout << "[Memory] Used: " << mem.used_percent() << "%" << std::endl;
+-    std::cout << "  Total: " << mem.total() << " MB, "
+-              << "Free: " << mem.free() << " MB, "
+-              << "Avail: " << mem.avail() << " MB" << std::endl;
+-    std::cout << "  Buffers: " << mem.buffers() << " MB, "
+-              << "Cached: " << mem.cached() << " MB, "
+-              << "SwapCached: " << mem.swap_cached() << " MB" << std::endl;
+-    std::cout << "  Active: " << mem.active() << " MB, "
+-              << "Inactive: " << mem.inactive() << " MB" << std::endl;
+-    std::cout << "  ActiveAnon: " << mem.active_anon() << " MB, "
+-              << "InactiveAnon: " << mem.inactive_anon() << " MB" << std::endl;
+-    std::cout << "  ActiveFile: " << mem.active_file() << " MB, "
+-              << "InactiveFile: " << mem.inactive_file() << " MB" << std::endl;
+-    std::cout << "  Dirty: " << mem.dirty() << " MB, "
+-              << "Writeback: " << mem.writeback() << " MB" << std::endl;
+-    std::cout << "  AnonPages: " << mem.anon_pages() << " MB, "
+-              << "Mapped: " << mem.mapped() << " MB" << std::endl;
+-    std::cout << "  KReclaimable: " << mem.kreclaimable() << " MB, "
+-              << "SReclaimable: " << mem.sreclaimable() << " MB, "
+-              << "SUnreclaim: " << mem.sunreclaim() << " MB" << std::endl;
++    std::cout << "  Total: " << mem.total() << " GB, "
++              << "Free: " << mem.free() << " GB, "
++              << "Avail: " << mem.avail() << " GB" << std::endl;
++    std::cout << "  Buffers: " << mem.buffers() << " GB, "
++              << "Cached: " << mem.cached() << " GB, "
++              << "SwapCached: " << mem.swap_cached() << " GB" << std::endl;
++    std::cout << "  Active: " << mem.active() << " GB, "
++              << "Inactive: " << mem.inactive() << " GB" << std::endl;
++    std::cout << "  ActiveAnon: " << mem.active_anon() << " GB, "
++              << "InactiveAnon: " << mem.inactive_anon() << " GB" << std::endl;
++    std::cout << "  ActiveFile: " << mem.active_file() << " GB, "
++              << "InactiveFile: " << mem.inactive_file() << " GB" << std::endl;
++    std::cout << "  Dirty: " << mem.dirty() << " GB, "
++              << "Writeback: " << mem.writeback() << " GB" << std::endl;
++    std::cout << "  AnonPages: " << mem.anon_pages() << " GB, "
++              << "Mapped: " << mem.mapped() << " GB" << std::endl;
++    std::cout << "  KReclaimable: " << mem.kreclaimable() << " GB, "
++              << "SReclaimable: " << mem.sreclaimable() << " GB, "
++              << "SUnreclaim: " << mem.sunreclaim() << " GB" << std::endl;
+   }
+   
+@@ -158,8 +158,8 @@ bool MonitorPusher::PushOnce() {
+       const auto& disk = info.disk_info(i);
+       std::cout << "[" << disk.name() << "]" << std::endl;
+-      std::cout << "  Read: " << disk.read_bytes_per_sec() / 1024.0 << " KB/s, "
++      std::cout << "  Read: " << disk.read_bytes_per_sec() / 1024.0 << " KiB/s, "
+                 << "IOPS: " << disk.read_iops() << ", "
+                 << "Latency: " << disk.avg_read_latency_ms() << " ms" << std::endl;
+-      std::cout << "  Write: " << disk.write_bytes_per_sec() / 1024.0 << " KB/s, "
++      std::cout << "  Write: " << disk.write_bytes_per_sec() / 1024.0 << " KiB/s, "
+                 << "IOPS: " << disk.write_iops() << ", "
+                 << "Latency: " << disk.avg_write_latency_ms() << " ms" << std::endl;
+@@ -194,4 +194,9 @@ bool MonitorPusher::PushOnce() {
+   std::cout << "========================================================\n" << std::endl;
+ 
++  // A delta without a baseline is not a measured zero.
++  if (info.cpu_stat_size() == 0) {
++    std::cout << "No CPU delta, skipping push" << std::endl;
++    return true;
++  }
+   // 推送数据
+   grpc::ClientContext context;

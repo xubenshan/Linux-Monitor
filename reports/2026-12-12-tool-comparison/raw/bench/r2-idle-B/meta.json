@@ -1,0 +1,19 @@
+{
+  "group": "B",
+  "name": "r2-idle-B",
+  "pids": {
+    "worker": 1350145,
+    "manager": 1350132,
+    "mysql": 1328055,
+    "script": null
+  },
+  "hostClockTicks": 100,
+  "page": 4096,
+  "warm": 8,
+  "measured": 122,
+  "load": "idle",
+  "startedWarm": "2026-12-12T14:20:21.634+08:00",
+  "start": "2026-12-12T14:20:29.653+08:00",
+  "end": "2026-12-12T14:22:31.654+08:00",
+  "elapsed": 122.00074570096331
+}

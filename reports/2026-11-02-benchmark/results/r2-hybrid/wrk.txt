@@ -1,0 +1,13 @@
+Running 1m test @ http://192.0.2.31:18080/payload
+  1 threads and 32 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   276.97us  223.63us  20.80ms   99.39%
+    Req/Sec   115.17k     5.82k  123.79k    81.86%
+  Latency Distribution
+     50%  264.00us
+     75%  303.00us
+     90%  351.00us
+     99%  467.00us
+  6886173 requests in 1.00m, 8.16GB read
+Requests/sec: 114578.40
+Transfer/sec:    139.10MB

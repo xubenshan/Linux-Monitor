@@ -1,0 +1,28 @@
+{
+  "mode": "hybrid",
+  "rep": 1,
+  "counts_before": {
+    "server_performance": 20,
+    "server_net_detail": 34,
+    "server_disk_detail": 54,
+    "server_mem_detail": 20,
+    "server_softirq_detail": 120
+  },
+  "worker_offset": 5943,
+  "manager_offset": 2084,
+  "start_epoch": 1793589311.7806334,
+  "pids": {
+    "nginx": 8964,
+    "mysqld": 6096,
+    "worker": 9407,
+    "manager": 9394
+  },
+  "end_epoch": 1793589371.9107046,
+  "counts_after": {
+    "server_performance": 26,
+    "server_net_detail": 46,
+    "server_disk_detail": 72,
+    "server_mem_detail": 26,
+    "server_softirq_detail": 156
+  }
+}

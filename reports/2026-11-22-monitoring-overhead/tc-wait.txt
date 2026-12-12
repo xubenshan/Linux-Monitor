@@ -1,0 +1,10 @@
+                for direction in ("ingress", "egress"):
+                    deadline = time.monotonic() + 8
+                    while True:
+                        filters = query("tc", "filter", "show", "dev", SERVER, direction)
+                        if "bpf" in filters:
+                            break
+                        if time.monotonic() > deadline:
+                            raise RuntimeError(f"TC {direction} did not attach to {SERVER}")
+                        time.sleep(0.2)
+                    (folder / f"tc-{direction}.txt").write_text(filters + "\n")

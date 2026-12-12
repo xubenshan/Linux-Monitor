@@ -1,0 +1,5 @@
+server_disk_detail
+server_mem_detail
+server_net_detail
+server_performance
+server_softirq_detail

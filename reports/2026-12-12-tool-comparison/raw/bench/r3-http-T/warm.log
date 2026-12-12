@@ -1,0 +1,8 @@
+Running 8s test @ http://192.0.2.20:45222/block
+  1 threads and 8 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   551.43us    0.93ms  17.81ms   95.77%
+    Req/Sec    18.56k     2.83k   25.67k    76.25%
+  147770 requests in 8.00s, 153.47MB read
+Requests/sec:  18467.94
+Transfer/sec:     19.18MB

@@ -1,0 +1,12 @@
+--- scripts/run-original.py	2026-12-12 15:12:57.714892729 +0800
++++ scripts/run.py	2026-12-12 15:12:57.735008915 +0800
+@@ -25,7 +25,8 @@
+         server_disk_detail='disk_name,reads,writes,util_percent',server_softirq_detail='cpu_name,timer,net_rx,sched')
+     for t in tables:
+         cols='id,server_name,timestamp,'+fields[t]
+-        newrows=sql(f"SELECT {cols} FROM {t} WHERE id>{before[t]} ORDER BY id")
++        select_cols=",".join(chr(96)+col+chr(96) for col in cols.split(","))
++        newrows=sql(f"SELECT {select_cols} FROM {t} WHERE id>{before[t]} ORDER BY id")
+         (M/(t+'.tsv')).write_text(cols.replace(',','\t')+'\n'+newrows)
+         log(t,'new rows',len(newrows.splitlines()))
+ def watch(name,p):

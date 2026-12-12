@@ -1,0 +1,41 @@
+$HOME/jianli/monitor_system
+ccd4f05261c7116058d0a479e3c7570825ae8580 2026-09-17T17:41:37+08:00 fix: add history query support to RPC client
+## main...origin/main
+ M manager/include/query_manager.h
+ M manager/src/host_manager.cpp
+ M manager/src/query_manager.cpp
+ M proto/net_info.proto
+ M worker/include/monitor/cpu_stat_monitor.h
+ M worker/src/ebpf/vmlinux.h
+ M worker/src/kmod/cpu_stat_collector.c
+ M worker/src/kmod/softirq_collector.c
+ M worker/src/main.cpp
+ M worker/src/monitor/cpu_softirq_monitor.cpp
+ M worker/src/monitor/cpu_stat_monitor.cpp
+ M worker/src/monitor/disk_monitor.cpp
+ M worker/src/monitor/net_ebpf_monitor.cpp
+ M worker/src/monitor/net_monitor.cpp
+ M worker/src/rpc/monitor_pusher.cpp
+?? benchmark/
+?? build-ebpf/
+?? load-validation/
+?? verification-2026-11-22/
+?? visual-run-2026-11-21/
+--- unstaged
+ manager/include/query_manager.h            |      2 +
+ manager/src/host_manager.cpp               |     14 +-
+ manager/src/query_manager.cpp              |     43 +-
+ proto/net_info.proto                       |      4 +-
+ worker/include/monitor/cpu_stat_monitor.h  |     18 +-
+ worker/src/ebpf/vmlinux.h                  | 110056 +++++++++++++++++++-------
+ worker/src/kmod/cpu_stat_collector.c       |      4 +
+ worker/src/kmod/softirq_collector.c        |      4 +
+ worker/src/main.cpp                        |      9 +-
+ worker/src/monitor/cpu_softirq_monitor.cpp |     55 +-
+ worker/src/monitor/cpu_stat_monitor.cpp    |    174 +-
+ worker/src/monitor/disk_monitor.cpp        |     12 +-
+ worker/src/monitor/net_ebpf_monitor.cpp    |      6 +-
+ worker/src/monitor/net_monitor.cpp         |      4 +-
+ worker/src/rpc/monitor_pusher.cpp          |     26 +
+ 15 files changed, 82800 insertions(+), 27631 deletions(-)
+--- staged

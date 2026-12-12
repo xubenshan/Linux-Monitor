@@ -1,0 +1,7 @@
+Starting Monitor Client (Manager Mode)...
+Listening on: 127.0.0.1:50051
+QueryManager: MySQL connection initialized
+QueryManager initialized successfully
+Monitor Client listening on 127.0.0.1:50051
+Waiting for workers to push data...
+Query service available for performance data queries

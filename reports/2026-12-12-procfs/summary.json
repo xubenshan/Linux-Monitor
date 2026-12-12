@@ -1,0 +1,93 @@
+{
+  "window_start": "2026-12-12T15:10:23.869833+08:00",
+  "window_end": "2026-12-12T15:12:35.872427+08:00",
+  "warmup_s": 24.001048213,
+  "worker": {
+    "pid": 1374086,
+    "duration_s": 132.000258812,
+    "period_s": {
+      "n": 132,
+      "mean": 1.0000019606969697,
+      "min": 0.982447386,
+      "max": 1.014102061
+    },
+    "cpu_pct_one_core": {
+      "n": 132,
+      "mean": 0.18828411599094017,
+      "min": 0.04419006722469568,
+      "max": 1.2468941946187764
+    },
+    "rss_mib": {
+      "n": 132,
+      "mean": 14.399206912878787,
+      "min": 14.3828125,
+      "max": 14.40625
+    },
+    "cpu_time_s": 0.248464357,
+    "cpu_weighted_pct": 0.18823020442245708
+  },
+  "manager": {
+    "pid": 1374071,
+    "duration_s": 132.001018555,
+    "period_s": {
+      "n": 132,
+      "mean": 1.0000077163257577,
+      "min": 0.981517374,
+      "max": 1.021770727
+    },
+    "cpu_pct_one_core": {
+      "n": 132,
+      "mean": 0.3265960890326512,
+      "min": 0.008906367743072111,
+      "max": 5.841615625502045
+    },
+    "rss_mib": {
+      "n": 132,
+      "mean": 21.25508996212121,
+      "min": 21.0859375,
+      "max": 21.35546875
+    },
+    "cpu_time_s": 0.430735827,
+    "cpu_weighted_pct": 0.3263125025209772
+  },
+  "collect_interval_s": {
+    "n": 12,
+    "mean": 10.106648990083334,
+    "min": 10.093761572,
+    "max": 10.131804428
+  },
+  "receive_interval_s": {
+    "n": 12,
+    "mean": 10.106828778333334,
+    "min": 10.092026635,
+    "max": 10.126957848
+  },
+  "ack_interval_s": {
+    "n": 12,
+    "mean": 10.108906289166667,
+    "min": 10.072801858,
+    "max": 10.135309724
+  },
+  "frames_all": 16,
+  "frames_window": 13,
+  "rpc_acks": 16,
+  "received": 16,
+  "inserts": {
+    "server_performance": 16,
+    "server_net_detail": 16,
+    "server_mem_detail": 16,
+    "server_disk_detail": 48,
+    "server_softirq_detail": 96
+  },
+  "window_inserts": {
+    "server_performance": 13,
+    "server_net_detail": 13,
+    "server_mem_detail": 13,
+    "server_disk_detail": 39,
+    "server_softirq_detail": 78
+  },
+  "window_start_id": "21320",
+  "window_end_id": "21332",
+  "host": "monitor-vm_192.0.2.10",
+  "query_rows_matched": 13
+}

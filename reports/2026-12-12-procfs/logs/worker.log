@@ -1,0 +1,974 @@
+Starting Monitor Server (Push Mode)...
+Manager address: 127.0.0.1:50051
+Push interval: 10 seconds
+MonitorPusher started, pushing to 127.0.0.1:50051 every 10 seconds
+Press Ctrl+C to exit.
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+
+--- CPU Load ---
+[Load] 1min: 0.29, 5min: 0.34, 15min: 0.36
+
+--- Memory Info ---
+[Memory] Used: 36.0338%
+  Total: 12.2057 MB, Free: 1.58693 MB, Avail: 7.80753 MB
+  Buffers: 0.621728 MB, Cached: 5.36059 MB, SwapCached: 0.000464 MB
+  Active: 3.1604 MB, Inactive: 6.54534 MB
+  ActiveAnon: 1.85437 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59672 MB
+  Dirty: 0.00094 MB, Writeback: 0 MB
+  AnonPages: 3.7519 MB, Mapped: 1.14818 MB
+  KReclaimable: 0.533944 MB, SReclaimable: 0.533944 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 0 B/s (0 pkt/s)
+  Send: 0 B/s (0 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 228335, Writes: 728772, SectorsRead: 22041834, SectorsWritten: 51838466
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 228067, Writes: 728770, SectorsRead: 22001184, SectorsWritten: 51838464
+
+--- SoftIRQ Info ---
+[CPU0] HI: 896, TIMER: 8.6371e+06, NET_TX: 3067, NET_RX: 1.13963e+07, BLOCK: 2360, IRQ_POLL: 0, TASKLET: 193769, SCHED: 4.52751e+07, HRTIMER: 1, RCU: 7.07541e+06
+[CPU1] HI: 10, TIMER: 4.55147e+06, NET_TX: 85, NET_RX: 2.17865e+06, BLOCK: 1849, IRQ_POLL: 0, TASKLET: 144, SCHED: 3.14009e+07, HRTIMER: 0, RCU: 6.92419e+06
+[CPU2] HI: 19, TIMER: 4.30605e+06, NET_TX: 106, NET_RX: 2.65252e+06, BLOCK: 1096, IRQ_POLL: 0, TASKLET: 175, SCHED: 2.5981e+07, HRTIMER: 0, RCU: 6.94178e+06
+[CPU3] HI: 12, TIMER: 4.29872e+06, NET_TX: 85, NET_RX: 2.16392e+06, BLOCK: 1635, IRQ_POLL: 0, TASKLET: 133, SCHED: 2.44497e+07, HRTIMER: 0, RCU: 6.91495e+06
+[CPU4] HI: 15, TIMER: 4.30892e+06, NET_TX: 75, NET_RX: 2.19182e+06, BLOCK: 2782, IRQ_POLL: 0, TASKLET: 108, SCHED: 2.35738e+07, HRTIMER: 0, RCU: 6.8825e+06
+[CPU5] HI: 17, TIMER: 4.23257e+06, NET_TX: 71, NET_RX: 2.23932e+06, BLOCK: 2336, IRQ_POLL: 0, TASKLET: 78, SCHED: 2.4029e+07, HRTIMER: 0, RCU: 6.95016e+06
+========================================================
+
+BENCH,572.711,786.172,569,68422.4,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.23779%, User: 1.09327%, System: 1.07619%, Nice: 0%, Idle: 97.6768%, IOWait: 0.0854117%, IRQ: 0%, SoftIRQ: 0.0683293%
+[cpu0] Total: 2.05128%, User: 0.820513%, System: 1.12821%, Nice: 0%, Idle: 97.9487%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102564%
+[cpu1] Total: 1.64103%, User: 0.615385%, System: 0.923077%, Nice: 0%, Idle: 98.359%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102564%
+[cpu2] Total: 2.35415%, User: 1.22825%, System: 1.1259%, Nice: 0%, Idle: 97.3388%, IOWait: 0.307062%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 2.45148%, User: 1.22574%, System: 1.1236%, Nice: 0%, Idle: 97.3442%, IOWait: 0.20429%, IRQ: 0%, SoftIRQ: 0.102145%
+[cpu4] Total: 1.94473%, User: 1.02354%, System: 0.818833%, Nice: 0%, Idle: 98.0553%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu5] Total: 2.98661%, User: 1.64779%, System: 1.33883%, Nice: 0%, Idle: 97.0134%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.24, 5min: 0.33, 15min: 0.36
+
+--- Memory Info ---
+[Memory] Used: 36.0556%
+  Total: 12.2057 MB, Free: 1.58375 MB, Avail: 7.80486 MB
+  Buffers: 0.621832 MB, Cached: 5.36098 MB, SwapCached: 0.000464 MB
+  Active: 3.15559 MB, Inactive: 6.54585 MB
+  ActiveAnon: 1.84956 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59724 MB
+  Dirty: 0.00164 MB, Writeback: 0 MB
+  AnonPages: 3.74692 MB, Mapped: 1.1492 MB
+  KReclaimable: 0.533944 MB, SReclaimable: 0.533944 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2742.85 B/s (27.1687 pkt/s)
+  Send: 32141 B/s (26.3755 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0.793247 KB/s, IOPS: 0.198312, Latency: 0.5 ms
+  Write: 205.848 KB/s, IOPS: 19.8312, Latency: 0.4 ms
+  Util: 0.704007%, IO_InProgress: 0
+  Reads: 228337, Writes: 728972, SectorsRead: 22041850, SectorsWritten: 51842618
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0.793247 KB/s, IOPS: 0.198312, Latency: 0.5 ms
+  Write: 205.848 KB/s, IOPS: 19.8312, Latency: 0.395 ms
+  Util: 0.704007%, IO_InProgress: 0
+  Reads: 228069, Writes: 728970, SectorsRead: 22001200, SectorsWritten: 51842616
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 13, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 109, HRTIMER: 0, RCU: 25
+[CPU1] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 74, HRTIMER: 0, RCU: 22
+[CPU2] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 62, HRTIMER: 0, RCU: 23
+[CPU3] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 22
+[CPU4] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 55, HRTIMER: 0, RCU: 23
+[CPU5] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 65, HRTIMER: 0, RCU: 26
+========================================================
+
+BENCH,808.713,372.46,839,87559.5,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.08049%, User: 1.04025%, System: 0.972033%, Nice: 0%, Idle: 97.8342%, IOWait: 0.085266%, IRQ: 0%, SoftIRQ: 0.0682128%
+[cpu0] Total: 2.0555%, User: 1.2333%, System: 0.822199%, Nice: 0%, Idle: 97.8417%, IOWait: 0.102775%, IRQ: 0%, SoftIRQ: 0%
+[cpu1] Total: 2.6749%, User: 1.33745%, System: 1.23457%, Nice: 0%, Idle: 97.3251%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102881%
+[cpu2] Total: 1.83861%, User: 0.919305%, System: 0.81716%, Nice: 0%, Idle: 98.0592%, IOWait: 0.102145%, IRQ: 0%, SoftIRQ: 0.102145%
+[cpu3] Total: 2.24719%, User: 1.02145%, System: 1.22574%, Nice: 0%, Idle: 97.5485%, IOWait: 0.20429%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 1.82741%, User: 0.812183%, System: 0.913706%, Nice: 0%, Idle: 98.0711%, IOWait: 0.101523%, IRQ: 0%, SoftIRQ: 0.101523%
+[cpu5] Total: 1.84426%, User: 0.922131%, System: 0.819672%, Nice: 0%, Idle: 98.1557%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102459%
+
+--- CPU Load ---
+[Load] 1min: 0.2, 5min: 0.32, 15min: 0.35
+
+--- Memory Info ---
+[Memory] Used: 36.0491%
+  Total: 12.2057 MB, Free: 1.58417 MB, Avail: 7.80566 MB
+  Buffers: 0.621936 MB, Cached: 5.36121 MB, SwapCached: 0.000464 MB
+  Active: 3.15678 MB, Inactive: 6.54618 MB
+  ActiveAnon: 1.85076 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59757 MB
+  Dirty: 0.001248 MB, Writeback: 0 MB
+  AnonPages: 3.74797 MB, Mapped: 1.14915 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 4684.38 B/s (31.3836 pkt/s)
+  Send: 33776 B/s (29.6016 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0.792017 KB/s, IOPS: 0.0990022, Latency: 1 ms
+  Write: 300.571 KB/s, IOPS: 19.3054, Latency: 0.538462 ms
+  Util: 0.722716%, IO_InProgress: 0
+  Reads: 228338, Writes: 729167, SectorsRead: 22041866, SectorsWritten: 51848690
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0.792017 KB/s, IOPS: 0.0990022, Latency: 1 ms
+  Write: 300.571 KB/s, IOPS: 19.3054, Latency: 0.538462 ms
+  Util: 0.732616%, IO_InProgress: 0
+  Reads: 228070, Writes: 729165, SectorsRead: 22001216, SectorsWritten: 51848688
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 16, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 107, HRTIMER: 0, RCU: 32
+[CPU1] HI: 0, TIMER: 18, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 77, HRTIMER: 0, RCU: 25
+[CPU2] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 67, HRTIMER: 0, RCU: 23
+[CPU3] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 29
+[CPU4] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 54, HRTIMER: 0, RCU: 23
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 30
+========================================================
+
+BENCH,321.168,160.334,849,67112.7,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.28747%, User: 1.19495%, System: 1.04131%, Nice: 0%, Idle: 97.6101%, IOWait: 0.102424%, IRQ: 0%, SoftIRQ: 0.051212%
+[cpu0] Total: 1.95272%, User: 0.822199%, System: 1.02775%, Nice: 0%, Idle: 97.9445%, IOWait: 0.102775%, IRQ: 0%, SoftIRQ: 0.102775%
+[cpu1] Total: 2.25179%, User: 1.22825%, System: 1.02354%, Nice: 0%, Idle: 97.6459%, IOWait: 0.102354%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 2.65306%, User: 1.53061%, System: 1.02041%, Nice: 0%, Idle: 97.2449%, IOWait: 0.102041%, IRQ: 0%, SoftIRQ: 0.102041%
+[cpu3] Total: 2.87474%, User: 1.74538%, System: 1.12936%, Nice: 0%, Idle: 97.0226%, IOWait: 0.102669%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 2.14286%, User: 1.02041%, System: 1.12245%, Nice: 0%, Idle: 97.8571%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 1.84805%, User: 0.821355%, System: 0.924025%, Nice: 0%, Idle: 97.9466%, IOWait: 0.205339%, IRQ: 0%, SoftIRQ: 0.102669%
+
+--- CPU Load ---
+[Load] 1min: 0.17, 5min: 0.31, 15min: 0.35
+
+--- Memory Info ---
+[Memory] Used: 36.0868%
+  Total: 12.2057 MB, Free: 1.57923 MB, Avail: 7.80106 MB
+  Buffers: 0.62206 MB, Cached: 5.36143 MB, SwapCached: 0.000464 MB
+  Active: 3.15711 MB, Inactive: 6.54653 MB
+  ActiveAnon: 1.85108 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59792 MB
+  Dirty: 0.001592 MB, Writeback: 0 MB
+  AnonPages: 3.74849 MB, Mapped: 1.14922 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2471.63 B/s (26.5362 pkt/s)
+  Send: 31615.2 B/s (25.6451 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 216.646 KB/s, IOPS: 21.7834, Latency: 0.581818 ms
+  Util: 0.841632%, IO_InProgress: 0
+  Reads: 228338, Writes: 729387, SectorsRead: 22041866, SectorsWritten: 51853066
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 216.646 KB/s, IOPS: 21.7834, Latency: 0.586364 ms
+  Util: 0.851533%, IO_InProgress: 0
+  Reads: 228070, Writes: 729385, SectorsRead: 22001216, SectorsWritten: 51853064
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 26, NET_TX: 0, NET_RX: 11, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 120, HRTIMER: 0, RCU: 32
+[CPU1] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 84, HRTIMER: 0, RCU: 30
+[CPU2] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 6, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 66, HRTIMER: 0, RCU: 29
+[CPU3] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 64, HRTIMER: 0, RCU: 30
+[CPU4] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 31
+[CPU5] HI: 0, TIMER: 18, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 60, HRTIMER: 0, RCU: 27
+========================================================
+
+BENCH,1446.13,951.919,784,75308.8,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.70387%, User: 0.851934%, System: 0.783779%, Nice: 0%, Idle: 98.1939%, IOWait: 0.102232%, IRQ: 0%, SoftIRQ: 0.0681547%
+[cpu0] Total: 1.44033%, User: 0.617284%, System: 0.720165%, Nice: 0%, Idle: 98.3539%, IOWait: 0.205761%, IRQ: 0%, SoftIRQ: 0.102881%
+[cpu1] Total: 2.34694%, User: 1.12245%, System: 1.12245%, Nice: 0%, Idle: 97.6531%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102041%
+[cpu2] Total: 1.22324%, User: 0.509684%, System: 0.713558%, Nice: 0%, Idle: 98.4709%, IOWait: 0.30581%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 2.35174%, User: 1.32924%, System: 0.920245%, Nice: 0%, Idle: 97.6483%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102249%
+[cpu4] Total: 1.01626%, User: 0.50813%, System: 0.406504%, Nice: 0%, Idle: 98.9837%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.101626%
+[cpu5] Total: 1.84805%, User: 1.02669%, System: 0.821355%, Nice: 0%, Idle: 98.0493%, IOWait: 0.102669%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.15, 5min: 0.3, 15min: 0.35
+
+--- Memory Info ---
+[Memory] Used: 36.0987%
+  Total: 12.2057 MB, Free: 1.57744 MB, Avail: 7.7996 MB
+  Buffers: 0.622176 MB, Cached: 5.36164 MB, SwapCached: 0.000464 MB
+  Active: 3.15927 MB, Inactive: 6.54686 MB
+  ActiveAnon: 1.85324 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59824 MB
+  Dirty: 0.001088 MB, Writeback: 0 MB
+  AnonPages: 3.75045 MB, Mapped: 1.14924 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 3858.3 B/s (27.9945 pkt/s)
+  Send: 36000.4 B/s (26.9064 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 295.554 KB/s, IOPS: 35.9057, Latency: 0.421488 ms
+  Util: 0.801201%, IO_InProgress: 0
+  Reads: 228338, Writes: 729750, SectorsRead: 22041866, SectorsWritten: 51859042
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 295.554 KB/s, IOPS: 35.9057, Latency: 0.421488 ms
+  Util: 0.820983%, IO_InProgress: 0
+  Reads: 228070, Writes: 729748, SectorsRead: 22001216, SectorsWritten: 51859040
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 24, NET_TX: 0, NET_RX: 10, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 107, HRTIMER: 0, RCU: 16
+[CPU1] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 6, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 75, HRTIMER: 0, RCU: 18
+[CPU2] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 64, HRTIMER: 0, RCU: 15
+[CPU3] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 16
+[CPU4] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 53, HRTIMER: 0, RCU: 16
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 20
+========================================================
+
+BENCH,3573.97,1299.46,784,100327,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.68712%, User: 0.783913%, System: 0.817996%, Nice: 0%, Idle: 98.1766%, IOWait: 0.136333%, IRQ: 0%, SoftIRQ: 0.0852079%
+[cpu0] Total: 1.23077%, User: 0.410256%, System: 0.717949%, Nice: 0%, Idle: 98.5641%, IOWait: 0.205128%, IRQ: 0%, SoftIRQ: 0.102564%
+[cpu1] Total: 1.43296%, User: 0.614125%, System: 0.716479%, Nice: 0%, Idle: 98.567%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu2] Total: 1.64103%, User: 0.717949%, System: 0.820513%, Nice: 0%, Idle: 97.8462%, IOWait: 0.512821%, IRQ: 0%, SoftIRQ: 0.102564%
+[cpu3] Total: 2.14067%, User: 1.1213%, System: 0.917431%, Nice: 0%, Idle: 97.8593%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.101937%
+[cpu4] Total: 1.42421%, User: 0.712106%, System: 0.712106%, Nice: 0%, Idle: 98.4741%, IOWait: 0.101729%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 2.25179%, User: 1.1259%, System: 1.02354%, Nice: 0%, Idle: 97.7482%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102354%
+
+--- CPU Load ---
+[Load] 1min: 0.12, 5min: 0.29, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0891%
+  Total: 12.2057 MB, Free: 1.5783 MB, Avail: 7.80078 MB
+  Buffers: 0.622276 MB, Cached: 5.36186 MB, SwapCached: 0.000464 MB
+  Active: 3.16061 MB, Inactive: 6.54717 MB
+  ActiveAnon: 1.85458 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59856 MB
+  Dirty: 0.001116 MB, Writeback: 0 MB
+  AnonPages: 3.75167 MB, Mapped: 1.14928 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 1643.38 B/s (19.8462 pkt/s)
+  Send: 25841.5 B/s (19.7474 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 227.899 KB/s, IOPS: 25.772, Latency: 0.911877 ms
+  Util: 0.839317%, IO_InProgress: 0
+  Reads: 228338, Writes: 730011, SectorsRead: 22041866, SectorsWritten: 51863658
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 227.899 KB/s, IOPS: 25.772, Latency: 0.908046 ms
+  Util: 0.849191%, IO_InProgress: 0
+  Reads: 228070, Writes: 730009, SectorsRead: 22001216, SectorsWritten: 51863656
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 20, NET_TX: 0, NET_RX: 7, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 104, HRTIMER: 0, RCU: 14
+[CPU1] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 72, HRTIMER: 0, RCU: 18
+[CPU2] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 15
+[CPU3] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 13
+[CPU4] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 56, HRTIMER: 0, RCU: 13
+[CPU5] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 63, HRTIMER: 0, RCU: 16
+========================================================
+
+BENCH,1985.88,740.168,789,88053.6,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.05269%, User: 1.04345%, System: 0.95792%, Nice: 0%, Idle: 97.8276%, IOWait: 0.11974%, IRQ: 0%, SoftIRQ: 0.0513171%
+[cpu0] Total: 1.64948%, User: 0.721649%, System: 0.824742%, Nice: 0%, Idle: 98.0412%, IOWait: 0.309278%, IRQ: 0%, SoftIRQ: 0.103093%
+[cpu1] Total: 2.36382%, User: 1.2333%, System: 1.13052%, Nice: 0%, Idle: 97.6362%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 1.94672%, User: 1.02459%, System: 0.922131%, Nice: 0%, Idle: 98.0533%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 2.14944%, User: 1.3306%, System: 0.818833%, Nice: 0%, Idle: 97.7482%, IOWait: 0.102354%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 2.04708%, User: 1.1259%, System: 0.818833%, Nice: 0%, Idle: 97.7482%, IOWait: 0.204708%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu5] Total: 2.15827%, User: 0.822199%, System: 1.2333%, Nice: 0%, Idle: 97.739%, IOWait: 0.102775%, IRQ: 0%, SoftIRQ: 0.102775%
+
+--- CPU Load ---
+[Load] 1min: 0.1, 5min: 0.28, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0551%
+  Total: 12.2057 MB, Free: 1.58216 MB, Avail: 7.80493 MB
+  Buffers: 0.622348 MB, Cached: 5.36208 MB, SwapCached: 0.000464 MB
+  Active: 3.15728 MB, Inactive: 6.54746 MB
+  ActiveAnon: 1.85125 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59885 MB
+  Dirty: 8e-05 MB, Writeback: 0 MB
+  AnonPages: 3.74858 MB, Mapped: 1.14922 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 3124.31 B/s (28.4964 pkt/s)
+  Send: 36099 B/s (27.7048 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 325.733 KB/s, IOPS: 21.7683, Latency: 0.713636 ms
+  Util: 0.880628%, IO_InProgress: 0
+  Reads: 228338, Writes: 730231, SectorsRead: 22041866, SectorsWritten: 51870242
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 325.733 KB/s, IOPS: 21.7683, Latency: 0.718182 ms
+  Util: 0.880628%, IO_InProgress: 0
+  Reads: 228070, Writes: 730229, SectorsRead: 22001216, SectorsWritten: 51870240
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 10, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 122, HRTIMER: 0, RCU: 21
+[CPU1] HI: 0, TIMER: 17, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 72, HRTIMER: 0, RCU: 15
+[CPU2] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 65, HRTIMER: 0, RCU: 18
+[CPU3] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 17
+[CPU4] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 19
+[CPU5] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 56, HRTIMER: 0, RCU: 22
+========================================================
+
+BENCH,354.584,139.625,784,58095.2,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.69144%, User: 0.871348%, System: 0.785922%, Nice: 0%, Idle: 98.2231%, IOWait: 0.0854263%, IRQ: 0%, SoftIRQ: 0.0341705%
+[cpu0] Total: 1.6444%, User: 0.822199%, System: 0.822199%, Nice: 0%, Idle: 98.1501%, IOWait: 0.20555%, IRQ: 0%, SoftIRQ: 0%
+[cpu1] Total: 1.22574%, User: 0.61287%, System: 0.61287%, Nice: 0%, Idle: 98.6721%, IOWait: 0.102145%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 1.32789%, User: 0.61287%, System: 0.61287%, Nice: 0%, Idle: 98.57%, IOWait: 0.102145%, IRQ: 0%, SoftIRQ: 0.102145%
+[cpu3] Total: 2.45399%, User: 1.32924%, System: 1.02249%, Nice: 0%, Idle: 97.4438%, IOWait: 0.102249%, IRQ: 0%, SoftIRQ: 0.102249%
+[cpu4] Total: 1.84995%, User: 1.02775%, System: 0.822199%, Nice: 0%, Idle: 98.1501%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 1.64779%, User: 0.823893%, System: 0.823893%, Nice: 0%, Idle: 98.3522%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.09, 5min: 0.27, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0752%
+  Total: 12.2057 MB, Free: 1.5793 MB, Avail: 7.80248 MB
+  Buffers: 0.622488 MB, Cached: 5.36235 MB, SwapCached: 0.000464 MB
+  Active: 3.15844 MB, Inactive: 6.54787 MB
+  ActiveAnon: 1.85241 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59926 MB
+  Dirty: 0.000444 MB, Writeback: 0 MB
+  AnonPages: 3.74977 MB, Mapped: 1.14922 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 15466.7 B/s (33.0806 pkt/s)
+  Send: 26652.7 B/s (26.9399 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 233.346 KB/s, IOPS: 18.6202, Latency: 0.393617 ms
+  Util: 0.653687%, IO_InProgress: 0
+  Reads: 228338, Writes: 730419, SectorsRead: 22041866, SectorsWritten: 51874954
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 233.346 KB/s, IOPS: 18.6202, Latency: 0.388298 ms
+  Util: 0.653687%, IO_InProgress: 0
+  Reads: 228070, Writes: 730417, SectorsRead: 22001216, SectorsWritten: 51874952
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 21, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 108, HRTIMER: 0, RCU: 15
+[CPU1] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 71, HRTIMER: 0, RCU: 14
+[CPU2] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 11
+[CPU3] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 55, HRTIMER: 0, RCU: 16
+[CPU4] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 60, HRTIMER: 0, RCU: 15
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 16
+========================================================
+
+BENCH,316.5,326.916,779,91059.3,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.25834%, User: 1.04363%, System: 1.14628%, Nice: 0%, Idle: 97.6561%, IOWait: 0.0855432%, IRQ: 0%, SoftIRQ: 0.0684346%
+[cpu0] Total: 1.75077%, User: 0.720906%, System: 0.92688%, Nice: 0%, Idle: 98.1462%, IOWait: 0.102987%, IRQ: 0%, SoftIRQ: 0.102987%
+[cpu1] Total: 2.16049%, User: 0.925926%, System: 1.13169%, Nice: 0%, Idle: 97.6337%, IOWait: 0.205761%, IRQ: 0%, SoftIRQ: 0.102881%
+[cpu2] Total: 2.45902%, User: 1.33197%, System: 1.12705%, Nice: 0%, Idle: 97.541%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 1.7418%, User: 0.717213%, System: 1.02459%, Nice: 0%, Idle: 98.2582%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 2.67215%, User: 1.33607%, System: 1.2333%, Nice: 0%, Idle: 97.2251%, IOWait: 0.102775%, IRQ: 0%, SoftIRQ: 0.102775%
+[cpu5] Total: 2.76356%, User: 1.22825%, System: 1.43296%, Nice: 0%, Idle: 97.1341%, IOWait: 0.102354%, IRQ: 0%, SoftIRQ: 0.102354%
+
+--- CPU Load ---
+[Load] 1min: 0.23, 5min: 0.29, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0828%
+  Total: 12.2057 MB, Free: 1.57803 MB, Avail: 7.80155 MB
+  Buffers: 0.622604 MB, Cached: 5.36257 MB, SwapCached: 0.000464 MB
+  Active: 3.1582 MB, Inactive: 6.54821 MB
+  ActiveAnon: 1.85217 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.5996 MB
+  Dirty: 0.001268 MB, Writeback: 0 MB
+  AnonPages: 3.7495 MB, Mapped: 1.14923 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 5167.69 B/s (31.4838 pkt/s)
+  Send: 36748.8 B/s (29.5037 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 217.02 KB/s, IOPS: 19.9001, Latency: 0.358209 ms
+  Util: 0.613833%, IO_InProgress: 0
+  Reads: 228338, Writes: 730620, SectorsRead: 22041866, SectorsWritten: 51879338
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 217.02 KB/s, IOPS: 19.9001, Latency: 0.358209 ms
+  Util: 0.613833%, IO_InProgress: 0
+  Reads: 228070, Writes: 730618, SectorsRead: 22001216, SectorsWritten: 51879336
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 24, NET_TX: 0, NET_RX: 14, BLOCK: 0, IRQ_POLL: 0, TASKLET: 1, SCHED: 124, HRTIMER: 0, RCU: 19
+[CPU1] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 79, HRTIMER: 0, RCU: 23
+[CPU2] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 65, HRTIMER: 0, RCU: 28
+[CPU3] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 21
+[CPU4] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 60, HRTIMER: 0, RCU: 25
+[CPU5] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 28
+========================================================
+
+BENCH,598.541,732.749,794,92532.1,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.928%, User: 0.921344%, System: 0.938406%, Nice: 0%, Idle: 97.9696%, IOWait: 0.102372%, IRQ: 0%, SoftIRQ: 0.0682477%
+[cpu0] Total: 1.74002%, User: 0.716479%, System: 0.921187%, Nice: 0%, Idle: 98.26%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu1] Total: 1.74538%, User: 0.821355%, System: 0.924025%, Nice: 0%, Idle: 98.0493%, IOWait: 0.205339%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 2.04499%, User: 1.02249%, System: 0.920245%, Nice: 0%, Idle: 97.955%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102249%
+[cpu3] Total: 2.45399%, User: 1.22699%, System: 1.12474%, Nice: 0%, Idle: 97.3415%, IOWait: 0.204499%, IRQ: 0%, SoftIRQ: 0.102249%
+[cpu4] Total: 1.52905%, User: 0.611621%, System: 0.815494%, Nice: 0%, Idle: 98.2671%, IOWait: 0.203874%, IRQ: 0%, SoftIRQ: 0.101937%
+[cpu5] Total: 2.0555%, User: 1.13052%, System: 0.924974%, Nice: 0%, Idle: 97.9445%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.27, 5min: 0.3, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.1347%
+  Total: 12.2057 MB, Free: 1.57136 MB, Avail: 7.79521 MB
+  Buffers: 0.622716 MB, Cached: 5.36278 MB, SwapCached: 0.000464 MB
+  Active: 3.15978 MB, Inactive: 6.54854 MB
+  ActiveAnon: 1.85375 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.59993 MB
+  Dirty: 0.00162 MB, Writeback: 0 MB
+  AnonPages: 3.75101 MB, Mapped: 1.14923 MB
+  KReclaimable: 0.533988 MB, SReclaimable: 0.533988 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2097.85 B/s (22.305 pkt/s)
+  Send: 26588.8 B/s (21.6141 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 213.576 KB/s, IOPS: 21.2194, Latency: 0.511628 ms
+  Util: 0.76982%, IO_InProgress: 0
+  Reads: 228338, Writes: 730835, SectorsRead: 22041866, SectorsWritten: 51883666
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 213.576 KB/s, IOPS: 21.2194, Latency: 0.511628 ms
+  Util: 0.779689%, IO_InProgress: 0
+  Reads: 228070, Writes: 730833, SectorsRead: 22001216, SectorsWritten: 51883664
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 21, NET_TX: 0, NET_RX: 9, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 111, HRTIMER: 0, RCU: 23
+[CPU1] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 73, HRTIMER: 0, RCU: 25
+[CPU2] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 62, HRTIMER: 0, RCU: 17
+[CPU3] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 24
+[CPU4] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 55, HRTIMER: 0, RCU: 19
+[CPU5] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 5, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 26
+========================================================
+
+BENCH,395.499,243.374,784,75318.4,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.98358%, User: 1.00889%, System: 0.923393%, Nice: 0%, Idle: 97.8796%, IOWait: 0.136799%, IRQ: 0%, SoftIRQ: 0.0512996%
+[cpu0] Total: 1.64948%, User: 0.618557%, System: 0.927835%, Nice: 0%, Idle: 98.2474%, IOWait: 0.103093%, IRQ: 0%, SoftIRQ: 0.103093%
+[cpu1] Total: 2.76639%, User: 1.53689%, System: 1.12705%, Nice: 0%, Idle: 97.0287%, IOWait: 0.204918%, IRQ: 0%, SoftIRQ: 0.102459%
+[cpu2] Total: 1.63599%, User: 0.817996%, System: 0.817996%, Nice: 0%, Idle: 98.1595%, IOWait: 0.204499%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 1.7418%, User: 1.02459%, System: 0.717213%, Nice: 0%, Idle: 98.0533%, IOWait: 0.204918%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 2.26337%, User: 1.13169%, System: 1.13169%, Nice: 0%, Idle: 97.6337%, IOWait: 0.102881%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 1.84426%, User: 0.922131%, System: 0.819672%, Nice: 0%, Idle: 98.1557%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102459%
+
+--- CPU Load ---
+[Load] 1min: 0.23, 5min: 0.29, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.095%
+  Total: 12.2057 MB, Free: 1.57583 MB, Avail: 7.80006 MB
+  Buffers: 0.622868 MB, Cached: 5.363 MB, SwapCached: 0.000464 MB
+  Active: 3.15992 MB, Inactive: 6.54891 MB
+  ActiveAnon: 1.85389 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.6003 MB
+  Dirty: 0.0007 MB, Writeback: 0 MB
+  AnonPages: 3.75129 MB, Mapped: 1.14924 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2769.19 B/s (29.6933 pkt/s)
+  Send: 36771.9 B/s (28.8025 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 458.856 KB/s, IOPS: 42.0651, Latency: 0.96 ms
+  Util: 1.13823%, IO_InProgress: 0
+  Reads: 228338, Writes: 731260, SectorsRead: 22041866, SectorsWritten: 51892938
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 458.856 KB/s, IOPS: 42.0651, Latency: 0.96 ms
+  Util: 1.13823%, IO_InProgress: 0
+  Reads: 228070, Writes: 731258, SectorsRead: 22001216, SectorsWritten: 51892936
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 23, NET_TX: 0, NET_RX: 14, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 102, HRTIMER: 0, RCU: 21
+[CPU1] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 69, HRTIMER: 0, RCU: 25
+[CPU2] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 63, HRTIMER: 0, RCU: 27
+[CPU3] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 56, HRTIMER: 0, RCU: 21
+[CPU4] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 67, HRTIMER: 0, RCU: 22
+[CPU5] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 19
+========================================================
+
+BENCH,3940.41,453.04,789,82246.1,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.38914%, User: 1.18597%, System: 1.11722%, Nice: 0%, Idle: 97.4734%, IOWait: 0.137504%, IRQ: 0%, SoftIRQ: 0.0859402%
+[cpu0] Total: 2.27508%, User: 1.03413%, System: 1.13754%, Nice: 0%, Idle: 97.7249%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.103413%
+[cpu1] Total: 2.36382%, User: 1.13052%, System: 1.2333%, Nice: 0%, Idle: 97.3279%, IOWait: 0.308325%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 2.99897%, User: 1.55119%, System: 1.34436%, Nice: 0%, Idle: 97.001%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.103413%
+[cpu3] Total: 2.48447%, User: 1.13872%, System: 1.24224%, Nice: 0%, Idle: 97.5155%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.10352%
+[cpu4] Total: 1.84237%, User: 0.921187%, System: 0.818833%, Nice: 0%, Idle: 97.9529%, IOWait: 0.204708%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu5] Total: 2.37603%, User: 1.34298%, System: 0.929752%, Nice: 0%, Idle: 97.314%, IOWait: 0.309917%, IRQ: 0%, SoftIRQ: 0.103306%
+
+--- CPU Load ---
+[Load] 1min: 0.19, 5min: 0.28, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0494%
+  Total: 12.2057 MB, Free: 1.58109 MB, Avail: 7.80562 MB
+  Buffers: 0.622956 MB, Cached: 5.36322 MB, SwapCached: 0.000464 MB
+  Active: 3.15756 MB, Inactive: 6.54921 MB
+  ActiveAnon: 1.85153 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.6006 MB
+  Dirty: 0.000468 MB, Writeback: 0 MB
+  AnonPages: 3.74892 MB, Mapped: 1.14924 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2179.21 B/s (26.7036 pkt/s)
+  Send: 35949.8 B/s (26.5058 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 254.379 KB/s, IOPS: 29.4732, Latency: 0.550336 ms
+  Util: 0.92969%, IO_InProgress: 0
+  Reads: 228338, Writes: 731558, SectorsRead: 22041866, SectorsWritten: 51898082
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 254.379 KB/s, IOPS: 29.4732, Latency: 0.550336 ms
+  Util: 0.959361%, IO_InProgress: 0
+  Reads: 228070, Writes: 731556, SectorsRead: 22001216, SectorsWritten: 51898080
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 22, NET_TX: 0, NET_RX: 10, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 121, HRTIMER: 0, RCU: 24
+[CPU1] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 76, HRTIMER: 0, RCU: 22
+[CPU2] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 66, HRTIMER: 0, RCU: 23
+[CPU3] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 21
+[CPU4] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 62, HRTIMER: 0, RCU: 19
+[CPU5] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 18
+========================================================
+
+BENCH,266.291,157.666,789,86540.1,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.77687%, User: 0.803007%, System: 0.888433%, Nice: 0%, Idle: 98.1206%, IOWait: 0.102512%, IRQ: 0%, SoftIRQ: 0.0854263%
+[cpu0] Total: 1.74538%, User: 0.821355%, System: 0.821355%, Nice: 0%, Idle: 98.2546%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102669%
+[cpu1] Total: 1.42857%, User: 0.612245%, System: 0.714286%, Nice: 0%, Idle: 98.3673%, IOWait: 0.204082%, IRQ: 0%, SoftIRQ: 0.102041%
+[cpu2] Total: 1.43003%, User: 0.715015%, System: 0.715015%, Nice: 0%, Idle: 98.2635%, IOWait: 0.306435%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 1.54639%, User: 0.721649%, System: 0.721649%, Nice: 0%, Idle: 98.4536%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.103093%
+[cpu4] Total: 2.25179%, User: 0.921187%, System: 1.22825%, Nice: 0%, Idle: 97.6459%, IOWait: 0.102354%, IRQ: 0%, SoftIRQ: 0.102354%
+[cpu5] Total: 2.26105%, User: 1.02775%, System: 1.13052%, Nice: 0%, Idle: 97.739%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102775%
+
+--- CPU Load ---
+[Load] 1min: 0.16, 5min: 0.27, 15min: 0.33
+
+--- Memory Info ---
+[Memory] Used: 36.075%
+  Total: 12.2057 MB, Free: 1.57763 MB, Avail: 7.8025 MB
+  Buffers: 0.62304 MB, Cached: 5.36347 MB, SwapCached: 0.000464 MB
+  Active: 3.15885 MB, Inactive: 6.54954 MB
+  ActiveAnon: 1.85282 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.60093 MB
+  Dirty: 0.000788 MB, Writeback: 0 MB
+  AnonPages: 3.75008 MB, Mapped: 1.14944 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2190.45 B/s (24.3383 pkt/s)
+  Send: 31070.4 B/s (24.1405 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 2.37447 KB/s, IOPS: 0.296809, Latency: 1 ms
+  Write: 224.783 KB/s, IOPS: 20.4798, Latency: 0.483092 ms
+  Util: 0.910214%, IO_InProgress: 0
+  Reads: 228341, Writes: 731765, SectorsRead: 22041914, SectorsWritten: 51902626
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 2.37447 KB/s, IOPS: 0.296809, Latency: 0.666667 ms
+  Write: 224.783 KB/s, IOPS: 20.4798, Latency: 0.487923 ms
+  Util: 0.920108%, IO_InProgress: 0
+  Reads: 228073, Writes: 731763, SectorsRead: 22001264, SectorsWritten: 51902624
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 22, NET_TX: 0, NET_RX: 13, BLOCK: 0, IRQ_POLL: 0, TASKLET: 1, SCHED: 112, HRTIMER: 0, RCU: 20
+[CPU1] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 60, HRTIMER: 0, RCU: 20
+[CPU2] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 15
+[CPU3] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 15
+[CPU4] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 17
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 61, HRTIMER: 0, RCU: 21
+========================================================
+
+BENCH,475.456,171.875,849,63282.6,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 3.91416%, User: 2.84979%, System: 1.03004%, Nice: 0%, Idle: 95.9313%, IOWait: 0.154506%, IRQ: 0%, SoftIRQ: 0.0343348%
+[cpu0] Total: 3.93375%, User: 3.00207%, System: 0.828157%, Nice: 0%, Idle: 95.9627%, IOWait: 0.10352%, IRQ: 0%, SoftIRQ: 0.10352%
+[cpu1] Total: 3.88946%, User: 3.07062%, System: 0.818833%, Nice: 0%, Idle: 96.0082%, IOWait: 0.102354%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 4.30328%, User: 2.97131%, System: 1.22951%, Nice: 0%, Idle: 95.4918%, IOWait: 0.204918%, IRQ: 0%, SoftIRQ: 0.102459%
+[cpu3] Total: 3.57143%, User: 2.65306%, System: 0.918367%, Nice: 0%, Idle: 96.4286%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 3.10881%, User: 1.86528%, System: 1.24352%, Nice: 0%, Idle: 96.5803%, IOWait: 0.310881%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 4.68262%, User: 3.53798%, System: 1.14464%, Nice: 0%, Idle: 95.1093%, IOWait: 0.208117%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.29, 5min: 0.29, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0668%
+  Total: 12.2057 MB, Free: 1.57832 MB, Avail: 7.8035 MB
+  Buffers: 0.623124 MB, Cached: 5.3637 MB, SwapCached: 0.000464 MB
+  Active: 3.15886 MB, Inactive: 6.54986 MB
+  ActiveAnon: 1.85283 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.60124 MB
+  Dirty: 9.2e-05 MB, Writeback: 0 MB
+  AnonPages: 3.75021 MB, Mapped: 1.14924 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 2478.38 B/s (21.7923 pkt/s)
+  Send: 26493.5 B/s (21.3961 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 295.187 KB/s, IOPS: 21.6933, Latency: 1.53881 ms
+  Util: 1.09952%, IO_InProgress: 0
+  Reads: 228341, Writes: 731984, SectorsRead: 22041914, SectorsWritten: 51908586
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 295.187 KB/s, IOPS: 21.6933, Latency: 1.53881 ms
+  Util: 1.10943%, IO_InProgress: 0
+  Reads: 228073, Writes: 731982, SectorsRead: 22001264, SectorsWritten: 51908584
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 21, NET_TX: 0, NET_RX: 9, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 118, HRTIMER: 0, RCU: 18
+[CPU1] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 67, HRTIMER: 0, RCU: 21
+[CPU2] HI: 0, TIMER: 11, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 62, HRTIMER: 0, RCU: 20
+[CPU3] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 60, HRTIMER: 0, RCU: 16
+[CPU4] HI: 0, TIMER: 15, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 66, HRTIMER: 0, RCU: 16
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 1, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 65, HRTIMER: 0, RCU: 18
+========================================================
+
+BENCH,224.457,152.458,784,78447.9,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 2.22527%, User: 1.09552%, System: 1.0784%, Nice: 0%, Idle: 97.7063%, IOWait: 0.0684697%, IRQ: 0%, SoftIRQ: 0.0513523%
+[cpu0] Total: 2.37113%, User: 1.13402%, System: 1.13402%, Nice: 0%, Idle: 97.5258%, IOWait: 0.103093%, IRQ: 0%, SoftIRQ: 0.103093%
+[cpu1] Total: 2.26105%, User: 0.924974%, System: 1.2333%, Nice: 0%, Idle: 97.739%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102775%
+[cpu2] Total: 2.4666%, User: 1.33607%, System: 1.13052%, Nice: 0%, Idle: 97.3279%, IOWait: 0.20555%, IRQ: 0%, SoftIRQ: 0%
+[cpu3] Total: 2.45399%, User: 1.22699%, System: 1.22699%, Nice: 0%, Idle: 97.4438%, IOWait: 0.102249%, IRQ: 0%, SoftIRQ: 0%
+[cpu4] Total: 1.84426%, User: 1.02459%, System: 0.819672%, Nice: 0%, Idle: 98.1557%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0%
+[cpu5] Total: 1.95473%, User: 0.925926%, System: 0.925926%, Nice: 0%, Idle: 98.0453%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102881%
+
+--- CPU Load ---
+[Load] 1min: 0.24, 5min: 0.28, 15min: 0.34
+
+--- Memory Info ---
+[Memory] Used: 36.0853%
+  Total: 12.2057 MB, Free: 1.57578 MB, Avail: 7.80124 MB
+  Buffers: 0.623204 MB, Cached: 5.3639 MB, SwapCached: 0.000464 MB
+  Active: 3.15972 MB, Inactive: 6.55014 MB
+  ActiveAnon: 1.85369 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.60153 MB
+  Dirty: 0.00098 MB, Writeback: 0 MB
+  AnonPages: 3.75086 MB, Mapped: 1.14964 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 4938.91 B/s (31.9023 pkt/s)
+  Send: 37104.4 B/s (30.3171 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 202.113 KB/s, IOPS: 18.2298, Latency: 0.391304 ms
+  Util: 0.594451%, IO_InProgress: 0
+  Reads: 228341, Writes: 732168, SectorsRead: 22041914, SectorsWritten: 51912666
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 202.113 KB/s, IOPS: 18.2298, Latency: 0.38587 ms
+  Util: 0.594451%, IO_InProgress: 0
+  Reads: 228073, Writes: 732166, SectorsRead: 22001264, SectorsWritten: 51912664
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 22, NET_TX: 0, NET_RX: 14, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 115, HRTIMER: 0, RCU: 31
+[CPU1] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 73, HRTIMER: 0, RCU: 32
+[CPU2] HI: 0, TIMER: 16, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 72, HRTIMER: 0, RCU: 22
+[CPU3] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 4, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 26
+[CPU4] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 28
+[CPU5] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 30
+========================================================
+
+BENCH,807.954,243.915,779,72128.9,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<
+
+================== Collected Metrics ==================
+[Host] Hostname: monitor-vm, IP: 192.0.2.10
+
+--- CPU Statistics ---
+[cpu] Total: 1.81321%, User: 0.95792%, System: 0.786863%, Nice: 0%, Idle: 98.0328%, IOWait: 0.153951%, IRQ: 0%, SoftIRQ: 0.0684229%
+[cpu0] Total: 1.65119%, User: 0.928793%, System: 0.619195%, Nice: 0%, Idle: 98.0392%, IOWait: 0.309598%, IRQ: 0%, SoftIRQ: 0.103199%
+[cpu1] Total: 1.33607%, User: 0.719424%, System: 0.61665%, Nice: 0%, Idle: 98.4584%, IOWait: 0.20555%, IRQ: 0%, SoftIRQ: 0%
+[cpu2] Total: 1.94274%, User: 0.920245%, System: 0.920245%, Nice: 0%, Idle: 97.8528%, IOWait: 0.204499%, IRQ: 0%, SoftIRQ: 0.102249%
+[cpu3] Total: 1.94872%, User: 1.12821%, System: 0.717949%, Nice: 0%, Idle: 98.0513%, IOWait: 0%, IRQ: 0%, SoftIRQ: 0.102564%
+[cpu4] Total: 2.04082%, User: 0.918367%, System: 1.02041%, Nice: 0%, Idle: 97.8571%, IOWait: 0.102041%, IRQ: 0%, SoftIRQ: 0.102041%
+[cpu5] Total: 1.95675%, User: 1.13285%, System: 0.823893%, Nice: 0%, Idle: 97.9403%, IOWait: 0.102987%, IRQ: 0%, SoftIRQ: 0%
+
+--- CPU Load ---
+[Load] 1min: 0.2, 5min: 0.27, 15min: 0.33
+
+--- Memory Info ---
+[Memory] Used: 36.0687%
+  Total: 12.2057 MB, Free: 1.57746 MB, Avail: 7.80326 MB
+  Buffers: 0.623332 MB, Cached: 5.36411 MB, SwapCached: 0.000464 MB
+  Active: 3.15694 MB, Inactive: 6.55048 MB
+  ActiveAnon: 1.85091 MB, InactiveAnon: 1.94861 MB
+  ActiveFile: 1.30603 MB, InactiveFile: 4.60187 MB
+  Dirty: 0.001276 MB, Writeback: 0 MB
+  AnonPages: 3.7483 MB, Mapped: 1.14925 MB
+  KReclaimable: 0.534 MB, SReclaimable: 0.534 MB, SUnreclaim: 0.205252 MB
+
+--- Network Info ---
+[enp0s1]
+  Recv: 1663.73 B/s (20.4029 pkt/s)
+  Send: 25863.3 B/s (20.1058 pkt/s)
+  Errors(in/out): 0/0, Drops(in/out): 0/0
+
+--- Disk Info ---
+[vda]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 203.633 KB/s, IOPS: 19.5115, Latency: 0.568528 ms
+  Util: 0.921101%, IO_InProgress: 0
+  Reads: 228341, Writes: 732365, SectorsRead: 22041914, SectorsWritten: 51916778
+[vda1]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Util: 0%, IO_InProgress: 0
+  Reads: 159, Writes: 2, SectorsRead: 36274, SectorsWritten: 2
+[vda2]
+  Read: 0 KB/s, IOPS: 0, Latency: 0 ms
+  Write: 203.633 KB/s, IOPS: 19.5115, Latency: 0.568528 ms
+  Util: 0.970623%, IO_InProgress: 0
+  Reads: 228073, Writes: 732363, SectorsRead: 22001264, SectorsWritten: 51916776
+
+--- SoftIRQ Info ---
+[CPU0] HI: 0, TIMER: 21, NET_TX: 0, NET_RX: 9, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 109, HRTIMER: 0, RCU: 18
+[CPU1] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 77, HRTIMER: 0, RCU: 17
+[CPU2] HI: 0, TIMER: 13, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 59, HRTIMER: 0, RCU: 17
+[CPU3] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 2, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 14
+[CPU4] HI: 0, TIMER: 14, NET_TX: 0, NET_RX: 0, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 58, HRTIMER: 0, RCU: 13
+[CPU5] HI: 0, TIMER: 12, NET_TX: 0, NET_RX: 3, BLOCK: 0, IRQ_POLL: 0, TASKLET: 0, SCHED: 57, HRTIMER: 0, RCU: 17
+========================================================
+
+BENCH,3545.6,922.036,789,102524,1
+>>> Pushed monitor data to 127.0.0.1:50051 successfully <<<

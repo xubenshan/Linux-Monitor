@@ -1,0 +1,35 @@
+2026-12-12T15:13:08,748983806+08:00
+git before and after identical
+status before and after identical
+files before and after identical
+629 logs/files-after.sha256
+557
+port 50051 after shutdown
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+live processes named worker, manager, mysqld
+mysql     284830 mysqld
+vm-user      1328055 mysqld
+Id=mysql.service
+ActiveState=active
+SubState=running
+Id=monitor-manager.service
+ActiveState=inactive
+SubState=dead
+Id=monitor-worker.service
+ActiveState=inactive
+SubState=dead
+Id=monitor-kmods.service
+ActiveState=inactive
+SubState=dead
+No monitor modules listed
+BUILD_MANAGER:BOOL=ON
+CMAKE_BUILD_TYPE:STRING=Release
+ENABLE_EBPF:BOOL=OFF
+ENABLE_MYSQL:BOOL=ON
+build/worker/CMakeFiles/worker.dir/flags.make:CXX_DEFINES =
+build/worker/CMakeFiles/worker.dir/flags.make:CXX_FLAGS = -O3 -DNDEBUG -std=gnu++17 -pthread
+build/manager/CMakeFiles/manager.dir/flags.make:CXX_DEFINES = -DENABLE_MYSQL=1
+build/manager/CMakeFiles/manager.dir/flags.make:CXX_FLAGS = -O3 -DNDEBUG -std=gnu++17 -pthread
+fee47caf264330963d57afe8ea7d0de5ad4781fd782e7bc91dbf25ef721c1c11  build/worker/worker
+45e831591de1c40e07989ad6572fa2009d03942eb31d0f09900a76b4a852ea79  build/manager/manager
+2de62e2c4d4b04b169e9e45a58faf15cfc5f26ff80df8a75dc9dba2d70166411  build/manager/query_client

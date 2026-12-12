@@ -1,0 +1,191 @@
+{
+  "wall_ns": 1797059430162184567,
+  "data": {
+    "name": "monitor-vm",
+    "hostInfo": {
+      "hostname": "monitor-vm",
+      "ipAddress": "192.0.2.10"
+    },
+    "softIrq": [
+      {
+        "cpu": "CPU0",
+        "timer": 26,
+        "netRx": 11,
+        "sched": 120,
+        "rcu": 32
+      },
+      {
+        "cpu": "CPU1",
+        "timer": 16,
+        "sched": 84,
+        "rcu": 30
+      },
+      {
+        "cpu": "CPU2",
+        "timer": 15,
+        "netRx": 6,
+        "sched": 66,
+        "rcu": 29
+      },
+      {
+        "cpu": "CPU3",
+        "timer": 14,
+        "netRx": 3,
+        "sched": 64,
+        "rcu": 30
+      },
+      {
+        "cpu": "CPU4",
+        "timer": 14,
+        "netRx": 4,
+        "sched": 57,
+        "rcu": 31
+      },
+      {
+        "cpu": "CPU5",
+        "timer": 18,
+        "netRx": 3,
+        "sched": 60,
+        "rcu": 27
+      }
+    ],
+    "cpuLoad": {
+      "loadAvg1": 0.17,
+      "loadAvg3": 0.31,
+      "loadAvg15": 0.35
+    },
+    "cpuStat": [
+      {
+        "cpuName": "cpu",
+        "cpuPercent": 2.28747,
+        "usrPercent": 1.19494712,
+        "systemPercent": 1.04131103,
+        "idlePercent": 97.6101074,
+        "ioWaitPercent": 0.102424033,
+        "softIrqPercent": 0.0512120165
+      },
+      {
+        "cpuName": "cpu0",
+        "cpuPercent": 1.9527235,
+        "usrPercent": 0.822199404,
+        "systemPercent": 1.02774918,
+        "idlePercent": 97.9445,
+        "ioWaitPercent": 0.102774926,
+        "softIrqPercent": 0.102774926
+      },
+      {
+        "cpuName": "cpu1",
+        "cpuPercent": 2.25179124,
+        "usrPercent": 1.22824979,
+        "systemPercent": 1.02354145,
+        "idlePercent": 97.6458511,
+        "ioWaitPercent": 0.102354147
+      },
+      {
+        "cpuName": "cpu2",
+        "cpuPercent": 2.65306115,
+        "usrPercent": 1.53061223,
+        "systemPercent": 1.02040815,
+        "idlePercent": 97.2448959,
+        "ioWaitPercent": 0.10204082,
+        "softIrqPercent": 0.10204082
+      },
+      {
+        "cpuName": "cpu3",
+        "cpuPercent": 2.87474322,
+        "usrPercent": 1.74537992,
+        "systemPercent": 1.12936342,
+        "idlePercent": 97.0225906,
+        "ioWaitPercent": 0.102669403
+      },
+      {
+        "cpuName": "cpu4",
+        "cpuPercent": 2.14285707,
+        "usrPercent": 1.02040815,
+        "systemPercent": 1.12244892,
+        "idlePercent": 97.8571396
+      },
+      {
+        "cpuName": "cpu5",
+        "cpuPercent": 1.84804928,
+        "usrPercent": 0.821355224,
+        "systemPercent": 0.924024642,
+        "idlePercent": 97.9466095,
+        "ioWaitPercent": 0.205338806,
+        "softIrqPercent": 0.102669403
+      }
+    ],
+    "memInfo": {
+      "total": 12.2057076,
+      "free": 1.57922804,
+      "avail": 7.80106401,
+      "buffers": 0.62206,
+      "cached": 5.36142778,
+      "swapCached": 0.000464,
+      "active": 3.15711188,
+      "inactive": 6.54652786,
+      "activeAnon": 1.85108399,
+      "inactiveAnon": 1.94861197,
+      "activeFile": 1.30602801,
+      "inactiveFile": 4.59791613,
+      "dirty": 0.001592,
+      "anonPages": 3.748492,
+      "mapped": 1.14922,
+      "kReclaimable": 0.533988,
+      "sReclaimable": 0.533988,
+      "sUnreclaim": 0.205252,
+      "usedPercent": 36.0867538
+    },
+    "netInfo": [
+      {
+        "name": "enp0s1",
+        "sendRate": 31615.1621,
+        "rcvRate": 2471.6333,
+        "sendPacketsRate": 25.6451015,
+        "rcvPacketsRate": 26.5362434
+      }
+    ],
+    "diskInfo": [
+      {
+        "name": "vda",
+        "reads": "228338",
+        "writes": "729387",
+        "sectorsRead": "22041866",
+        "sectorsWritten": "51853066",
+        "readTimeMs": "96089",
+        "writeTimeMs": "1533472",
+        "ioTimeMs": "591229",
+        "weightedIoTimeMs": "1792033",
+        "writeBytesPerSec": 221845.428683711,
+        "writeIops": 21.783411251721223,
+        "avgWriteLatencyMs": 0.5818181818181818,
+        "utilPercent": 0.8416317983619563
+      },
+      {
+        "name": "vda1",
+        "reads": "159",
+        "writes": "2",
+        "sectorsRead": "36274",
+        "sectorsWritten": "2",
+        "readTimeMs": "64",
+        "ioTimeMs": "29",
+        "weightedIoTimeMs": "65"
+      },
+      {
+        "name": "vda2",
+        "reads": "228070",
+        "writes": "729385",
+        "sectorsRead": "22001216",
+        "sectorsWritten": "51853064",
+        "readTimeMs": "95995",
+        "writeTimeMs": "1533472",
+        "ioTimeMs": "617156",
+        "weightedIoTimeMs": "1632499",
+        "writeBytesPerSec": 221845.428683711,
+        "writeIops": 21.783411251721223,
+        "avgWriteLatencyMs": 0.5863636363636363,
+        "utilPercent": 0.8515333489309206
+      }
+    ]
+  }
+}

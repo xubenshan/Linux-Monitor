@@ -9,6 +9,12 @@
 
 分布式服务器性能监控系统，采用 Push 模式架构，支持多服务器性能数据采集、存储和查询。基于内核模块和 eBPF 技术实现高效的系统指标采集。
 
+## 测试报告与原始数据
+
+[2026-12-12 单机 procfs 基线报告](reports/2026-12-12-procfs/report.md)记录了同一台 Ubuntu 虚拟机上的一个 Worker、一个 Manager 和 MySQL。预热后采样 132 秒，正式窗口的 13 条上报均已入库并通过查询核对。报告注明了采样时的源码状态与适用范围。
+
+[进程资源 CSV](reports/2026-12-12-procfs/resources.csv) · [上报间隔 CSV](reports/2026-12-12-procfs/intervals.csv) · [离线统计脚本](reports/2026-12-12-procfs/scripts/analyze.py) · [汇总 JSON](reports/2026-12-12-procfs/summary.json)
+
 ## ✨ 特性
 
 - 🚀 **高效采集** - 基于内核模块和 eBPF 的低开销数据采集

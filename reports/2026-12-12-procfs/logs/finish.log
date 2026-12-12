@@ -1,0 +1,8 @@
+2026-12-12T15:12:57.800039+08:00 server_disk_detail new rows 48
+2026-12-12T15:12:57.825057+08:00 server_softirq_detail new rows 96
+2026-12-12T15:12:57.828941+08:00 query-only manager PID 1375919
+2026-12-12T15:12:57.944367+08:00 LISTEN 0      4096   [::ffff:127.0.0.1]:50051 *:* users:(("manager",pid=1375919,fd=8))
+2026-12-12T15:12:57.944901+08:00 QueryPerformance $HOME/jianli/interview_baseline/build/manager/query_client 127.0.0.1:50051 monitor-vm_192.0.2.10 2026-12-12T15:10:23+08:00 2026-12-12T15:12:35+08:00 1 100
+2026-12-12T15:12:57.957964+08:00 query exit 0 ['Total: 13, page: 1, page size: 100']
+2026-12-12T15:12:57.961313+08:00 query-only manager stopped by SIGINT, exit -2
+2026-12-12T15:12:58.023906+08:00 All five table counts, maximum IDs and last timestamps unchanged by query

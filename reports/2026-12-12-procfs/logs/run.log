@@ -1,0 +1,35 @@
+2026-12-12T15:09:59.822351+08:00 preexisting local test database confirmed, initial max IDs {'server_performance': 21316, 'server_net_detail': 32777, 'server_mem_detail': 21316, 'server_disk_detail': 63942, 'server_softirq_detail': 127896}
+2026-12-12T15:09:59.822747+08:00 start  $HOME/jianli/interview_baseline/build/manager/manager 127.0.0.1:50051
+2026-12-12T15:09:59.823734+08:00 manager pid 1374071
+2026-12-12T15:09:59.867834+08:00 LISTEN 0      4096   [::ffff:127.0.0.1]:50051 *:* users:(("manager",pid=1374071,fd=8))
+2026-12-12T15:09:59.867988+08:00 start MONITOR_PROCFS=1 MONITOR_VALIDATION_FILE=$HOME/jianli/interview_baseline/metrics/worker.jsonl $HOME/jianli/interview_baseline/build/worker/worker 127.0.0.1:50051 10
+2026-12-12T15:09:59.868695+08:00 worker pid 1374086
+2026-12-12T15:09:59.868788+08:00 warmup 24
+2026-12-12T15:10:23.869760+08:00 Worker frames before measurement 3
+2026-12-12T15:10:23.870306+08:00 sample 0
+2026-12-12T15:10:53.883147+08:00 sample 30
+2026-12-12T15:11:23.872020+08:00 sample 60
+2026-12-12T15:11:53.872900+08:00 sample 90
+2026-12-12T15:12:23.875915+08:00 sample 120
+2026-12-12T15:12:35.871459+08:00 sample 132
+2026-12-12T15:12:36.602613+08:00 worker stopped after SIGINT 1374086 exit 0
+2026-12-12T15:12:36.688924+08:00 server_performance new rows 16
+2026-12-12T15:12:36.711720+08:00 server_net_detail new rows 16
+2026-12-12T15:12:36.736663+08:00 server_mem_detail new rows 16
+ERROR 1064 (42000) at line 2: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'reads,writes,util_percent FROM server_disk_detail WHERE id>63942 ORDER BY id' at line 1
+2026-12-12T15:12:36.765269+08:00 manager stopped after SIGINT 1374071 exit -2
+Traceback (most recent call last):
+  File "$HOME/jianli/interview_baseline/scripts/run.py", line 139, in <module>
+    gather(before)
+  File "$HOME/jianli/interview_baseline/scripts/run.py", line 28, in gather
+    newrows=sql(f"SELECT {cols} FROM {t} WHERE id>{before[t]} ORDER BY id")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/jianli/interview_baseline/scripts/run.py", line 14, in sql
+    return read(q)
+           ^^^^^^^
+  File "$HOME/jianli/interview_baseline/scripts/read_db.py", line 22, in read
+    return subprocess.run(cmd,input='START TRANSACTION READ ONLY;\n'+sql.rstrip('; \n')+';\nCOMMIT;\n',text=True,env=env,stdout=subprocess.PIPE,check=True,timeout=12).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mysql', '--no-defaults', '--connect-timeout=4', '--batch', '--skip-column-names', '--user=monitor', '--protocol=TCP', '--host=127.0.0.1', '--port=3306', 'monitor_db']' returned non-zero exit status 1.

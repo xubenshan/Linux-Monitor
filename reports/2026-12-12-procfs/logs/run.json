@@ -1,0 +1,14 @@
+{
+  "warmup_target_s": 24,
+  "duration_target_s": 132,
+  "sample_target_s": 1,
+  "push_target_s": 10,
+  "hz": 100,
+  "warmup_ns": 1797059399868784983,
+  "pids": {
+    "manager": 1374071,
+    "worker": 1374086
+  },
+  "start_ns": 1797059423869833196,
+  "end_ns": 1797059555872427120
+}

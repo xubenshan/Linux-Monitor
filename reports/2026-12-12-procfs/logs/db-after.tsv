@@ -1,0 +1,6 @@
+table	rows	max_id	last_time
+server_performance	21332	21332	2026-12-12 15:12:31
+server_net_detail	32793	32793	2026-12-12 15:12:31
+server_mem_detail	21332	21332	2026-12-12 15:12:31
+server_disk_detail	63990	63990	2026-12-12 15:12:31
+server_softirq_detail	127992	127992	2026-12-12 15:12:31

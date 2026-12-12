@@ -1,0 +1,7 @@
+*.csv -text
+*.tsv -text
+*.log -text
+*.jsonl -text
+*.json -text
+*.diff -text
+*.py text eol=lf

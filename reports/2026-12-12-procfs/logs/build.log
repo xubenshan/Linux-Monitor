@@ -1,0 +1,90 @@
++ umask 077
++ cd $HOME/jianli/monitor_system
++ R=$HOME/jianli/interview_baseline
++ test '!' -e $HOME/jianli/interview_baseline/build
++ date -Ins
+2026-12-12T15:07:24,064022981+08:00
++ cmake -S . -B $HOME/jianli/interview_baseline/build -DCMAKE_BUILD_TYPE=Release -DBUILD_MANAGER=ON -DENABLE_MYSQL=ON -DENABLE_EBPF=OFF
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Protobuf: /usr/lib/aarch64-linux-gnu/libprotobuf.so (found version "3.21.12")
+-- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.3")
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")
+-- Found c-ares: /usr/lib/aarch64-linux-gnu/cmake/c-ares/c-ares-config.cmake (found version "1.27.0")
+-- Found Threads: TRUE
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1")
+-- Found RE2 via pkg-config.
+-- Found RE2 via pkg-config.
+-- Found RE2 via pkg-config.
+-- Checking for module 'mysqlclient'
+--   Found mysqlclient, version 21.2.46
+-- MySQL support enabled
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/interview_baseline/build
+++ nproc
++ cmake --build $HOME/jianli/interview_baseline/build --parallel 6
+[  1%] Running cpp protocol buffer compiler on query_api.proto
+[  3%] Running grpc protocol buffer compiler on cpu_load.proto
+[  5%] Running cpp protocol buffer compiler on cpu_load.proto
+[  7%] Running grpc protocol buffer compiler on cpu_softirq.proto
+[  9%] Running cpp protocol buffer compiler on cpu_softirq.proto
+[ 11%] Running grpc protocol buffer compiler on cpu_stat.proto
+[ 12%] Running cpp protocol buffer compiler on cpu_stat.proto
+[ 14%] Running grpc protocol buffer compiler on disk_info.proto
+[ 16%] Running cpp protocol buffer compiler on disk_info.proto
+[ 18%] Running grpc protocol buffer compiler on mem_info.proto
+[ 20%] Running cpp protocol buffer compiler on mem_info.proto
+[ 24%] Running grpc protocol buffer compiler on monitor_info.proto
+[ 24%] Running cpp protocol buffer compiler on monitor_info.proto
+[ 27%] Running cpp protocol buffer compiler on net_info.proto
+[ 27%] Running grpc protocol buffer compiler on net_info.proto
+[ 29%] Running grpc protocol buffer compiler on query_api.proto
+[ 33%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_load.pb.cc.o
+[ 35%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_stat.pb.cc.o
+[ 33%] Building CXX object proto/CMakeFiles/monitor_proto.dir/monitor_info.pb.cc.o
+[ 37%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_softirq.pb.cc.o
+[ 38%] Building CXX object proto/CMakeFiles/monitor_proto.dir/mem_info.pb.cc.o
+[ 40%] Building CXX object proto/CMakeFiles/monitor_proto.dir/net_info.pb.cc.o
+[ 42%] Building CXX object proto/CMakeFiles/monitor_proto.dir/disk_info.pb.cc.o
+[ 44%] Building CXX object proto/CMakeFiles/monitor_proto.dir/query_api.pb.cc.o
+[ 46%] Building CXX object proto/CMakeFiles/monitor_proto.dir/monitor_info.grpc.pb.cc.o
+[ 48%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_load.grpc.pb.cc.o
+[ 50%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_softirq.grpc.pb.cc.o
+[ 51%] Building CXX object proto/CMakeFiles/monitor_proto.dir/cpu_stat.grpc.pb.cc.o
+[ 53%] Building CXX object proto/CMakeFiles/monitor_proto.dir/mem_info.grpc.pb.cc.o
+[ 55%] Building CXX object proto/CMakeFiles/monitor_proto.dir/net_info.grpc.pb.cc.o
+[ 57%] Building CXX object proto/CMakeFiles/monitor_proto.dir/disk_info.grpc.pb.cc.o
+[ 59%] Building CXX object proto/CMakeFiles/monitor_proto.dir/query_api.grpc.pb.cc.o
+[ 61%] Linking CXX static library libmonitor_proto.a
+[ 61%] Built target monitor_proto
+[ 68%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/metric_collector.cpp.o
+[ 68%] Building CXX object manager/CMakeFiles/query_client.dir/src/rpc/rpc_client.cpp.o
+[ 68%] Building CXX object worker/CMakeFiles/worker.dir/src/main.cpp.o
+[ 72%] Building CXX object manager/CMakeFiles/manager.dir/src/host_manager.cpp.o
+[ 72%] Building CXX object manager/CMakeFiles/manager.dir/src/main.cpp.o
+[ 70%] Building CXX object manager/CMakeFiles/query_client.dir/src/query_main.cpp.o
+[ 74%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/cpu_load_monitor.cpp.o
+[ 75%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/cpu_softirq_monitor.cpp.o
+[ 77%] Building CXX object manager/CMakeFiles/manager.dir/src/query_manager.cpp.o
+[ 79%] Building CXX object manager/CMakeFiles/manager.dir/src/rpc/grpc_server.cpp.o
+[ 81%] Linking CXX executable query_client
+[ 81%] Built target query_client
+[ 83%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/cpu_stat_monitor.cpp.o
+[ 85%] Building CXX object manager/CMakeFiles/manager.dir/src/rpc/query_service.cpp.o
+[ 87%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/mem_monitor.cpp.o
+[ 88%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/disk_monitor.cpp.o
+[ 90%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/host_info_monitor.cpp.o
+[ 92%] Building CXX object worker/CMakeFiles/worker.dir/src/rpc/monitor_pusher.cpp.o
+[ 94%] Building CXX object worker/CMakeFiles/worker.dir/src/utils/read_file.cpp.o
+[ 96%] Building CXX object worker/CMakeFiles/worker.dir/src/monitor/net_monitor.cpp.o
+[ 98%] Linking CXX executable manager
+[ 98%] Built target manager
+[100%] Linking CXX executable worker
+[100%] Built target worker
++ date -Ins
+2026-12-12T15:07:37,292204511+08:00

@@ -1,37 +1,32 @@
 #include "monitor/cpu_softirq_monitor.h"
 
-#include <fcntl.h>
-#include <sys/mman.h>
-#include <unistd.h>
-
 #include <chrono>
+#include <cstdlib>
 #include <cstring>
-#include <iostream>
 #include <fstream>
 #include <sstream>
 #include <vector>
-#include <cstdlib>
-
-#include "monitor/monitor_structs.h"
 
 namespace monitor {
 
-// 设备路径
-static const char* DEVICE_PATH = "/dev/cpu_softirq_monitor";
+CpuSoftIrqMonitor::CpuSoftIrqMonitor()
+    : procfs_(std::getenv("MONITOR_PROCFS") != nullptr),
+      mapping_(procfs_ ? nullptr : "/dev/cpu_softirq_monitor") {}
 
-// 最大 CPU 数量（与内核模块一致）
-static const size_t MAX_CPUS = 256;
+void CpuSoftIrqMonitor::Stop() {
+  mapping_.Reset();
+  cpu_softirqs_.clear();
+}
 
 void CpuSoftIrqMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
-  bool proc = std::getenv("MONITOR_PROCFS") != nullptr;
-  int fd = -1; void* addr = MAP_FAILED;
-  size_t map_size = sizeof(struct softirq_stat) * MAX_CPUS;
-  std::vector<struct softirq_stat> raw(MAX_CPUS);
-  if (proc) {
+  const volatile softirq_stat* stats = nullptr;
+  std::vector<softirq_stat> raw;
+  if (procfs_) {
+    raw.resize(kMaxCpus);
     std::ifstream file("/proc/softirqs"); std::string line;
     std::getline(file, line); std::istringstream hdr(line); std::string cpu;
     size_t n = 0;
-    while (hdr >> cpu && n < MAX_CPUS) {
+    while (hdr >> cpu && n < kMaxCpus) {
       std::strncpy(raw[n++].cpu_name, cpu.c_str(), 15);
     }
     while (std::getline(file, line)) {
@@ -49,105 +44,47 @@ void CpuSoftIrqMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
         if (kind == "RCU:") raw[i].rcu=v;
       }
     }
+    stats = raw.data();
   } else {
-    fd = open(DEVICE_PATH, O_RDONLY); if (fd < 0) return;
-    addr = mmap(nullptr, map_size, PROT_READ, MAP_SHARED, fd, 0);
-    if (addr == MAP_FAILED) { close(fd); return; }
-  }
-  struct softirq_stat* stats = proc ? raw.data() : static_cast<struct softirq_stat*>(addr);
-  auto now = std::chrono::steady_clock::now();
-
-  // 遍历所有 CPU 的软中断统计数据
-  for (size_t i = 0; i < MAX_CPUS; ++i) {
-    // 检查是否到达数据末尾
-    if (stats[i].cpu_name[0] == '\0') {
-      break;
-    }
-
-    std::string cpu_name(stats[i].cpu_name);
-
-    // 查找之前的采样数据
-    auto it = cpu_softirqs_.find(cpu_name);
-
-    // 创建 protobuf 消息
-    auto* softirq_msg = monitor_info->add_soft_irq();
-    softirq_msg->set_cpu(cpu_name);
-
-    if (it != cpu_softirqs_.end()) {
-      // 计算时间差（秒）
-      auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(
-                          now - it->second.timepoint)
-                          .count();
-      double seconds = duration / 1000.0;
-
-      if (seconds > 0) {
-        // 计算每秒的软中断频率
-        softirq_msg->set_hi(
-            static_cast<int64_t>((stats[i].hi - it->second.hi) / seconds));
-        softirq_msg->set_timer(
-            static_cast<int64_t>((stats[i].timer - it->second.timer) / seconds));
-        softirq_msg->set_net_tx(
-            static_cast<int64_t>((stats[i].net_tx - it->second.net_tx) / seconds));
-        softirq_msg->set_net_rx(
-            static_cast<int64_t>((stats[i].net_rx - it->second.net_rx) / seconds));
-        softirq_msg->set_block(
-            static_cast<int64_t>((stats[i].block - it->second.block) / seconds));
-        softirq_msg->set_irq_poll(
-            static_cast<int64_t>((stats[i].irq_poll - it->second.irq_poll) / seconds));
-        softirq_msg->set_tasklet(
-            static_cast<int64_t>((stats[i].tasklet - it->second.tasklet) / seconds));
-        softirq_msg->set_sched(
-            static_cast<int64_t>((stats[i].sched - it->second.sched) / seconds));
-        softirq_msg->set_hrtimer(
-            static_cast<int64_t>((stats[i].hrtimer - it->second.hrtimer) / seconds));
-        softirq_msg->set_rcu(
-            static_cast<int64_t>((stats[i].rcu - it->second.rcu) / seconds));
-      } else {
-        // 时间差为 0，使用原始值
-        softirq_msg->set_hi(stats[i].hi);
-        softirq_msg->set_timer(stats[i].timer);
-        softirq_msg->set_net_tx(stats[i].net_tx);
-        softirq_msg->set_net_rx(stats[i].net_rx);
-        softirq_msg->set_block(stats[i].block);
-        softirq_msg->set_irq_poll(stats[i].irq_poll);
-        softirq_msg->set_tasklet(stats[i].tasklet);
-        softirq_msg->set_sched(stats[i].sched);
-        softirq_msg->set_hrtimer(stats[i].hrtimer);
-        softirq_msg->set_rcu(stats[i].rcu);
-      }
-    } else {
-      // 首次采集，使用原始累计值
-      softirq_msg->set_hi(stats[i].hi);
-      softirq_msg->set_timer(stats[i].timer);
-      softirq_msg->set_net_tx(stats[i].net_tx);
-      softirq_msg->set_net_rx(stats[i].net_rx);
-      softirq_msg->set_block(stats[i].block);
-      softirq_msg->set_irq_poll(stats[i].irq_poll);
-      softirq_msg->set_tasklet(stats[i].tasklet);
-      softirq_msg->set_sched(stats[i].sched);
-      softirq_msg->set_hrtimer(stats[i].hrtimer);
-      softirq_msg->set_rcu(stats[i].rcu);
-    }
-
-    // 保存当前采样数据用于下次计算
-    SoftIrq& cached = cpu_softirqs_[cpu_name];
-    cached.cpu_name = cpu_name;
-    cached.hi = stats[i].hi;
-    cached.timer = stats[i].timer;
-    cached.net_tx = stats[i].net_tx;
-    cached.net_rx = stats[i].net_rx;
-    cached.block = stats[i].block;
-    cached.irq_poll = stats[i].irq_poll;
-    cached.tasklet = stats[i].tasklet;
-    cached.sched = stats[i].sched;
-    cached.hrtimer = stats[i].hrtimer;
-    cached.rcu = stats[i].rcu;
-    cached.timepoint = now;
+    stats = mapping_.Get();
+    if (!stats) return;
   }
 
-  // 解除映射并关闭文件
-  if (!proc) munmap(addr, map_size);
-  if (!proc) close(fd);
+  const auto now = std::chrono::steady_clock::now();
+  for (size_t i = 0; i < kMaxCpus; ++i) {
+    const auto& src = stats[i];
+    const auto name = CounterName(src.cpu_name);
+    if (name.empty()) break;
+    const softirq_stat current{{}, src.hi, src.timer, src.net_tx, src.net_rx,
+                               src.block, src.irq_poll, src.tasklet, src.sched,
+                               src.hrtimer, src.rcu};
+
+    auto [it, first] = cpu_softirqs_.try_emplace(name, SoftIrq{current, now});
+    auto& last = it->second;
+    const auto ms = std::chrono::duration_cast<std::chrono::milliseconds>(
+        now - last.timepoint).count();
+    // 保留首帧累计值和后续每秒速率的协议。计数器回退时不做无符号下溢减法。
+    const auto value = [&](uint64_t softirq_stat::*field) -> float {
+      const uint64_t count = current.*field;
+      if (first || ms <= 0) return static_cast<float>(count);
+      const uint64_t prev = last.counters.*field;
+      if (count < prev) return 0;
+      return static_cast<float>(static_cast<int64_t>((count - prev) / (ms / 1000.0)));
+    };
+    auto* msg = monitor_info->add_soft_irq();
+    msg->set_cpu(name);
+    msg->set_hi(value(&softirq_stat::hi));
+    msg->set_timer(value(&softirq_stat::timer));
+    msg->set_net_tx(value(&softirq_stat::net_tx));
+    msg->set_net_rx(value(&softirq_stat::net_rx));
+    msg->set_block(value(&softirq_stat::block));
+    msg->set_irq_poll(value(&softirq_stat::irq_poll));
+    msg->set_tasklet(value(&softirq_stat::tasklet));
+    msg->set_sched(value(&softirq_stat::sched));
+    msg->set_hrtimer(value(&softirq_stat::hrtimer));
+    msg->set_rcu(value(&softirq_stat::rcu));
+    last = {current, now};
+  }
 }
 
 }  // namespace monitor

@@ -1,0 +1,6 @@
+2026-12-13T12:35:57+08:00
+cpu_stat_collector absent
+softirq_collector absent
+/dev/cpu_stat_monitor absent
+/dev/cpu_softirq_monitor absent
+taint=12800

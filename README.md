@@ -11,6 +11,8 @@
 
 ## 测试报告与原始数据
 
+[2026-12-13 CPU 计数回绕修复与 Worker 映射复用验证](reports/2026-12-13-worker-mmap/report.md)包含六核虚拟机上的计数边界、正式 Worker 上报、系统调用和 1/2/10 秒采集对照数据。
+
 [2026-12-12 单机 procfs 基线报告](reports/2026-12-12-procfs/report.md)记录了同一台 Ubuntu 虚拟机上的一个 Worker、一个 Manager 和 MySQL。预热后采样 132 秒，正式窗口的 13 条上报均已入库并通过查询核对。报告注明了采样时的源码状态与适用范围。
 
 [进程资源 CSV](reports/2026-12-12-procfs/resources.csv) · [上报间隔 CSV](reports/2026-12-12-procfs/intervals.csv) · [离线统计脚本](reports/2026-12-12-procfs/scripts/analyze.py) · [汇总 JSON](reports/2026-12-12-procfs/summary.json)
@@ -188,6 +190,8 @@ MONITOR_PROCFS=1 ./build-procfs/worker/worker 127.0.0.1:50051 10
 CPU 用量按相邻帧差分计算，从第二次上报开始查看。使用下文的历史查询示例时，客户端路径改用 `./build-procfs/manager/query_client`。
 
 ### 内核模块编译
+
+CPU 模块 1.1 修复了累计 idle 和 iowait 时间转换时的 32 位截断。升级时请同时重新编译 Worker 和当前内核对应的模块。模块模式下，Worker 为 CPU 和软中断各保留一个只读映射，更新或卸载模块前需先停止使用它们的 Worker。启动时设置 `MONITOR_PROCFS=1` 可让这两个采集器直接走 procfs，切换模式需要重启 Worker。
 
 ```bash
 cd worker/src/kmod

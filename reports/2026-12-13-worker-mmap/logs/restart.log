@@ -1,0 +1,4 @@
+cycle 0 frame 0 CPU rows 0 IRQ rows 6
+cycle 0 frame 1 CPU rows 7 IRQ rows 6
+cycle 1 frame 0 CPU rows 0 IRQ rows 6
+cycle 1 frame 1 CPU rows 7 IRQ rows 6

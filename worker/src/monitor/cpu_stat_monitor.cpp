@@ -1,15 +1,10 @@
 #include "monitor/cpu_stat_monitor.h"
-#include "monitor/monitor_structs.h"
-#include <fcntl.h>
-#include <sys/mman.h>
-#include <unistd.h>
+
+#include <cstdlib>
 #include <cstring>
-#include <vector>
 #include <fstream>
 #include <sstream>
-#include <cstdlib>
-#include "monitor_info.grpc.pb.h"
-#include "monitor_info.pb.h"
+#include <vector>
 
 namespace monitor {
 namespace {
@@ -64,14 +59,20 @@ void FillCpuStat(const std::string& name, const CpuDelta& d,
 
 }  // namespace
 
+CpuStatMonitor::CpuStatMonitor()
+    : procfs_(std::getenv("MONITOR_PROCFS") != nullptr),
+      mapping_(procfs_ ? nullptr : "/dev/cpu_stat_monitor") {}
+
+void CpuStatMonitor::Stop() {
+    mapping_.Reset();
+    cpu_stat_map_.clear();
+}
+
 void CpuStatMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
-    bool proc = std::getenv("MONITOR_PROCFS") != nullptr;
-    int fd = -1;
-    size_t stat_count = 128;
-    size_t stat_size = sizeof(struct cpu_stat) * stat_count;
-    void* addr = MAP_FAILED;
-    std::vector<struct cpu_stat> raw;
-    if (proc) {
+    size_t stat_count = kMaxCpus;
+    const volatile cpu_stat* stats = nullptr;
+    std::vector<cpu_stat> raw;
+    if (procfs_) {
         std::ifstream file("/proc/stat"); std::string line;
         while (std::getline(file, line)) {
             if (line.rfind("cpu", 0) != 0) break;
@@ -84,29 +85,31 @@ void CpuStatMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
             raw.push_back(st);
         }
         stat_count = raw.size();
+        stats = raw.data();
     } else {
-        fd = open("/dev/cpu_stat_monitor", O_RDONLY);
-        if (fd < 0) return;
-        addr = mmap(nullptr, stat_size, PROT_READ, MAP_SHARED, fd, 0);
-        if (addr == MAP_FAILED) { close(fd); return; }
+        stats = mapping_.Get();
+        if (!stats) return;
     }
-    struct cpu_stat* stats = proc ? raw.data() : static_cast<struct cpu_stat*>(addr);
     std::vector<std::pair<std::string, CpuDelta>> per_cpu;
     CpuDelta all;
     for (size_t i = 0; i < stat_count; ++i) {
-        if (stats[i].cpu_name[0] == '\0') break;
-        std::string name(stats[i].cpu_name,
-                         strnlen(stats[i].cpu_name, sizeof(stats[i].cpu_name)));
+        const auto& src = stats[i];
+        const auto name = CounterName(src.cpu_name);
+        if (name.empty()) break;
+        // 只读一次每个对齐的字段，差分与缓存使用同一份本地副本。
+        const cpu_stat current{{}, src.user, src.nice, src.system, src.idle,
+                               src.iowait, src.irq, src.softirq, src.steal,
+                               src.guest, src.guest_nice};
         auto it = cpu_stat_map_.find(name);
         if (it != cpu_stat_map_.end()) {
-            CpuDelta d = MakeDelta(stats[i], it->second);
+            CpuDelta d = MakeDelta(current, it->second);
             // 内核模块按 possible CPU 填数据，不在线的核增量恒为 0，不上报
             if (d.Total() > 0) {
                 all.Add(d);
                 per_cpu.emplace_back(name, d);
             }
         }
-        cpu_stat_map_[name] = stats[i];
+        cpu_stat_map_[name] = current;
     }
 
     if (all.Total() > 0) {
@@ -115,7 +118,6 @@ void CpuStatMonitor::UpdateOnce(monitor::proto::MonitorInfo* monitor_info) {
             FillCpuStat(name, d, monitor_info->add_cpu_stat());
         }
     }
-
-    if (!proc) { munmap(addr, stat_size); close(fd); }
 }
+
 }  // namespace monitor

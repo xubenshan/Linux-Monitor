@@ -1,0 +1,73 @@
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY) = 3</dev/cpu_stat_monitor<char 511:0>>
+old /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+old /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+old /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+old /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY) = 3</dev/cpu_softirq_monitor<char 510:0>>
+old /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 3</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+old /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+old /dev/cpu_softirq_monitor close(3</dev/cpu_softirq_monitor<char 510:0>>) = 0
+old /dev/cpu_stat_monitor 24 calls
+old /dev/cpu_softirq_monitor 24 calls
+reuse /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY|O_CLOEXEC) = 3</dev/cpu_stat_monitor<char 511:0>>
+reuse /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 3</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+reuse /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY|O_CLOEXEC) = 4</dev/cpu_softirq_monitor<char 510:0>>
+reuse /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 4</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+reuse /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+reuse /dev/cpu_stat_monitor close(3</dev/cpu_stat_monitor<char 511:0>>) = 0
+reuse /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+reuse /dev/cpu_softirq_monitor close(4</dev/cpu_softirq_monitor<char 510:0>>) = 0
+reuse /dev/cpu_stat_monitor 4 calls
+reuse /dev/cpu_softirq_monitor 4 calls
+proc /dev/cpu_stat_monitor 0 calls
+proc /dev/cpu_softirq_monitor 0 calls
+worker /dev/cpu_stat_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_stat_monitor", O_RDONLY|O_CLOEXEC) = 7</dev/cpu_stat_monitor<char 511:0>>
+worker /dev/cpu_stat_monitor mmap(NULL, 12288, PROT_READ, MAP_SHARED, 7</dev/cpu_stat_monitor<char 511:0>>, 0) = <addr>
+worker /dev/cpu_softirq_monitor openat(AT_FDCWD<test-dir>, "/dev/cpu_softirq_monitor", O_RDONLY|O_CLOEXEC) = 8</dev/cpu_softirq_monitor<char 510:0>>
+worker /dev/cpu_softirq_monitor mmap(NULL, 24576, PROT_READ, MAP_SHARED, 8</dev/cpu_softirq_monitor<char 510:0>>, 0) = <addr>
+worker /dev/cpu_stat_monitor munmap(<addr>, 12288)   = 0
+worker /dev/cpu_stat_monitor close(7</dev/cpu_stat_monitor<char 511:0>>) = 0
+worker /dev/cpu_softirq_monitor munmap(<addr>, 24576)   = 0
+worker /dev/cpu_softirq_monitor close(8</dev/cpu_softirq_monitor<char 510:0>>) = 0
+worker /dev/cpu_stat_monitor 4 calls
+worker /dev/cpu_softirq_monitor 4 calls
+Worker RPCs: 5

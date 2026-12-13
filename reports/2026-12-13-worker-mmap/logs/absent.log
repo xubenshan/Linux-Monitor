@@ -1,0 +1,9 @@
+open /dev/cpu_stat_monitor: No such file or directory (will retry)
+open /dev/cpu_softirq_monitor: No such file or directory (will retry)
+missing warmup data
+without devices: rc=3 (expected 3)
+416,2548833,3002031923,5104
+1000145473,1681798,7,6,1.87713
+2009609727,215126,7,6,2.26481
+3001623755,401210,7,6,0.866551
+procfs after unload: PASS

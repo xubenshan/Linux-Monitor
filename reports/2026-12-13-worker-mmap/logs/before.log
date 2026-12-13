@@ -1,0 +1,17 @@
+2026-12-13T12:27:19+08:00
+28ff65d8be9ed65f0bdf0e92e67ea08bc9b3184b
+Linux 7.0.0-44-generic aarch64
+6
+0-5
+0-5
+CONFIG_HZ=1000
+CLK_TCK=100
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cmake version 3.28.3
+578:extern unsigned long __usecs_to_jiffies(const unsigned int u);
+580:static inline unsigned long _usecs_to_jiffies(const unsigned int u)
+585:static inline unsigned long _usecs_to_jiffies(const unsigned int u)
+616:static __always_inline unsigned long usecs_to_jiffies(const unsigned int u)
+cpu_stat_collector absent
+softirq_collector absent
+taint=12800

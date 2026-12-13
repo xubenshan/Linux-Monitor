@@ -26,22 +26,29 @@
 #include <linux/cpumask.h>
 #include <linux/version.h>
 #include <linux/tick.h>
+#include <linux/math64.h>
 #include <asm/io.h>
 
 #define DEVICE_NAME "cpu_stat_monitor"
 #define CLASS_NAME  "cpu_stat_monitor"
 #define MAX_CPUS    256
 
-/* 将纳秒转换为 jiffies（clock_t）- 内联实现 */
+/* 累计时间统一向下取整为内核 HZ 对应的 tick。 */
 static inline u64 nsec_to_jiffies(u64 nsec)
 {
-    return div_u64(nsec, NSEC_PER_SEC / HZ);
+    return mul_u64_u32_div(nsec, HZ, NSEC_PER_SEC);
+}
+
+/* usecs_to_jiffies 的参数只有 32 位，不能用于长期累计的微秒值。 */
+static inline u64 cpu_usec_to_ticks(u64 usec)
+{
+    return mul_u64_u32_div(usec, HZ, USEC_PER_SEC);
 }
 
 MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Monitor System");
 MODULE_DESCRIPTION("CPU statistics collector via mmap");
-MODULE_VERSION("1.0");
+MODULE_VERSION("1.1");
 
 /* CPU 状态统计结构体 - 与用户空间共享 */
 struct cpu_stat {
@@ -87,8 +94,7 @@ static u64 cpu_stat_get_idle_time(int cpu)
         idle_time = kcpustat_cpu(cpu).cpustat[CPUTIME_IDLE];
         idle_time = nsec_to_jiffies(idle_time);
     } else {
-        /* 转换微秒到 clock_t */
-        idle_time = usecs_to_jiffies(idle_time);
+        idle_time = cpu_usec_to_ticks(idle_time);
     }
 
     return idle_time;
@@ -110,8 +116,7 @@ static u64 cpu_stat_get_iowait_time(int cpu)
         iowait_time = kcpustat_cpu(cpu).cpustat[CPUTIME_IOWAIT];
         iowait_time = nsec_to_jiffies(iowait_time);
     } else {
-        /* 转换微秒到 clock_t */
-        iowait_time = usecs_to_jiffies(iowait_time);
+        iowait_time = cpu_usec_to_ticks(iowait_time);
     }
 
     return iowait_time;

@@ -1,0 +1,11 @@
+loaded cpu_stat_collector version 1.1
+module_bytes,cpu_stat_collector,12288
+loaded softirq_collector version 1.0
+module_bytes,softirq_collector,12288
+taint=12800
+ready 2026-12-13T16:38:03+08:00; automatic shutdown on .work/stop or after 30 minutes
+trace stopped
+trace stopped
+unloaded softirq_collector
+unloaded cpu_stat_collector
+finish 2026-12-13T16:57:26+08:00

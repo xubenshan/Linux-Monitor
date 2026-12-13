@@ -1,0 +1,33 @@
+idle 1 cpu 90 interval 1.000007 mean 8.377 median 6.144 p95 15.246 max 64.983
+idle 1 softirq 90 interval 1.000003 mean 3.730 median 3.000 p95 6.707 max 9.872
+load 1 cpu 90 interval 1.000000 mean 1379.904 median 4.332 p95 13.914 max 122848.891
+load 1 softirq 90 interval 1.000001 mean 4.327 median 2.833 p95 15.164 max 44.909
+load 2 cpu 60 interval 1.000000 mean 4.354 median 3.771 p95 5.416 max 23.083
+load 2 softirq 60 interval 1.000000 mean 2.876 median 2.708 p95 3.541 max 9.166
+idle 2 cpu 60 interval 1.000065 mean 9.963 median 8.503 p95 19.381 max 72.915
+idle 2 softirq 60 interval 1.000000 mean 4.523 median 3.313 p95 6.877 max 44.056
+idle 3 cpu 60 interval 0.999979 mean 10.110 median 9.169 p95 17.254 max 75.144
+idle 3 softirq 60 interval 0.999984 mean 4.038 median 3.334 p95 7.168 max 8.836
+load 3 cpu 60 interval 0.999999 mean 4.131 median 3.876 p95 4.918 max 16.545
+load 3 softirq 60 interval 1.000000 mean 2.659 median 2.417 p95 3.417 max 9.669
+idle all 13.3701 median window 14.1479 us/s
+load all 597.2277 median window 7.2297 us/s
+incomplete  {'scene': 'idle', 'period': 1, 'run': 3, 'mode': 'C'} valid 59 of 60
+observed 48 Worker runs 2928 timepoints 1844 RPCs, 1536 measured
+observed 6 Worker runs 366 timepoints 230 RPCs, 192 measured
+Initial resource observations (including incomplete windows)
+accounted kernel KiB 88.0
+idle 1 A 2495.77 C 2080.02 + 13.37 = 2093.39 saved 402.37 us/s, 16.12% paired [604.59, 358.92, 232.4, 413.58]
+idle 2 A 1614.89 C 1694.97 + 13.37 = 1708.34 saved -93.45 us/s, -5.79% paired [305.52, -763.86, 383.03, -298.51]
+idle 10 A 1065.05 C 1063.37 + 13.37 = 1076.74 saved -11.69 us/s, -1.10% paired [-42.48, -246.1, -3.42, 245.24]
+load 1 A 1618.69 C 1515.94 + 597.23 = 2113.17 saved -494.48 us/s, -30.55% paired [-222.04, -1120.62, 96.34, -731.6]
+load 2 A 1053.21 C 940.03 + 597.23 = 1537.25 saved -484.05 us/s, -45.96% paired [-684.4, -496.27, -389.85, -365.66]
+load 10 A 520.49 C 970.62 + 597.23 = 1567.85 saved -1047.36 us/s, -201.22% paired [-684.01, -918.8, -1977.79, -608.83]
+Complete pairs, retry only where required
+accounted kernel KiB 88.0
+idle 1 A 2642.39 C 2162.89 + 13.37 = 2176.26 saved 466.13 us/s, 17.64% paired [604.59, 358.92, 487.41, 413.58]
+idle 2 A 1614.89 C 1694.97 + 13.37 = 1708.34 saved -93.45 us/s, -5.79% paired [305.52, -763.86, 383.03, -298.51]
+idle 10 A 1065.05 C 1063.37 + 13.37 = 1076.74 saved -11.69 us/s, -1.10% paired [-42.48, -246.1, -3.42, 245.24]
+load 1 A 1618.69 C 1515.94 + 597.23 = 2113.17 saved -494.48 us/s, -30.55% paired [-222.04, -1120.62, 96.34, -731.6]
+load 2 A 1053.21 C 940.03 + 597.23 = 1537.25 saved -484.05 us/s, -45.96% paired [-684.4, -496.27, -389.85, -365.66]
+load 10 A 520.49 C 970.62 + 597.23 = 1567.85 saved -1047.36 us/s, -201.22% paired [-684.01, -918.8, -1977.79, -608.83]

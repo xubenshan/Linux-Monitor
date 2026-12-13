@@ -1,0 +1,8 @@
+2026-12-13T16:56:07+0800 retry idle 3
+['idle', 3, 10, 'A', 0] exit 0 sent/received 8 8 window/valid 6 6 ok True
+['idle', 3, 10, 'C', 1] exit 0 sent/received 8 8 window/valid 6 6 ok True
+['idle', 3, 2, 'A', 2] exit 0 sent/received 36 36 window/valid 30 30 ok True
+['idle', 3, 2, 'C', 3] exit 0 sent/received 36 36 window/valid 30 30 ok True
+['idle', 3, 1, 'A', 4] exit 0 sent/received 71 71 window/valid 60 60 ok True
+['idle', 3, 1, 'C', 5] exit 0 sent/received 71 71 window/valid 60 60 ok True
+complete batch True

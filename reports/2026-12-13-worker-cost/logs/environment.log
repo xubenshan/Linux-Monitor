@@ -1,0 +1,21 @@
+2026-12-13T16:36:43+08:00
+8823b5ad8e632ea5d9f88a9ded805ace8a43a06a
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 7.0.0-44-generic aarch64
+6
+0-5
+CONFIG_VIRT_CPU_ACCOUNTING=y
+CONFIG_VIRT_CPU_ACCOUNTING_GEN=y
+# CONFIG_IRQ_TIME_ACCOUNTING is not set
+CONFIG_HZ=1000
+CONFIG_HAVE_VIRT_CPU_ACCOUNTING_GEN=y
+CONFIG_HAVE_IRQ_TIME_ACCOUNTING=y
+page_size=4096
+taint=12800
+cpu_stat_collector absent
+softirq_collector absent
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cmake version 3.28.3
+bpftrace v0.20.2
+Python 3.12.3
+grpc 1.51.1

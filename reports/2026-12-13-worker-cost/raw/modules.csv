@@ -1,0 +1,3 @@
+module,version,core_bytes,page_bytes,rows,row_bytes,request_bytes,order,allocated_bytes
+cpu_stat_collector,1.1,12288,4096,256,96,24576,3,32768
+softirq_collector,1.0,12288,4096,256,96,24576,3,32768

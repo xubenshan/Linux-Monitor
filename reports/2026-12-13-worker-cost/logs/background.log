@@ -1,0 +1,20 @@
+idle begin 579596849373479
+idle end 579686852539962
+stress: info: [2083379] dispatching hogs: 3 cpu, 0 io, 0 vm, 0 hdd
+load begin 579689854902980
+load end 579779856526209
+stdin:3:27-29: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == <address> || (uint64)args->function == <address> /
+                          ~~
+stdin:3:75-77: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == <address> || (uint64)args->function == <address> /
+                                                                          ~~
+stdin:4:40-42: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ { @kind[cpu] = (uint64)args->function == <address> ? 1 : 2;
+                                       ~~
+
+
+
+
+
+trace stopped

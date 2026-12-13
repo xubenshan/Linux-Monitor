@@ -1,0 +1,220 @@
+loaded cpu_stat_collector
+loaded softirq_collector
+ready 2026-12-13T12:14:26+08:00; automatic shutdown on .work/stop or after 30 minutes
+stdin:3:27-29: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                          ~~
+stdin:3:75-77: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                                                                          ~~
+stdin:4:40-42: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ { @kind[cpu] = (uint64)args->function == [redacted] ? 1 : 2;
+                                       ~~
+callback,563776045292289,0,1,8958
+callback,563776048633901,1,2,5458
+callback,563777045722819,0,1,35917
+callback,563777048636718,1,2,8042
+callback,563778045728250,0,1,4625
+callback,563778048636983,1,2,2417
+callback,563779045091457,0,1,5000
+callback,563779048671737,1,2,2751
+trace stopped
+stdin:3:27-29: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                          ~~
+stdin:3:75-77: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                                                                          ~~
+stdin:4:40-42: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ { @kind[cpu] = (uint64)args->function == [redacted] ? 1 : 2;
+                                       ~~
+callback,564171047689911,0,1,11542
+callback,564171058382178,1,2,6709
+callback,564172046124947,0,1,9167
+callback,564172048633836,1,2,4000
+callback,564173044280393,0,1,3625
+callback,564173048629833,1,2,2167
+callback,564174047860113,0,1,8542
+callback,564174048771077,1,2,1708
+callback,564175045035127,0,1,10375
+callback,564175052468209,1,2,6125
+callback,564176044281230,0,1,4000
+callback,564176048651963,1,2,1958
+callback,564177050726618,0,1,14708
+callback,564177053259299,1,2,2916
+callback,564178044287014,0,1,6583
+callback,564178048627621,1,2,2583
+callback,564179044293106,0,1,5458
+callback,564179048631171,1,2,3459
+callback,564180047999630,0,1,26126
+callback,564180048985011,1,2,4625
+callback,564181045321032,0,1,4333
+callback,564181048644633,1,2,2583
+callback,564182046370740,0,1,11500
+callback,564182050071385,1,2,4667
+callback,564183052245469,0,1,15000
+callback,564183054038312,1,2,4584
+callback,564184044281952,0,1,4458
+callback,564184048992727,1,2,2250
+callback,564185045824356,0,1,5750
+callback,564185048631538,1,2,2375
+callback,564186056335137,1,2,5917
+callback,564186056343346,0,1,6083
+callback,564187046271844,0,1,13833
+callback,564187048639773,1,2,4709
+callback,564188044312256,0,1,5125
+callback,564188048627738,1,2,2833
+callback,564189044283382,0,1,5625
+callback,564189048637239,1,2,1917
+callback,564190048453109,0,1,8000
+callback,564190048634569,1,2,1833
+callback,564191047710430,0,1,5083
+callback,564191048632768,1,2,2084
+callback,564192044354648,0,1,3125
+callback,564192048670255,1,2,2875
+callback,564193046734601,0,1,4583
+callback,564193048632820,1,2,1958
+callback,564194045069444,0,1,11333
+callback,564194051103226,1,2,5875
+callback,564195044318078,0,1,17167
+callback,564195048645768,1,2,3542
+callback,564196045368551,0,1,4583
+callback,564196048711444,1,2,2042
+callback,564197045779141,0,1,12208
+callback,564197050181414,1,2,2875
+callback,564198044315132,0,1,13208
+callback,564198049584160,1,2,6833
+callback,564199046056885,0,1,9334
+callback,564199049161027,1,2,4417
+callback,564200045518955,0,1,9709
+callback,564200055276049,1,2,3917
+callback,564201046834905,0,1,11042
+callback,564201048636082,1,2,3583
+callback,564202045894422,0,1,14166
+callback,564202048651936,1,2,5584
+callback,564203046169732,0,1,16750
+callback,564203048906663,1,2,4083
+callback,564204046376328,0,1,15667
+callback,564204049681054,1,2,7167
+callback,564205046392752,0,1,5042
+callback,564205048630722,1,2,2000
+callback,564206044942788,0,1,4459
+callback,564206049026727,1,2,2375
+callback,564207045883208,0,1,6458
+callback,564207048626222,1,2,2667
+callback,564208044497402,0,1,10625
+callback,564208048628424,1,2,2083
+callback,564209046403775,0,1,18042
+callback,564209048652620,1,2,5000
+callback,564210047522181,0,1,10500
+callback,564210048646395,1,2,3917
+callback,564211045808068,0,1,8875
+callback,564211048665874,1,2,2792
+callback,564212047578093,0,1,5791
+callback,564212048631973,1,2,2042
+callback,564213044294795,0,1,12333
+callback,564213048647443,1,2,4583
+callback,564214044280801,0,1,3875
+callback,564214048636616,1,2,2041
+trace stopped
+stdin:3:27-29: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                          ~~
+stdin:3:75-77: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ / (uint64)args->function == [redacted] || (uint64)args->function == [redacted] /
+                                                                          ~~
+stdin:4:40-42: WARNING: comparison of integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+ { @kind[cpu] = (uint64)args->function == [redacted] ? 1 : 2;
+                                       ~~
+callback,564222045317566,0,1,4208
+callback,564222048624541,1,2,2000
+callback,564223044282900,0,1,3583
+callback,564223048630964,1,2,1875
+callback,564224045336032,0,1,9167
+callback,564224048629049,1,2,4500
+callback,564225045090903,0,1,4292
+callback,564225048625713,1,2,2459
+callback,564226045113437,0,1,4334
+callback,564226048628581,1,2,1917
+callback,564227045318260,0,1,4500
+callback,564227048624361,1,2,2041
+callback,564228044421530,0,1,3292
+callback,564228048629969,1,2,2208
+callback,564229045140805,0,1,4375
+callback,564229048630990,1,2,2291
+callback,564230044279025,0,1,4083
+callback,564230048624589,1,2,2000
+callback,564231044287828,0,1,4500
+callback,564231048626892,1,2,1959
+callback,564232046090595,0,1,6833
+callback,564232048631608,1,2,2958
+callback,564233045350802,0,1,4416
+callback,564233048628735,1,2,2042
+callback,564234045763968,0,1,4542
+callback,564234048627983,1,2,2292
+callback,564235045786170,0,1,4792
+callback,564235048653852,1,2,1792
+callback,564236044281152,0,1,4125
+callback,564236048627341,1,2,2000
+callback,564237045816811,0,1,4333
+callback,564237048627534,1,2,1875
+callback,564238044282867,0,1,3958
+callback,564238048631181,1,2,2041
+callback,564239044281634,0,1,4250
+callback,564239048630281,1,2,2167
+callback,564240046106448,0,1,4167
+callback,564240048628253,1,2,1500
+callback,564241044281780,0,1,4375
+callback,564241048626219,1,2,2042
+callback,564242044281659,0,1,3667
+callback,564242048626307,1,2,2041
+callback,564243044280951,0,1,3833
+callback,564243048626223,1,2,1792
+callback,564244044281821,0,1,3500
+callback,564244048632968,1,2,1834
+callback,564245045794111,0,1,4042
+callback,564245048627626,1,2,2000
+callback,564246047618190,0,1,6959
+callback,564246048673362,1,2,1834
+callback,564247046996627,0,1,4042
+callback,564247048628511,1,2,2375
+callback,564248047210648,0,1,4458
+callback,564248048626488,1,2,1959
+callback,564249046109907,0,1,6708
+callback,564249048630462,1,2,2916
+callback,564250044282408,0,1,4167
+callback,564250048624472,1,2,2125
+callback,564251044279414,0,1,4334
+callback,564251048625103,1,2,2250
+callback,564252045164587,0,1,7917
+callback,564252048625980,1,2,1959
+callback,564253044279664,0,1,3250
+callback,564253048628353,1,2,3958
+callback,564254044416699,0,1,3750
+callback,564254048625804,1,2,2209
+callback,564255044283146,0,1,5208
+callback,564255048624335,1,2,2000
+callback,564256045340844,0,1,4959
+callback,564256048625611,1,2,1917
+callback,564257046173704,0,1,6041
+callback,564257048625425,1,2,1958
+callback,564258046002012,0,1,7334
+callback,564258048625859,1,2,2208
+callback,564259046244027,0,1,4125
+callback,564259048644289,1,2,2458
+callback,564260046738038,0,1,4834
+callback,564260048625923,1,2,1917
+callback,564261045200869,0,1,4083
+callback,564261048626220,1,2,2250
+callback,564262045810039,0,1,4458
+callback,564262048680304,1,2,2083
+callback,564263045812494,0,1,6458
+callback,564263048624716,1,2,1959
+callback,564264046667907,0,1,5292
+callback,564264048625208,1,2,2042
+callback,564265045810724,0,1,5458
+callback,564265048625321,1,2,2042
+trace stopped
+unloaded softirq_collector
+unloaded cpu_stat_collector
+finish 2026-12-13T12:22:59+08:00

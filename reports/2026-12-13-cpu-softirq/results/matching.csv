@@ -1,0 +1,7 @@
+scene,period_s,core_rows,different_rows
+idle,1,726,0
+idle,2,366,0
+idle,10,78,0
+load,1,726,0
+load,2,366,0
+load,10,78,0

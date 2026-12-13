@@ -1,0 +1,3 @@
+bash build.sh
+compiler diagnostics: none
+da96126deaf083e745eaee15c70a352fb25c01c5cf11b9a742a27300a9a4789a  .work/collect

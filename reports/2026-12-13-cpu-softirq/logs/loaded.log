@@ -1,0 +1,22 @@
+2026-12-13T12:19:42+08:00
+Module                  Size  Used by
+softirq_collector      12288  6
+cpu_stat_collector     12288  6
+crw-r-----+ 1 root root 510, 0 Dec 13 12:14 /dev/cpu_softirq_monitor
+crw-r-----+ 1 root root 511, 0 Dec 13 12:14 /dev/cpu_stat_monitor
+Device mapping from live 10s C process (addresses dropped)
+/dev/cpu_softirq_monitor
+Size:                 24 kB
+Rss:                   0 kB
+Pss:                   0 kB
+VmFlags: rd mr me ms pf io de dd
+/dev/cpu_stat_monitor
+Size:                 12 kB
+Rss:                   0 kB
+Pss:                   0 kB
+VmFlags: rd mr me ms pf io de dd
+12800
+cpu_stat_collector taint=OE
+softirq_collector taint=OE
+83:#define TAINT_OOT_MODULE		12
+84:#define TAINT_UNSIGNED_MODULE		13

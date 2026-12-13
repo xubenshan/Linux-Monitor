@@ -1,0 +1,7 @@
+scene,period_s,mode,seq,core,field,before,after
+idle,1,B,49,1,idle,4294783,782
+idle,1,C,49,1,idle,4294783,782
+idle,2,B,25,1,idle,4294783,1744
+idle,2,C,25,1,idle,4294783,1744
+idle,10,B,5,1,idle,4287231,1744
+idle,10,C,5,1,idle,4287231,1744

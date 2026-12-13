@@ -1,0 +1,7 @@
+scene,stage,n,busy_pct
+idle,micro,4,3.985
+idle,period,120,2.14475
+idle,background,40,2.44375
+load,micro,4,53.3525
+load,period,120,51.583083333
+load,background,40,52.02625

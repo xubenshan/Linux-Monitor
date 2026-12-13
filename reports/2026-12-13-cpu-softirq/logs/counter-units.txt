@@ -1,0 +1,12 @@
+kernel 7.0.0-44-generic
+CONFIG_HZ=1000
+578:extern unsigned long __usecs_to_jiffies(const unsigned int u);
+580:static inline unsigned long _usecs_to_jiffies(const unsigned int u)
+585:static inline unsigned long _usecs_to_jiffies(const unsigned int u)
+616:static __always_inline unsigned long usecs_to_jiffies(const unsigned int u)
+83:    idle_time = get_cpu_idle_time_us(cpu, NULL);
+91:        idle_time = usecs_to_jiffies(idle_time);
+106:    iowait_time = get_cpu_iowait_time_us(cpu, NULL);
+114:        iowait_time = usecs_to_jiffies(iowait_time);
+32:uint64_t Diff(uint64_t now, uint64_t old) { return now >= old ? now - old : 0; }
+39:    d.idle = Diff(now.idle, old.idle);

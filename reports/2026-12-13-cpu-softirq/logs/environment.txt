@@ -1,0 +1,25 @@
+2026-12-13T12:13:07+08:00
+21499c4be395ece9cffe8f8b123cb259fe8f8a04
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 7.0.0-44-generic aarch64
+online 0-5
+possible 0-5
+nproc=6 CLK_TCK=100 pagesize=4096
+MemTotal:       12205708 kB
+CONFIG_HZ=1000
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+sysstat version 12.6.1
+(C) Sebastien Godard (sysstat <at> orange.fr)
+stress 1.0.7
+stress-ng absent
+bpftrace v0.20.2
+cpu_stat_collector absent
+previous cpu_stat_collector 7.0.0-43-generic SMP preempt mod_unload modversions aarch64
+softirq_collector absent
+previous softirq_collector 7.0.0-43-generic SMP preempt mod_unload modversions aarch64
+tainted=512
+4655bcc8c048a86f93501d24332825a1a7a18df06707b9dde8b2677becb72e8a  ../../worker/src/kmod/cpu_stat_collector.c
+34f3c5218af3b544a350d1d0a581062146ad2260bf7cb9cd9768c54b2064df54  ../../worker/src/kmod/softirq_collector.c
+2800a135e92137fb76d2eb201487361469b2db3db022a9fad3d2a30ec6a23acc  ../../worker/src/monitor/cpu_stat_monitor.cpp
+19843d2e69694a1e2a384e7f6fd92c7970adf0b95d296c70d7816ea7239241bf  ../../worker/src/monitor/cpu_softirq_monitor.cpp
+0681bfceac6d286a5cd7d623d4aad5adc173853e7ef0997de4959350f1f116e7  ../../worker/include/monitor/monitor_structs.h

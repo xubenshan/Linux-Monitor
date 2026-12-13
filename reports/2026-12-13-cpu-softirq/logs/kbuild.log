@@ -1,0 +1,29 @@
+make: Entering directory 'REPORT/.work/kmod'
+make -C /lib/modules/7.0.0-44-generic/build M=REPORT/.work/kmod modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-44-generic'
+make[2]: Entering directory 'REPORT/.work/kmod'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+warning: pahole version differs from the one used to build the kernel
+  The kernel was built with: 125
+  You are using:             0
+  CC [M]  softirq_collector.o
+  CC [M]  cpu_stat_collector.o
+  MODPOST Module.symvers
+  CC [M]  softirq_collector.mod.o
+  CC [M]  .module-common.o
+  CC [M]  cpu_stat_collector.mod.o
+  LD [M]  softirq_collector.ko
+  BTF [M] softirq_collector.ko
+Skipping BTF generation for softirq_collector.ko due to unavailability of vmlinux
+  LD [M]  cpu_stat_collector.ko
+  BTF [M] cpu_stat_collector.ko
+Skipping BTF generation for cpu_stat_collector.ko due to unavailability of vmlinux
+make[2]: Leaving directory 'REPORT/.work/kmod'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-44-generic'
+make: Leaving directory 'REPORT/.work/kmod'
+.work/kmod/cpu_stat_collector.ko 7.0.0-44-generic SMP preempt mod_unload modversions aarch64
+.work/kmod/softirq_collector.ko 7.0.0-44-generic SMP preempt mod_unload modversions aarch64
+170ff39ac08af8ee733daaea7f0e03b860d9240b3afb22ed718d463fefec30b6  .work/kmod/cpu_stat_collector.ko
+2a5405eda91898bdf972f2c35c386b4ef63c342392354848bbd91dcbee184e13  .work/kmod/softirq_collector.ko

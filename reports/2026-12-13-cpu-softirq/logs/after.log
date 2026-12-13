@@ -1,0 +1,8 @@
+2026-12-13T12:23:00+08:00
+cpu_stat_collector absent
+softirq_collector absent
+/dev/cpu_stat_monitor absent
+/dev/cpu_softirq_monitor absent
+tainted=12800
+## main...origin/main
+?? reports/2026-12-13-cpu-softirq/
